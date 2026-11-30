@@ -32,13 +32,14 @@ FST_Vehicles_Land_APC_MSE/
   Functions/fn_startMSEOwner.sqf     one controller on the vehicle's owner (Sabre epoch scheme)
   Functions/fn_updateMSEOwner.sqf    10 Hz: VLS lids, VLS rocket hiding, Sabre hull rule
   Functions/fn_waterHover.sqf        keeps it upright and on the surface over water
-  Sounds/MSE_*_v1.ogg                engine and repulsor sound set v1 (see Sounds)
+  Sounds/MSE_*_v1.ogg                engine, repulsor and weapon sounds, set v1 (see Sounds)
   FST_Vehicles_Land_APC_MSE_Model.p3d   (to export from MSE_v3.blend with A3OB, see below)
 MSE/Arma/check_mse_rig.py            checks configs vs model (see Verified)
-MSE/Arma/make_mse_sounds_v1.py       regenerates the sound set (numpy + ffmpeg)
+MSE/Arma/make_mse_sounds_v1.py       regenerates the engine and repulsor sounds (numpy + ffmpeg)
+MSE/Arma/make_mse_weapon_sounds_v1.py   regenerates the weapon sounds
 ```
 
-**Dependencies** (`requiredAddons`): `FST_Common`, `FST_Core`, `FST_Vehicles_Weapons` (weapon bases), `FST_Vehicles_Land_SabreAPC` (the shared armor status display and its `fn_showVehicleArmorStatus.sqf`), `A3_Armor_F_Gamma`. Through those it also uses 3AS (cannon and weapon bases) and FST_Sounds (the Sabre's weapon sound sets).
+**Dependencies** (`requiredAddons`): `FST_Common`, `FST_Core`, `FST_Vehicles_Weapons` (weapon bases), `FST_Vehicles_Land_SabreAPC` (the shared armor status display and its `fn_showVehicleArmorStatus.sqf`), `A3_Armor_F_Gamma`. Through those it also uses 3AS (cannon and weapon bases and bolt impacts) and FST_Sounds (the Sabre missile's explosion sound set). `A3_Sounds_F` supplies the vanilla curves and 3D processing the MSE weapon sound sets use.
 
 ## How it works
 
@@ -77,7 +78,27 @@ How `config.cpp` (`class Sounds`) plays them:
 
 `previews/MSE_sounds_v1_demo.ogg` plays start, idle, drive off, cruise, slow down and stop with the layers blended roughly as the config blends them in game; it is a listening sample, not a game file.
 
-**Checked here:** the loops are exactly 4.000 s and join without a click after Vorbis encoding (each seam step is no bigger than an ordinary sample step). Levels sit at -17 to -21 dB RMS with headroom and nothing clips. The hum carries most of its energy in 80–300 Hz, so it still reads on small speakers. The start sound rises and the stop falls, as designed. How it all sits against gunfire and other vehicles can only be judged in game; tune the volume numbers in `class Sounds` (the second value of each `sound[]`) or regenerate with different recipes.
+### Weapon sounds
+
+Made by `Arma/make_mse_weapon_sounds_v1.py`. All are mono Ogg Vorbis at 44.1 kHz, 3D-positioned.
+
+| File | What it is |
+|---|---|
+| `MSE_Cannon50_Shot_01..03_v1.ogg` | 50 mm bolt: a sharp crack, a chest punch and the falling metallic blaster "zap" (about 1335 Hz down to 235 Hz in 0.3 s) with a plasma sizzle; 3 variations played at random |
+| `MSE_Cannon50_Tail_01..02_v1.ogg` | the same shot dulled by distance, with terrain echoes and a long rumble (3.2 s) |
+| `MSE_VLS_Launch_01..02_v1.ogg` | cell ejection pop, motor ignition, then the roar climbing away and dulling overhead (3.4 s) |
+| `MSE_VLS_MissileFly_v1.ogg` | the missile motor in flight, a seamless 2 s loop |
+
+How `config.cpp` plays them:
+
+- **Cannon:** `CfgSoundShaders` / `CfgSoundSets` define three sets. Every fire mode of both 50 mm cannons plays `FST_MSE_Cannon50_Shot_SoundSet` (heard out to 1.8 km) and `FST_MSE_Cannon50_Tail_SoundSet` (3.5 km) together.
+- **VLS:** both of its modes play `FST_MSE_VLS_Launch_SoundSet`, and the VLS missile's `soundFly` is the motor loop.
+- **Shared settings:** the sets use vanilla Arma's sound curve, 3D processing and distance filtering for medium weapons, with a little random pitch per shot.
+- **Kept from the mod:** explosions and impacts stay as they were: the Sabre missile's explosion set and the 3AS bolt impacts.
+
+`previews/MSE_weapons_v1_demo.ogg` plays four cannon shots, then a VLS launch flying off.
+
+**Checked here:** the loops are exactly 4.000 s and join without a click after Vorbis encoding (each seam step is no bigger than an ordinary sample step). Levels sit at -17 to -21 dB RMS with headroom and nothing clips. The hum carries most of its energy in 80–300 Hz, so it still reads on small speakers. The start sound rises and the stop falls, as designed. The weapon sounds attack in under 1 ms. The three shot variants really differ (waveform correlation about 0.1). Their peaks are kept at -1.2 dB or below after encoding, because Vorbis overshoots sharp transients and a shot normalized closer to full scale decoded above it and would clip. How it all sits against gunfire and other vehicles can only be judged in game; tune the volume numbers in `class Sounds` (the second value of each `sound[]`) or regenerate with different recipes.
 
 ## What v3 changed in the model
 
@@ -98,7 +119,7 @@ Fire Geometry colours: hull gray, front armor red, left wall blue, right wall cy
 
 ## Verified here, and what is not
 
-- **Configs vs model:** `check_mse_rig.py` parses `config.cpp` and `model.cfg` and checks every bone, section, animation axis, memory point, Fire Geometry component, hit point, hidden selection and reflector they name, plus the scripts' memory points, against `MSE_v3.blend`. It also checks that every MSE sound file `config.cpp` plays is in the addon's `Sounds` folder. **It passes.** It was also run against deliberately broken copies and caught every planted error (7 rig errors, then a missing sound file).
+- **Configs vs model:** `check_mse_rig.py` parses `config.cpp` and `model.cfg` and checks every bone, section, animation axis, memory point, Fire Geometry component, hit point, hidden selection and reflector they name, plus the scripts' memory points, against `MSE_v3.blend`. It also checks that every MSE sound file `config.cpp` plays is in the addon's `Sounds` folder, and that every MSE sound set the weapons use, and every shader those sets use, is defined. **It passes.** It was also run against deliberately broken copies and caught every planted error: 7 rig errors, a missing engine sound file, then a missing shot file, an undefined sound set and an undefined sound shader.
   `blender --background MSE_v3.blend --python Arma/check_mse_rig.py -- Arma/FST_Vehicles_Land_APC_MSE` (needs `pip install armaclass`).
 - **Syntax:** both config files parse cleanly as Arma config. The four SQF files pass sqflint, except one false positive on `findIf` (sqflint predates the command; the Sabre's own `fn_updateSabreOwner.sqf` gets the identical warning).
 - **Not tested in game.** Nothing here has been loaded into Arma, packed or binarized. Expect to tune:
@@ -129,7 +150,7 @@ Export `MSE_v3.blend` with the Arma 3 Object Builder add-on (A3OB) as `FST_Vehic
 ## Still to do (team)
 
 - **Textures and materials.** The MSE texture set and `.rvmat`s, then the `Damage` class (normal, damaged, destroyed per material, Sabre style), `hiddenSelectionsTextures`, the editor picture and the map icon.
-- **Sounds.** Engine and repulsor sounds are done (set v1, above); judge and tune them in game. Still open: the horns (add them as `CfgSounds` in a `Sounds\` `.hpp` when wanted), a turret traverse servo (the vanilla `servo_best` plays for now) and MSE-specific weapon sounds (the cannon and VLS use the Sabre's sound sets).
+- **Sounds.** Engine, repulsor and weapon sounds are done (set v1, above); judge and tune them in game. Still open: the horns (add them as `CfgSounds` in a `Sounds\` `.hpp` when wanted), a turret traverse servo (the vanilla `servo_best` plays for now), VLS lid sounds, and MSE-specific explosions if the Sabre's and 3AS's do not fit.
 - **Interior.** An interior and its view LODs; the hull is still a closed shell.
 - **Mass and handling.** Mass, then handling tuned in game.
 - **The name.** Then rename every `MSE` placeholder.

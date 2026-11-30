@@ -3,8 +3,9 @@ Cross-check the MSE Arma configs against the MSE model.
 
 Parses config.cpp and model.cfg (with the armaclass parser) and checks that every selection,
 memory point, Fire Geometry component and hit point they name exists in the right LOD of the
-.blend, that model.cfg bones obey Arma's one-bone-per-vertex rule, and that every MSE sound
-file config.cpp plays is in the addon's Sounds folder. Run it after changing
+.blend, that model.cfg bones obey Arma's one-bone-per-vertex rule, that every MSE sound file
+config.cpp plays is in the addon's Sounds folder, and that every MSE sound set and sound shader
+the weapons use is defined. Run it after changing
 either side:
 
     pip install armaclass
@@ -144,10 +145,24 @@ for cname, c in mse.items():
         elif k == "hiddenSelections":
             for x in vals:
                 need(x, visual, where, "hidden selection")
-        elif k == "sound" and vals and isinstance(vals[0], str) and "FST_Vehicles_Land_APC_MSE\\" in vals[0]:
-            rel = vals[0].split("FST_Vehicles_Land_APC_MSE\\", 1)[1].replace("\\", os.sep)
-            if not os.path.isfile(os.path.join(ADDON, rel)):
-                problems.append(f"{where}: sound file '{rel}' missing from the addon")
+
+# ---- sounds: every MSE sound file the config plays (vehicle sounds, sound shaders, missile
+# soundFly) is in the addon, and every FST_MSE_ sound set / shader that is used is defined
+raw = open(os.path.join(ADDON, "config.cpp"), encoding="utf-8").read()
+for rel in sorted(set(re.findall(r'FST_Vehicles_Land_APC_MSE\\(Sounds\\[^"]+)"', raw))):
+    if not os.path.isfile(os.path.join(ADDON, rel.replace("\\", os.sep))):
+        problems.append(f"config: sound file '{rel}' missing from the addon")
+sets = cfg.get("CfgSoundSets", {})
+shaders = cfg.get("CfgSoundShaders", {})
+for path, k, v in walk(cfg):
+    if k == "soundSetShot":
+        for name in v:
+            if name.startswith("FST_MSE_") and name not in sets:
+                problems.append(f"config {'/'.join(path)}: sound set '{name}' not defined in CfgSoundSets")
+for name, ss in sets.items():
+    for shader in ss.get("soundShaders", []):
+        if shader not in shaders:
+            problems.append(f"config CfgSoundSets/{name}: sound shader '{shader}' not defined")
 
 # ---- scripts: memory points read with selectionPosition
 fn_dir = os.path.join(ADDON, "Functions")
