@@ -3,7 +3,8 @@ Cross-check the MSE Arma configs against the MSE model.
 
 Parses config.cpp and model.cfg (with the armaclass parser) and checks that every selection,
 memory point, Fire Geometry component and hit point they name exists in the right LOD of the
-.blend, and that model.cfg bones obey Arma's one-bone-per-vertex rule. Run it after changing
+.blend, that model.cfg bones obey Arma's one-bone-per-vertex rule, and that every MSE sound
+file config.cpp plays is in the addon's Sounds folder. Run it after changing
 either side:
 
     pip install armaclass
@@ -143,6 +144,10 @@ for cname, c in mse.items():
         elif k == "hiddenSelections":
             for x in vals:
                 need(x, visual, where, "hidden selection")
+        elif k == "sound" and vals and isinstance(vals[0], str) and "FST_Vehicles_Land_APC_MSE\\" in vals[0]:
+            rel = vals[0].split("FST_Vehicles_Land_APC_MSE\\", 1)[1].replace("\\", os.sep)
+            if not os.path.isfile(os.path.join(ADDON, rel)):
+                problems.append(f"{where}: sound file '{rel}' missing from the addon")
 
 # ---- scripts: memory points read with selectionPosition
 fn_dir = os.path.join(ADDON, "Functions")

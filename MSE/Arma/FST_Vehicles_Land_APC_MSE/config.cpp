@@ -2,8 +2,8 @@
 // MSE (placeholder name) - FST hover IFV
 // FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\config.cpp
 //
-// Laid out after the FST Sabre APC. Same TankX hover drive (hidden wheels), the Sabre's engine
-// sound layers and TFAR intercom, and the Sabre's shared armor status display. Model: MSE v3.
+// Laid out after the FST Sabre APC. Same TankX hover drive (hidden wheels), TFAR intercom and the
+// Sabre's shared armor status display, with MSE's own engine and repulsor sounds. Model: MSE v3.
 // "MSE" and every FST_*MSE* class name are placeholders until the vehicle is named.
 // Horns are deliberately left off for now.
 // ============================================================
@@ -387,332 +387,73 @@ class CfgVehicles
 		accelAidForceCoef=0.35;
 		accelAidForceYOffset=0;
 		accelAidForceSpd=0.9;
-		// Engine sound layers: the Sabre APC's (FST_Sounds TX180), as placeholders for MSE sounds.
+		// MSE sound set v1 (Sounds\, made by MSE/Arma/make_mse_sounds_v1.py). Three layers:
+		//   engine  - the drum's generator hum and turbine whine; pitch and level follow rpm
+		//   hum     - the repulsor field, on whenever the engine runs; pitch lifts a little with speed
+		//   thrust  - repulsor airflow rush; rises with throttle and speed, silent when parked
+		// Start/stop gating is the Sabre's, tuned for this same drivetrain. Exterior files are mono
+		// (positioned in 3D), interior files stereo and muffled.
 		class Sounds
 		{
 			class EngineOnExt
 			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineOn.ogg",2,1,600};
-				frequency = "0.85 + ((rpm / 2640) factor[(0 / 2640),(850 / 2640)]) * 0.15";
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStart_v1.ogg",2,1,600};
+				frequency = "1";
 				volume = "engineOn*camPos*((rpm / 2640) factor[(0 / 2640),(300 / 2640)])*((rpm / 2640) factor[(850 / 2640),(650 / 2640)])";
 			};
 			class EngineOnInt
 			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineOn.ogg",1.4,1};
-				frequency = "0.78 + ((rpm / 2640) factor[(0 / 2640),(850 / 2640)]) * 0.12";
-				volume = "0.7*engineOn*(1-camPos)*((rpm / 2640) factor[(0 / 2640),(300 / 2640)])*((rpm / 2640) factor[(850 / 2640),(650 / 2640)])";
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStart_v1.ogg",1.2,1};
+				frequency = "1";
+				volume = "0.6*engineOn*(1-camPos)*((rpm / 2640) factor[(0 / 2640),(300 / 2640)])*((rpm / 2640) factor[(850 / 2640),(650 / 2640)])";
 			};
 			class EngineOffExt
 			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineOff.ogg",2,1,600};
-				frequency = "0.90 + ((rpm / 2640) factor[(0 / 2640),(850 / 2640)]) * 0.10";
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStop_v1.ogg",2,1,600};
+				frequency = "1";
 				volume = "(1-engineOn)*camPos*((rpm / 2640) factor[(0 / 2640),(700 / 2640)])";
 			};
 			class EngineOffInt
 			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineOff.ogg",1.4,1};
-				frequency = "0.80 + ((rpm / 2640) factor[(0 / 2640),(850 / 2640)]) * 0.10";
-				volume = "0.7*(1-engineOn)*(1-camPos)*((rpm / 2640) factor[(0 / 2640),(700 / 2640)])";
-			};
-			class Idle_ext
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",2.4,1,480};
-				frequency = "0.95 + ((rpm/ 2640) factor[(400/ 2640),(900/ 2640)])*0.05";
-				volume = "engineOn*camPos*(((rpm/ 2640) factor[(100/ 2640),(200/ 2640)]) * ((rpm/ 2640) factor[(900/ 2640),(700/ 2640)]))";
-			};
-			class Engine
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",2.2,1,550};
-				frequency = "0.98 + ((rpm/ 2640) factor[(700/ 2640),(1100/ 2640)])*0.05";
-				volume = "engineOn*camPos*(((rpm/ 2640) factor[(705/ 2640),(850/ 2640)]) * ((rpm/ 2640) factor[(1100 / 2640),(950/ 2640)]))";
-			};
-			class Engine1_ext
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",2.8,1,550};
-				frequency = "1.01 + ((rpm/ 2640) factor[(950/ 2640),(1400/ 2640)])*0.05";
-				volume = "engineOn*camPos*(((rpm/ 2640) factor[(900/ 2640),(1050/ 2640)]) * ((rpm/ 2640) factor[(1400/ 2640),(1200/ 2640)]))";
-			};
-			class Engine2_ext
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",3,1,550};
-				frequency = "1.04 + ((rpm/ 2640) factor[(1200/ 2640),(1700/ 2640)])*0.05";
-				volume = "engineOn*camPos*(((rpm/ 2640) factor[(1170/ 2640),(1380/ 2640)]) * ((rpm/ 2640) factor[(1700/ 2640),(1500/ 2640)]))";
-			};
-			class Engine3_ext
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",3,1,550};
-				frequency = "1.07 + ((rpm/ 2640) factor[(1500/ 2640),(2100/ 2640)])*0.05";
-				volume = "engineOn*camPos*(((rpm/ 2640) factor[(1500/ 2640),(1670/ 2640)]) * ((rpm/ 2640) factor[(2100/ 2640),(1800/ 2640)]))";
-			};
-			class Engine4_ext
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",3,1,550};
-				frequency = "1.10 + ((rpm/ 2640) factor[(1800/ 2640),(2300/ 2640)])*0.05";
-				volume = "engineOn*camPos*(((rpm/ 2640) factor[(1780/ 2640),(2060/ 2640)]) * ((rpm/ 2640) factor[(2450/ 2640),(2200/ 2640)]))";
-			};
-			class Engine5_ext
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",3,1,550};
-				frequency = "1.125 + ((rpm/ 2640) factor[(2100/ 2640),(2640/ 2640)])*0.05";
-				volume = "engineOn*camPos*((rpm/ 2640) factor[(2150/ 2640),(2500/ 2640)])";
-			};
-			class IdleThrust
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",5.6,1,550};
-				frequency = "0.95 + ((rpm/ 2640) factor[(400/ 2640),(900/ 2640)])*0.05";
-				volume = "engineOn*camPos*(0.4+(0.6*(thrust factor[0.1,1])))*(((rpm/ 2640) factor[(100/ 2640),(200/ 2640)]) * ((rpm/ 2640) factor[(900/ 2640),(700/ 2640)]))";
-			};
-			class EngineThrust
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",3,1,550};
-				frequency = "0.98 + ((rpm/ 2640) factor[(700/ 2640),(1100/ 2640)])*0.05";
-				volume = "engineOn*camPos*(0.4+(0.6*(thrust factor[0.1,1])))*(((rpm/ 2640) factor[(705/ 2640),(850/ 2640)]) * ((rpm/ 2640) factor[(1100 / 2640),(950/ 2640)]))";
-			};
-			class Engine1_Thrust_ext
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",3,1,550};
-				frequency = "1.01 + ((rpm/ 2640) factor[(950/ 2640),(1400/ 2640)])*0.05";
-				volume = "engineOn*camPos*(0.4+(0.6*(thrust factor[0.1,1])))*(((rpm/ 2640) factor[(900/ 2640),(1050/ 2640)]) * ((rpm/ 2640) factor[(1400/ 2640),(1200/ 2640)]))";
-			};
-			class Engine2_Thrust_ext
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",3,1,550};
-				frequency = "1.04 + ((rpm/ 2640) factor[(1200/ 2640),(1700/ 2640)])*0.05";
-				volume = "engineOn*camPos*(0.4+(0.6*(thrust factor[0.1,1])))*(((rpm/ 2640) factor[(1170/ 2640),(1380/ 2640)]) * ((rpm/ 2640) factor[(1700/ 2640),(1500/ 2640)]))";
-			};
-			class Engine3_Thrust_ext
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",3,1,550};
-				frequency = "1.07 + ((rpm/ 2640) factor[(1500/ 2640),(2100/ 2640)])*0.05";
-				volume = "engineOn*camPos*(0.4+(0.6*(thrust factor[0.1,1])))*(((rpm/ 2640) factor[(1500/ 2640),(1670/ 2640)]) * ((rpm/ 2640) factor[(2100/ 2640),(1800/ 2640)]))";
-			};
-			class Engine4_Thrust_ext
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",3,1,550};
-				frequency = "1.10 + ((rpm/ 2640) factor[(1800/ 2640),(2300/ 2640)])*0.05";
-				volume = "engineOn*camPos*(0.4+(0.6*(thrust factor[0.1,1])))*(((rpm/ 2640) factor[(1780/ 2640),(2060/ 2640)]) * ((rpm/ 2640) factor[(2450/ 2640),(2200/ 2640)]))";
-			};
-			class Engine5_Thrust_ext
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdle.ogg",3,1,550};
-				frequency = "1.125 + ((rpm/ 2640) factor[(2100/ 2640),(2640/ 2640)])*0.05";
-				volume = "engineOn*camPos*(0.4+(0.6*(thrust factor[0.1,1])))*((rpm/ 2640) factor[(2150/ 2640),(2500/ 2640)])";
-			};
-			class Idle_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",3.3,1};
-				frequency = "0.95 + ((rpm/ 2640) factor[(400/ 2640),(900/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(((rpm/ 2640) factor[(100/ 2640),(200/ 2640)]) * ((rpm/ 2640) factor[(900/ 2640),(700/ 2640)]))";
-			};
-			class Engine_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",2,1};
-				frequency = "0.98 + ((rpm/ 2640) factor[(700/ 2640),(1100/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(((rpm/ 2640) factor[(705/ 2640),(850/ 2640)]) * ((rpm/ 2640) factor[(1100 / 2640),(950/ 2640)]))";
-			};
-			class Engine1_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",2,1};
-				frequency = "1.01 + ((rpm/ 2640) factor[(950/ 2640),(1400/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(((rpm/ 2640) factor[(900/ 2640),(1050/ 2640)]) * ((rpm/ 2640) factor[(1400/ 2640),(1200/ 2640)]))";
-			};
-			class Engine2_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",2,1};
-				frequency = "1.04 + ((rpm/ 2640) factor[(1200/ 2640),(1700/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(((rpm/ 2640) factor[(1170/ 2640),(1380/ 2640)]) * ((rpm/ 2640) factor[(1700/ 2640),(1500/ 2640)]))";
-			};
-			class Engine3_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",2,1};
-				frequency = "1.07 + ((rpm/ 2640) factor[(1500/ 2640),(2100/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(((rpm/ 2640) factor[(1500/ 2640),(1670/ 2640)]) * ((rpm/ 2640) factor[(2100/ 2640),(1800/ 2640)]))";
-			};
-			class Engine4_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",2.2,1};
-				frequency = "1.10 + ((rpm/ 2640) factor[(1800/ 2640),(2300/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(((rpm/ 2640) factor[(1780/ 2640),(2060/ 2640)]) * ((rpm/ 2640) factor[(2450/ 2640),(2200/ 2640)]))";
-			};
-			class Engine5_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",2.5,1};
-				frequency = "1.125 + ((rpm/ 2640) factor[(2100/ 2640),(2640/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*((rpm/ 2640) factor[(2150/ 2640),(2500/ 2640)])";
-			};
-			class IdleThrust_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",2.5,1};
-				frequency = "0.95 + ((rpm/ 2640) factor[(400/ 2640),(900/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(0.4+(0.6*(thrust factor[0.1,1])))*(((rpm/ 2640) factor[(100/ 2640),(200/ 2640)]) * ((rpm/ 2640) factor[(900/ 2640),(700/ 2640)]))";
-			};
-			class EngineThrust_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",2,1};
-				frequency = "0.98 + ((rpm/ 2640) factor[(700/ 2640),(1100/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(0.4+(0.6*(thrust factor[0.1,1])))*(((rpm/ 2640) factor[(705/ 2640),(850/ 2640)]) * ((rpm/ 2640) factor[(1100 / 2640),(950/ 2640)]))";
-			};
-			class Engine1_Thrust_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",2,1};
-				frequency = "1.01 + ((rpm/ 2640) factor[(950/ 2640),(1400/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(0.4+(0.6*(thrust factor[0.1,1])))*(((rpm/ 2640) factor[(900/ 2640),(1050/ 2640)]) * ((rpm/ 2640) factor[(1400/ 2640),(1200/ 2640)]))";
-			};
-			class Engine2_Thrust_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",2,1};
-				frequency = "1.04 + ((rpm/ 2640) factor[(1200/ 2640),(1700/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(0.4+(0.6*(thrust factor[0.1,1])))*(((rpm/ 2640) factor[(1170/ 2640),(1380/ 2640)]) * ((rpm/ 2640) factor[(1700/ 2640),(1500/ 2640)]))";
-			};
-			class Engine3_Thrust_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",4,1};
-				frequency = "1.07 + ((rpm/ 2640) factor[(1500/ 2640),(2100/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(0.4+(0.6*(thrust factor[0.1,1])))*(((rpm/ 2640) factor[(1500/ 2640),(1670/ 2640)]) * ((rpm/ 2640) factor[(2100/ 2640),(1800/ 2640)]))";
-			};
-			class Engine4_Thrust_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",4.48808,1};
-				frequency = "1.10 + ((rpm/ 2640) factor[(1800/ 2640),(2300/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(0.4+(0.6*(thrust factor[0.1,1])))*(((rpm/ 2640) factor[(1780/ 2640),(2060/ 2640)]) * ((rpm/ 2640) factor[(2450/ 2640),(2200/ 2640)]))";
-			};
-			class Engine5_Thrust_int
-			{
-				sound[] = {"FST\FST_Sounds\Weapons\TX180_EngineIdleInternal.ogg",5.0357,1};
-				frequency = "1.125 + ((rpm/ 2640) factor[(2100/ 2640),(2640/ 2640)])*0.05";
-				volume = "engineOn*(1-camPos)*(0.4+(0.6*(thrust factor[0.1,1])))*((rpm/ 2640) factor[(2150/ 2640),(2500/ 2640)])";
-			};
-			class NoiseInt
-			{
-				sound[] = {"A3\sounds_f\vehicles\armor\noises\noise_tank_int_1",0.501187,1};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStop_v1.ogg",1.2,1};
 				frequency = "1";
-				volume = "(1-camPos)*(angVelocity max 0.04)*(speed factor[4, 15])";
+				volume = "0.6*(1-engineOn)*(1-camPos)*((rpm / 2640) factor[(0 / 2640),(700 / 2640)])";
 			};
-			class NoiseExt
+			class EngineExt
 			{
-				sound[] = {"A3\sounds_f\vehicles\armor\noises\noise_tank_ext_1",0.891251,1,50};
-				frequency = "1";
-				volume = "camPos*(angVelocity max 0.04)*(speed factor[4, 15])";
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineLoop_Ext_v1.ogg",2.2,1,600};
+				frequency = "0.92 + 0.33*((rpm / 2640) factor[(850 / 2640),(2640 / 2640)])";
+				volume = "engineOn*camPos*((rpm / 2640) factor[(500 / 2640),(850 / 2640)])*(0.55 + 0.45*((rpm / 2640) factor[(850 / 2640),(2640 / 2640)]))";
 			};
-			class ThreadsOutH0
+			class EngineInt
 			{
-				sound[] = {"",0.398107,1,140};
-				frequency = "1";
-				volume = "engineOn*camPos*(1-grass)*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-0) max 0)/ 60),(((-5) max 5)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-15) max 15)/ 60),(((-10) max 10)/ 60)]))";
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineLoop_Int_v1.ogg",1.6,1};
+				frequency = "0.92 + 0.33*((rpm / 2640) factor[(850 / 2640),(2640 / 2640)])";
+				volume = "engineOn*(1-camPos)*((rpm / 2640) factor[(500 / 2640),(850 / 2640)])*(0.55 + 0.45*((rpm / 2640) factor[(850 / 2640),(2640 / 2640)]))";
 			};
-			class ThreadsOutH1
+			class RepulsorHumExt
 			{
-				sound[] = {"",0.446684,1,160};
-				frequency = "1";
-				volume = "engineOn*camPos*(1-grass)*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-10) max 10)/ 60),(((-15) max 15)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-30) max 30)/ 60),(((-25) max 25)/ 60)]))";
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorHum_Ext_v1.ogg",2,1,400};
+				frequency = "0.97 + 0.08*(speed factor[0,20])";
+				volume = "engineOn*camPos*((rpm / 2640) factor[(300 / 2640),(850 / 2640)])";
 			};
-			class ThreadsOutH2
+			class RepulsorHumInt
 			{
-				sound[] = {"",0.501187,1,180};
-				frequency = "1";
-				volume = "engineOn*camPos*(1-grass)*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-25) max 25)/ 60),(((-30) max 30)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-45) max 45)/ 60),(((-40) max 40)/ 60)]))";
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorHum_Int_v1.ogg",1.4,1};
+				frequency = "0.97 + 0.08*(speed factor[0,20])";
+				volume = "engineOn*(1-camPos)*((rpm / 2640) factor[(300 / 2640),(850 / 2640)])";
 			};
-			class ThreadsOutH3
+			class RepulsorThrustExt
 			{
-				sound[] = {"",0.562341,1,200};
-				frequency = "1";
-				volume = "engineOn*camPos*(1-grass)*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-40) max 40)/ 60),(((-45) max 45)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-55) max 55)/ 60),(((-50) max 50)/ 60)]))";
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorThrust_Ext_v1.ogg",2.4,1,500};
+				frequency = "0.85 + 0.40*(thrust factor[0.05,1])";
+				volume = "engineOn*camPos*(0.25 + 0.75*(thrust factor[0.05,1]))*((thrust factor[0.02,0.25]) max (speed factor[1,12]))";
 			};
-			class ThreadsOutH4
+			class RepulsorThrustInt
 			{
-				sound[] = {"",0.562341,1,220};
-				frequency = "1";
-				volume = "engineOn*camPos*(1-grass)*((((-speed*3.6) max speed*3.6)/ 60) factor[(((-49) max 49)/ 60),(((-53) max 53)/ 60)])";
-			};
-			class ThreadsOutS0
-			{
-				sound[] = {"",0.316228,1,120};
-				frequency = "1";
-				volume = "engineOn*(camPos)*(grass)*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-0) max 0)/ 60),(((-5) max 5)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-15) max 15)/ 60),(((-10) max 10)/ 60)]))";
-			};
-			class ThreadsOutS1
-			{
-				sound[] = {"",0.354813,1,140};
-				frequency = "1";
-				volume = "engineOn*(camPos)*(grass)*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-10) max 10)/ 60),(((-15) max 15)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-30) max 30)/ 60),(((-25) max 25)/ 60)]))";
-			};
-			class ThreadsOutS2
-			{
-				sound[] = {"",0.398107,1,160};
-				frequency = "1";
-				volume = "engineOn*(camPos)*(grass)*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-25) max 25)/ 60),(((-30) max 30)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-45) max 45)/ 60),(((-40) max 40)/ 60)]))";
-			};
-			class ThreadsOutS3
-			{
-				sound[] = {"",0.446684,1,180};
-				frequency = "1";
-				volume = "engineOn*(camPos)*(grass)*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-40) max 40)/ 60),(((-45) max 45)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-55) max 55)/ 60),(((-50) max 50)/ 60)]))";
-			};
-			class ThreadsOutS4
-			{
-				sound[] = {"",0.501187,1,200};
-				frequency = "1";
-				volume = "engineOn*(camPos)*(grass)*((((-speed*3.6) max speed*3.6)/ 60) factor[(((-49) max 49)/ 60),(((-53) max 53)/ 60)])";
-			};
-			class ThreadsInH0
-			{
-				sound[] = {"",0.251189,1};
-				frequency = "1";
-				volume = "engineOn*(1-camPos)*(1-grass)*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-0) max 0)/ 60),(((-5) max 5)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-15) max 15)/ 60),(((-10) max 10)/ 60)]))";
-			};
-			class ThreadsInH1
-			{
-				sound[] = {"",0.281838,1};
-				frequency = "1";
-				volume = "engineOn*(1-camPos)*(1-grass)*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-10) max 10)/ 60),(((-15) max 15)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-30) max 30)/ 60),(((-25) max 25)/ 60)]))";
-			};
-			class ThreadsInH2
-			{
-				sound[] = {"",0.316228,1};
-				frequency = "1";
-				volume = "engineOn*(1-camPos)*(1-grass)*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-25) max 25)/ 60),(((-30) max 30)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-45) max 45)/ 60),(((-40) max 40)/ 60)]))";
-			};
-			class ThreadsInH3
-			{
-				sound[] = {"",0.354813,1};
-				frequency = "1";
-				volume = "engineOn*(1-camPos)*(1-grass)*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-40) max 40)/ 60),(((-45) max 45)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-55) max 55)/ 60),(((-50) max 50)/ 60)]))";
-			};
-			class ThreadsInH4
-			{
-				sound[] = {"",0.398107,1};
-				frequency = "1";
-				volume = "engineOn*(1-camPos)*(1-grass)*((((-speed*3.6) max speed*3.6)/ 60) factor[(((-49) max 49)/ 60),(((-53) max 53)/ 60)])";
-			};
-			class ThreadsInS0
-			{
-				sound[] = {"",0.316228,1};
-				frequency = "1";
-				volume = "engineOn*(1-camPos)*grass*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-0) max 0)/ 60),(((-5) max 5)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-15) max 15)/ 60),(((-10) max 10)/ 60)]))";
-			};
-			class ThreadsInS1
-			{
-				sound[] = {"",0.316228,1};
-				frequency = "1";
-				volume = "engineOn*(1-camPos)*grass*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-10) max 10)/ 60),(((-15) max 15)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-30) max 30)/ 60),(((-25) max 25)/ 60)]))";
-			};
-			class ThreadsInS2
-			{
-				sound[] = {"",0.354813,1};
-				frequency = "1";
-				volume = "engineOn*(1-camPos)*grass*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-25) max 25)/ 60),(((-30) max 30)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-45) max 45)/ 60),(((-40) max 40)/ 60)]))";
-			};
-			class ThreadsInS3
-			{
-				sound[] = {"",0.354813,1};
-				frequency = "1";
-				volume = "engineOn*(1-camPos)*grass*(((((-speed*3.6) max speed*3.6)/ 60) factor[(((-40) max 40)/ 60),(((-45) max 45)/ 60)]) * ((((-speed*3.6) max speed*3.6)/ 60) factor[(((-55) max 55)/ 60),(((-50) max 50)/ 60)]))";
-			};
-			class ThreadsInS4
-			{
-				sound[] = {"",0.398107,1};
-				frequency = "1";
-				volume = "engineOn*(1-camPos)*grass*((((-speed*3.6) max speed*3.6)/ 60) factor[(((-49) max 49)/ 60),(((-53) max 53)/ 60)])";
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorThrust_Int_v1.ogg",1.4,1};
+				frequency = "0.85 + 0.40*(thrust factor[0.05,1])";
+				volume = "engineOn*(1-camPos)*(0.25 + 0.75*(thrust factor[0.05,1]))*((thrust factor[0.02,0.25]) max (speed factor[1,12]))";
 			};
 		};
 		class Wheels
