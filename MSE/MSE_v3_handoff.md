@@ -1,0 +1,117 @@
+# MSE v3 — handoff (Arma rig and FST configs)
+
+**v3 is MSE v2 rigged for Arma 3 in the FST mod.** The exterior is exactly v2's (same 64.7k triangles, same look; the v2 renders still apply). What v3 adds is everything the Arma configs read from the model, plus the configs themselves, laid out after the FST **Sabre APC** so MSE behaves like the mod's other Star Wars vehicles.
+
+![front 3/4](previews/MSE_v3_front34.png)
+
+## Placeholders
+
+"MSE" is a working name. Every class and string below is a placeholder until the vehicle is named; renaming is a find-and-replace on `MSE`:
+
+| What | Placeholder |
+|---|---|
+| Vehicle class (Eden) | `FST_Vehicle_Land_MSE` (bases `FST_Vehicle_Land_MSE_Base`, `FST_Vehicle_Land_MSE_base_F`) |
+| Display name | `MSE Hover IFV (Placeholder)` (`STR_FST_MSE_NAME` in `stringtable.xml`) |
+| Addon / CfgPatches | `FST_Vehicles_Land_APC_MSE` |
+| Model / model.cfg class | `FST_Vehicles_Land_APC_MSE_Model.p3d` / `FST_Vehicles_Land_APC_MSE_Model` |
+| Functions | `FST_MSE_fnc_initMSE`, `startMSEOwner`, `updateMSEOwner`, `waterHover` |
+| Weapons | `FST_VW_MSE_50mm_Cannon`, `FST_VW_MSE_50mm_AP_Cannon`, `FST_VW_MSE_VLS_Launcher` (+ ammo, magazines) |
+| Editor picture / icon | vanilla Slammer picture and `iconTank` |
+| Paint | plain procedural grays on `camo1..3` (no MSE texture set yet) |
+
+## The Arma addon
+
+`MSE/Arma/FST_Vehicles_Land_APC_MSE/` is the addon folder. It belongs at `FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\` in the FST source tree, next to the Sabre's folder; the model, picture and function paths in `config.cpp` already point there.
+
+```
+FST_Vehicles_Land_APC_MSE/
+  config.cpp                         vehicle, crew, turrets, hit points, weapons, actions, functions
+  model.cfg                          skeleton, texture sections, animations
+  stringtable.xml                    every $STR_FST_MSE_* string
+  Functions/fn_initMSE.sqf           init: owner controller, tail-light glow, armor display
+  Functions/fn_startMSEOwner.sqf     one controller on the vehicle's owner (Sabre epoch scheme)
+  Functions/fn_updateMSEOwner.sqf    10 Hz: VLS lids, VLS rocket hiding, Sabre hull rule
+  Functions/fn_waterHover.sqf        keeps it upright and on the surface over water
+  FST_Vehicles_Land_APC_MSE_Model.p3d   (to export from MSE_v3.blend with A3OB, see below)
+MSE/Arma/check_mse_rig.py            checks configs vs model (see Verified)
+```
+
+**Dependencies** (`requiredAddons`): `FST_Common`, `FST_Core`, `FST_Vehicles_Weapons` (weapon bases), `FST_Vehicles_Land_SabreAPC` (the shared armor status display and its `fn_showVehicleArmorStatus.sqf`), `A3_Armor_F_Gamma`. Through those it also uses 3AS (cannon and weapon bases) and FST_Sounds (the Sabre's engine sounds and weapon sound sets).
+
+## How it works
+
+- **Hover drive.** Like the Sabre, MSE is a `tankX` (tracked tank) riding **12 hidden wheels** with 4 cm of travel. The Sabre's whole drivetrain (80 t, engine, torque curve, gearbox, steering) is copied unchanged, so it drives like the Sabre until it is retuned. The wheels are memory points only, named exactly like the Sabre's (`wheel_1_2..7` left, `wheel_2_2..7` right, `_axis` / `_bound`), 0.30 m radius, bottoms on the ground under the wall feet. The "tracks" hit points are the left and right repulsor strips.
+- **Crew: 3 + 13 = 16 seats.** Driver (under the brow), gunner (turret, forced inside like the Sabre's), commander (turret, can turn out through the roof hatch, which opens automatically), and **13 passengers inside**, no firing seats. The original 13-passenger count is kept and the commander is added on top; if the commander should replace a passenger instead, drop `transportSoldier` to 12 and remove the last cargo proxy.
+- **Gunner weapons.**
+  - `FST_VW_MSE_50mm_Cannon` / `_AP_Cannon`: built on the Sabre's 30 mm cannon (same fire modes and sound set), firing new 50 mm bolts: HE `hit 130, indirect 38 / 5 m`, AP `hit 420, caliber 9`, 0.75 s between shots, 5 × 60 HE and 3 × 40 AP magazines. **First-pass numbers, scaled from the Sabre; balance in game.**
+  - `FST_VW_MSE_VLS_Launcher`: 8 missiles built on the Sabre's TOW missile (a Titan-style launcher, so it has the Titan's direct and top-down attack modes). They launch **straight up** from the pod's centre (`vls_launch` → `vls_launch_dir`) and turn onto the target. They need a lock: IR, or **laser** (the missile accepts both).
+  - The 8 VLS lids open together whenever the VLS is the gunner's selected weapon (the Sabre opens its missile pods the same way), and the rockets disappear from their cells one by one as the magazine runs down (`fn_updateMSEOwner`, from the loaded magazine's ammo count), refilling on reload or rearm.
+- **Commander.** An independent sight on the turret roof (the head yaws, the lens elevates) with a **laser designator**, so the commander can lase targets for the VLS.
+- **Armor.** Hit points follow the Sabre's set and values: front, left, right, rear and bottom armor, hull, engine (the drum), fuel ("power cells"), rear ramp, left/right repulsors, turret, gun. The Sabre's rule is kept: once a side or the rear is breached, hull damage is held at 0.5.
+- **Armor status display.** The Sabre's shared display (`FST_SabreArmorStatus`) with an MSE profile; mobility reads the repulsor strips, power the engine drum and power cells, weapons the turret and gun.
+- **Over water.** `fn_waterHover` (after the Sabre's `fn_forceSabreWaterHover`) runs on the owner only, and stops when ownership moves.
+- **Kept from the Sabre:** TFAR intercom channels, ACE cargo (90) and refuel point, airlift (`tas_canBlift`), lock and incoming-missile warnings, AMV exhaust effect.
+- **Actions:** lower/raise ramp (from behind the vehicle), open/close the driver's hatch (driver only).
+- **Horns are left off**, as asked.
+
+## What v3 changed in the model
+
+- **Bones.** Selections follow Arma's one-bone-per-vertex rule and match `model.cfg`'s skeleton: `turret` → `gun`, `com_turret` → `com_gun`, `hatch_commander`, `vls_hatch_1..8`, `rocket_1..8`; and on the hull `ramp`, `hatch_driver`.
+- **Commander's sight** split into a fixed base, a yawing head (`com_turret`) and an elevating lens (`com_gun`). The v2 gunner roof hatch is now the commander's hatch (`hatch_commander`).
+- **Texture sections** for `hiddenSelections`: `camo1` hull, `camo2` turret, `camo3` gun, `emissive` lamps and glows.
+- **Seats and proxies:** a commander seat in the turret; the crew placeholder empties carry `a3_proxy_role` and `a3_proxy_index` (driver 1, gunner 1, commander 1, cargo 1..13, matching the config).
+- **Memory points** added: hidden wheels, `pos driver/gunner/commander/cargo` with their `dir` points, `osaveze_com` / `osahlavne_com` (commander's sight axes), `commanderview_dir`, `vls_launch` / `vls_launch_dir`, `taillight_l/r`, `ACE_Refuel_Point`. Memory points on moving parts are also in their bone, so they follow it.
+- **New LODs:**
+  - `LOD_FireGeometry`: convex components named for the config's `armorComponent`s (`hit_hull`, `FrontArmor`, `LSideArmor`, `RSideArmor`, `RearArmor`, `RearDoorArmor`, `BottomArmor`, `hit_engine`, `hit_fuel`, `LeftTrackArmor`, `RightTrackArmor`, `vez`, `zbran`).
+  - `LOD_HitPoints`: point clouds named for the config's hit point `name`s.
+  - `LOD_GeometryPhysX`: the PhysX collision `tankX` needs.
+
+![Fire Geometry by armor component](previews/MSE_v3_rig_fire_geometry.png)
+![memory points and hidden wheels](previews/MSE_v3_rig_points.png)
+
+Fire Geometry colours: hull gray, front armor red, left wall blue, right wall cyan, rear armor purple, ramp pink, belly brown, engine drum orange, power cells yellow, repulsor strips green, turret white, gun black.
+
+## Verified here, and what is not
+
+- **Configs vs model:** `check_mse_rig.py` parses `config.cpp` and `model.cfg` and checks every bone, section, animation axis, memory point, Fire Geometry component, hit point, hidden selection and reflector they name, plus the scripts' memory points, against `MSE_v3.blend`. **It passes.** It was also run against deliberately broken copies and caught all 7 planted errors.
+  `blender --background MSE_v3.blend --python Arma/check_mse_rig.py -- Arma/FST_Vehicles_Land_APC_MSE` (needs `pip install armaclass`).
+- **Syntax:** both config files parse cleanly as Arma config. The four SQF files pass sqflint, except one false positive on `findIf` (sqflint predates the command; the Sabre's own `fn_updateSabreOwner.sqf` gets the identical warning).
+- **Not tested in game.** Nothing here has been loaded into Arma, packed or binarized. Expect to tune:
+  1. **Rotation directions.** If the ramp, a hatch or the VLS lids swing the wrong way, flip the sign of that animation's `angle1` in `model.cfg`.
+  2. **Ride height and drive feel.** The hidden wheel radius (`WHEEL_R` in `MSE_v3_build.py`) and the Sabre's 80 t tune.
+  3. **VLS launch.** That the missiles leave upward and turn onto a locked or lased target.
+  4. **Weapon balance and magazine counts.**
+  5. **Turret traverse.** It is a full 360°. Level, the barrel clips through the engine drum within ~46° of straight aft (visual only; the muzzle clears it). If that should be forbidden, use the commented `minTurn=-134; maxTurn=134;` in `config.cpp`.
+
+## Making the P3D (team)
+
+Export `MSE_v3.blend` with the Arma 3 Object Builder add-on (A3OB) as `FST_Vehicles_Land_APC_MSE_Model.p3d`:
+
+1. **Set each collection's LOD type.**
+
+   | Collection | A3OB LOD type |
+   |---|---|
+   | `LOD_Resolution_0` (joined into one mesh) | Resolution 0 |
+   | `LOD_Geometry` | Geometry (assign mass; add `autocenter = 0`) |
+   | `LOD_GeometryPhysX` | Geometry PhysX |
+   | `LOD_FireGeometry` | Fire Geometry |
+   | `LOD_HitPoints` | Hit-points |
+   | `LOD_Memory` | Memory |
+
+2. **Proxies.** Turn the empties in `Crew_Positions` into A3OB proxies with crew proxy models, using the index on each empty.
+3. **Missing LODs.** Add View Geometry, Shadow Volume, view-pilot / view-gunner / view-cargo, and lower resolution LODs (drop the `*_rivets` objects, springs and greebles first).
+
+## Still to do (team)
+
+- **Textures and materials.** The MSE texture set and `.rvmat`s, then the `Damage` class (normal, damaged, destroyed per material, Sabre style), `hiddenSelectionsTextures`, the editor picture and the map icon.
+- **Sounds.** MSE uses the Sabre's `TX180` engine layers as placeholders. Repulsor hum and power-up/down sounds can replace them later; the horns can be added as `CfgSounds` in a `Sounds\` `.hpp` when wanted.
+- **Interior.** An interior and its view LODs; the hull is still a closed shell.
+- **Mass and handling.** Mass, then handling tuned in game.
+- **The name.** Then rename every `MSE` placeholder.
+
+## Files
+
+- `MSE_v3.blend` is the model (Blender 5.2); `MSE_v3_build.py` rebuilds it from scratch (also Blender 4.2+).
+- `MSE_v3_render_previews.py` re-renders the previews, including the two rig views (`rig_fire_geometry`, `rig_points`).
+- `Arma/` holds the addon and the checker.
+- v1 and v2 keep their own files in this folder.
