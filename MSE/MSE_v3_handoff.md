@@ -32,12 +32,11 @@ FST_Vehicles_Land_APC_MSE/
   Functions/fn_startMSEOwner.sqf     one controller on the vehicle's owner (Sabre epoch scheme)
   Functions/fn_updateMSEOwner.sqf    10 Hz: VLS lids, VLS rocket hiding, Sabre hull rule
   Functions/fn_waterHover.sqf        keeps it upright and on the surface over water
-  Sounds/MSE_*_v1.ogg                engine, repulsor, weapon, servo and VLS lid sounds, set v1 (see Sounds)
+  Sounds/MSE_*_v2.ogg                engine, lift-fan, weapon, servo and VLS lid sounds, set v2 (see Sounds)
   FST_Vehicles_Land_APC_MSE_Model.p3d   (to export from MSE_v3.blend with A3OB, see below)
 MSE/Arma/check_mse_rig.py            checks configs vs model (see Verified)
-MSE/Arma/make_mse_sounds_v1.py       regenerates the engine and repulsor sounds (numpy + ffmpeg)
-MSE/Arma/make_mse_weapon_sounds_v1.py   regenerates the weapon sounds
-MSE/Arma/make_mse_servo_sounds_v1.py    regenerates the turret servo and VLS lid sounds
+MSE/Arma/make_mse_sounds_v2.py       regenerates all 20 sounds, set v2 (numpy + ffmpeg)
+MSE/Arma/make_mse_*sounds_v1.py      the v1 generators, kept for comparison (v2 reuses their helpers)
 ```
 
 **Dependencies** (`requiredAddons`): `FST_Common`, `FST_Core`, `FST_Vehicles_Weapons` (weapon bases), `FST_Vehicles_Land_SabreAPC` (the shared armor status display and its `fn_showVehicleArmorStatus.sqf`), `A3_Armor_F_Gamma`. Through those it also uses 3AS (cannon and weapon bases and bolt impacts) and FST_Sounds (the Sabre missile's explosion sound set). `A3_Sounds_F` supplies the vanilla curves and 3D processing the MSE weapon sound sets use.
@@ -58,63 +57,73 @@ MSE/Arma/make_mse_servo_sounds_v1.py    regenerates the turret servo and VLS lid
 - **Actions:** lower/raise ramp (from behind the vehicle), open/close the driver's hatch (driver only).
 - **Horns are left off**, as asked.
 
-## Sounds (set v1)
+## Sounds (set v2)
 
-MSE has its own engine and repulsor sounds, synthesized from scratch by `Arma/make_mse_sounds_v1.py` (rerun it to regenerate; it is deterministic). They replace the Sabre's `TX180` engine sounds that v3 first borrowed as placeholders. All are Ogg Vorbis at 44.1 kHz. Exterior sounds are mono so Arma places them in 3D; interior sounds are stereo and muffled.
+All 20 MSE sounds come from `Arma/make_mse_sounds_v2.py`, which synthesizes them from scratch. Rerun it to regenerate; it is deterministic. All are Ogg Vorbis at 44.1 kHz. Exterior and weapon sounds are mono so Arma places them in 3D; interior sounds are stereo and muffled.
+
+**v2 replaces set v1, which read too sci-fi and too light.** v1 had synth drones, a blaster "zap" and energy whines. v2 treats the MSE as a real heavy hover vehicle:
+- a gas turbine driving big lift fans (think hovercraft or an LCAC)
+- a real 50 mm autocannon and real missiles
+- hydraulic turret drives
+- thick armored VLS lids
+
+Every sound has more weight below 250 Hz, but stays full-range. Each is balanced to a target split of energy across sub (<60 Hz), low (60–250 Hz), mid (250 Hz–2 kHz) and high (>2 kHz), because the mids are where the ear judges loudness, and small speakers and headsets cannot play sub-bass at all. Each sound is also loudness-limited for density. The v1 files are gone from the addon (they are in git history), and the v1 demos stay in `previews/` for comparison.
 
 | File | What it is | Length |
 |---|---|---|
-| `MSE_EngineStart_v1.ogg` | relay clunk, a charge-up sweep, then the drum and repulsor field spinning up | 3.6 s |
-| `MSE_EngineStop_v1.ogg` | spin-down, a falling discharge whine, a final relay click | 3.4 s |
-| `MSE_EngineLoop_Ext_v1.ogg` / `_Int_v1` | the engine drum: generator hum, turbine whine from its fins, a rotor throb | 4 s loop |
-| `MSE_RepulsorHum_Ext_v1.ogg` / `_Int_v1` | the hover field: a buzzy ~72 Hz drone that slowly beats ("wobbles"), with a shimmer on top | 4 s loop |
-| `MSE_RepulsorThrust_Ext_v1.ogg` / `_Int_v1` | repulsor airflow rush with a slow swirl and a thin energy whine | 4 s loop |
+| `MSE_EngineStart_v2.ogg` | starter motor winding up, a heavy ignition whump, then turbine and fans spooling up | 4.4 s |
+| `MSE_EngineStop_v2.ogg` | turbine and fans spooling down, then the hull settling onto its skids with a thud | 4.0 s |
+| `MSE_EngineLoop_Ext_v2.ogg` / `_Int_v2` | gas turbine and drivetrain: combustion/exhaust roar, a rough gearbox drone, a subtle compressor whine | 4 s loop |
+| `MSE_RepulsorHum_Ext_v2.ogg` / `_Int_v2` | the "repulsors" as lift fans: 58 Hz blade-pass thrum, air chopped at the blade rate, deep unsteady rumble | 4 s loop |
+| `MSE_RepulsorThrust_Ext_v2.ogg` / `_Int_v2` | a heavy rush of displaced air with gusts and a little grit | 4 s loop |
+| `MSE_Cannon50_Shot_01..03_v2.ogg` | a real 50 mm round: supersonic crack, a big low muzzle boom, the blast's mid "slap", then the breech cycling with a heavy clank ~45 ms later; 3 variations played at random | 1.0 s |
+| `MSE_Cannon50_Tail_01..02_v2.ogg` | the report over distance: low, rolling, thunder-like, with terrain echoes | 4.2 s |
+| `MSE_VLS_Launch_01..02_v2.ogg` | cold-launch ejection thump, motor ignition bang, then the harsh crackling roar climbing away and dulling | 4.0 s |
+| `MSE_VLS_MissileFly_v2.ogg` | solid rocket motor in flight: broadband roar with low rumble and crackle | 2 s loop |
+| `MSE_TurretServo_v2.ogg` | turret traverse drive: a noisy motor, gearbox rumble chopped at the ring-gear tooth rate, irregular backlash rattle, a little hydraulic hiss | 2 s loop |
+| `MSE_GunServo_v2.ogg` | gun elevation drive: lighter, with more hydraulic hiss | 2 s loop |
+| `MSE_VLS_LidsOpen_v2.ogg` | pressure release, hydraulic actuator, then eight thick steel lids clunking open in a ripple | 2.0 s |
+| `MSE_VLS_LidsClose_v2.ogg` | actuator, eight heavier slams as the lids seat, then the locking bolts | 2.0 s |
 
-How `config.cpp` (`class Sounds`) plays them:
+How the config plays them (unchanged from v1 apart from the file names and two volumes):
+- **Engine and fans (`class Sounds`):**
+  - engine pitch and level follow rpm
+  - the fan thrum plays whenever the engine runs and lifts a little with speed
+  - the airflow rises with throttle and speed, and is silent when parked
+  - start/stop are gated like the Sabre's
+- **Weapons (`CfgSoundShaders` / `CfgSoundSets`):**
+  - every 50 mm fire mode plays a shot set (heard out to 1.8 km) plus a tail set (3.5 km)
+  - both VLS modes play the launch set, and the missile's `soundFly` is the motor loop
+  - the sets use vanilla curves, 3D processing and distance filters, with a little random pitch per shot
+  - explosions and impacts stay the Sabre's and 3AS's
+- **Volumes:** the cannon shot shader is raised to `volume=2.6` (from 1.8) and the tail to 1.6 (from 1.4). The v2 shot files hold their peaks under -2 dB, so the extra punch is added in the config, where Arma mixes without clipping. Every other v2 file is already 2–4 dB louder than its v1.
+- **Turret drives:** the turret uses the turret servo for traverse and the gun servo for elevation; the commander's sight uses the gun servo pitched up and quieter.
+- **VLS lids:** `fn_updateMSEOwner` plays the lid sounds with `playSound3D`, which every machine hears. It plays once per open or close, from the owner only, so the sound is never doubled, and a machine that takes over ownership starts from the lids' current state, so nothing plays on handover.
 
-- **Engine:** pitch 0.92–1.25× and level follow rpm.
-- **Hum:** on whenever the engine runs; it lifts slightly in pitch with speed.
-- **Thrust:** rises with throttle and speed, and is silent when parked.
-- **Start/stop:** gated exactly as the Sabre's, since it is the same drivetrain.
+`previews/MSE_sounds_v2_demo.ogg` plays a short 41 s sortie: start, idle, turret slew and gun lay, two 3-round bursts, lids open, a launch, lids close, a drive out and back, and stop.
 
-`previews/MSE_sounds_v1_demo.ogg` plays start, idle, drive off, cruise, slow down and stop with the layers blended roughly as the config blends them in game; it is a listening sample, not a game file.
+**Checked here:**
 
-### Weapon sounds
+- **v1 → v2 tonal balance** (% energy sub / low / mid / high):
 
-Made by `Arma/make_mse_weapon_sounds_v1.py`. All are mono Ogg Vorbis at 44.1 kHz, 3D-positioned.
+  | Sound | v1 | v2 |
+  |---|---|---|
+  | Cannon shot | 30/28/38/4 | about 42/33/20/5 |
+  | Engine loop | 1/66/33/0 | 30/45/22/3 |
+  | Lift fans | 4/80/16/0 | 30/50/17/3 |
+  | Missile in flight | 2/30/54/15 | 18/39/32/11 |
 
-| File | What it is |
-|---|---|
-| `MSE_Cannon50_Shot_01..03_v1.ogg` | 50 mm bolt: a sharp crack, a chest punch and the falling metallic blaster "zap" (about 1335 Hz down to 235 Hz in 0.3 s) with a plasma sizzle; 3 variations played at random |
-| `MSE_Cannon50_Tail_01..02_v1.ogg` | the same shot dulled by distance, with terrain echoes and a long rumble (3.2 s) |
-| `MSE_VLS_Launch_01..02_v1.ogg` | cell ejection pop, motor ignition, then the roar climbing away and dulling overhead (3.4 s) |
-| `MSE_VLS_MissileFly_v1.ogg` | the missile motor in flight, a seamless 2 s loop |
+- **Less synthetic:** the share of energy above 200 Hz sitting in a few pure tones, which is what made v1 sound synthetic, dropped:
 
-How `config.cpp` plays them:
+  | Sound | v1 | v2 |
+  |---|---|---|
+  | Engine loop | 100% | 41% |
+  | Lift fans | 97% | 37% |
+  | Missile in flight | 52% | 11% |
+  | Turret servo | 96% | 40% |
 
-- **Cannon:** `CfgSoundShaders` / `CfgSoundSets` define three sets. Every fire mode of both 50 mm cannons plays `FST_MSE_Cannon50_Shot_SoundSet` (heard out to 1.8 km) and `FST_MSE_Cannon50_Tail_SoundSet` (3.5 km) together.
-- **VLS:** both of its modes play `FST_MSE_VLS_Launch_SoundSet`, and the VLS missile's `soundFly` is the motor loop.
-- **Shared settings:** the sets use vanilla Arma's sound curve, 3D processing and distance filtering for medium weapons, with a little random pitch per shot.
-- **Kept from the mod:** explosions and impacts stay as they were: the Sabre missile's explosion set and the 3AS bolt impacts.
-
-`previews/MSE_weapons_v1_demo.ogg` plays four cannon shots, then a VLS launch flying off.
-
-### Servo and VLS lid sounds
-
-Made by `Arma/make_mse_servo_sounds_v1.py`. All are mono Ogg Vorbis at 44.1 kHz, 3D-positioned.
-
-| File | What it is | Used by |
-|---|---|---|
-| `MSE_TurretServo_v1.ogg` | heavy electric drive (140 Hz whine and harmonics), gear-mesh buzz, rumble and backlash ticks; a seamless 2 s loop | `MainTurret` `soundServo` (turret traverse) |
-| `MSE_GunServo_v1.ogg` | a lighter, higher drive (260 Hz); a seamless 2 s loop | `MainTurret` `soundServoVertical` (gun elevation), and the commander's sight at a higher pitch and lower volume |
-| `MSE_VLS_LidsOpen_v1.ogg` | pneumatic release, actuator whir rising, then the eight lids clunking open in a ripple across the cells (1.8 s) | `fn_updateMSEOwner` |
-| `MSE_VLS_LidsClose_v1.ogg` | actuator whir falling, eight heavier clunks as the lids seat, then the latches clicking home (1.8 s) | `fn_updateMSEOwner` |
-
-**Where the lid sounds play from.** The lids are driven by the owner-local controller, not by an animation the game plays on its own, so the controller also plays their sounds. It plays them with `playSound3D`, which every machine hears, once each time the lids' target changes (the gunner selecting or leaving the VLS). The owner alone plays it, so the sound is not doubled. A machine that takes over ownership starts from the lids' current state, so no stray sound plays on handover.
-
-`previews/MSE_servos_v1_demo.ogg` plays a turret slew, a gun elevation, then the lids opening and closing.
-
-**Checked here:** the loops are exactly 4.000 s and join without a click after Vorbis encoding (each seam step is no bigger than an ordinary sample step). Levels sit at -17 to -21 dB RMS with headroom and nothing clips. The hum carries most of its energy in 80–300 Hz, so it still reads on small speakers. The start sound rises and the stop falls, as designed. The weapon sounds attack in under 1 ms. The three shot variants really differ (waveform correlation about 0.1). Their peaks are kept at -1.2 dB or below after encoding, because Vorbis overshoots sharp transients and a shot normalized closer to full scale decoded above it and would clip. How it all sits against gunfire and other vehicles can only be judged in game; tune the volume numbers in `class Sounds` (the second value of each `sound[]`) or regenerate with different recipes.
+- **Clean files:** loops are seamless (every seam step is within about one ordinary sample step). No file reaches full scale after Vorbis encoding.
+- **Not judged in game.** How it all sits against other vehicles and gunfire can only be judged in game. Tune the volume numbers in `class Sounds` (the second value of each `sound[]`), the `volume` of each sound shader and the lid `playSound3D` volume, or change a recipe in the generator and rerun it.
 
 ## What v3 changed in the model
 
@@ -166,7 +175,7 @@ Export `MSE_v3.blend` with the Arma 3 Object Builder add-on (A3OB) as `FST_Vehic
 ## Still to do (team)
 
 - **Textures and materials.** The MSE texture set and `.rvmat`s, then the `Damage` class (normal, damaged, destroyed per material, Sabre style), `hiddenSelectionsTextures`, the editor picture and the map icon.
-- **Sounds.** Engine, repulsor, weapon, turret servo and VLS lid sounds are done (set v1, above); judge and tune them in game. Still open: the horns (add them as `CfgSounds` in a `Sounds\` `.hpp` when wanted), and MSE-specific explosions if the Sabre's and 3AS's do not fit.
+- **Sounds.** Engine, lift-fan, weapon, turret servo and VLS lid sounds are done (set v2, above); judge and tune them in game. Still open: the horns (add them as `CfgSounds` in a `Sounds\` `.hpp` when wanted), and MSE-specific explosions if the Sabre's and 3AS's do not fit.
 - **Interior.** An interior and its view LODs; the hull is still a closed shell.
 - **Mass and handling.** Mass, then handling tuned in game.
 - **The name.** Then rename every `MSE` placeholder.

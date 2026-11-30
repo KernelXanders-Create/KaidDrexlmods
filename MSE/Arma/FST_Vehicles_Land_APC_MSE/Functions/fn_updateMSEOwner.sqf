@@ -16,8 +16,8 @@ private _lastLids=_vehicle getVariable ["FST_mseVlsLidTarget",round (_vehicle an
 if (_lids!=_lastLids) then {
     _vehicle setVariable ["FST_mseVlsLidTarget",_lids];
     private _file=[
-        "FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_LidsClose_v1.ogg",
-        "FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_LidsOpen_v1.ogg"
+        "FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_LidsClose_v2.ogg",
+        "FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_LidsOpen_v2.ogg"
     ] select _lids;
     playSound3D [_file,_vehicle,false,getPosASL _vehicle,2,1,150];
 };
