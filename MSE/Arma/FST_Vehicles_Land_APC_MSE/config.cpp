@@ -20,7 +20,8 @@ class CfgPatches
 			"FST_Core",
 			"FST_Vehicles_Weapons",
 			"FST_Vehicles_Land_SabreAPC",
-			"A3_Armor_F_Gamma"
+			"A3_Armor_F_Gamma",
+			"A3_Sounds_F"
 		};
 		requiredVersion=0.1;
 		units[]=
@@ -107,6 +108,90 @@ class Optics_Gunner_MBT_01: Optics_Armored
 // Persistent in-vehicle armor display; populated by fn_showSabreArmorStatus.sqf.
 
 // ------------------------------------------------------------
+// Weapon sounds (MSE weapon sound set v1, made by MSE/Arma/make_mse_weapon_sounds_v1.py).
+// The 50 mm cannon plays a shot (near) and a tail (echo rolling off terrain) together; the VLS
+// plays a launch. Shot variations are picked at random. Curves, 3D processing and distance
+// filters are vanilla Arma 3 classes (A3_Sounds_F). Explosions and impacts stay the Sabre's/3AS's.
+// ------------------------------------------------------------
+class CfgSoundShaders
+{
+	class FST_MSE_Cannon50_Shot_SoundShader
+	{
+		samples[]=
+		{
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Shot_01_v1.ogg",1},
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Shot_02_v1.ogg",1},
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Shot_03_v1.ogg",1}
+		};
+		volume=1.8;
+		range=1800;
+		rangeCurve[]={{0,1},{600,0.7},{1800,0}};
+	};
+	class FST_MSE_Cannon50_Tail_SoundShader
+	{
+		samples[]=
+		{
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Tail_01_v1.ogg",1},
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Tail_02_v1.ogg",1}
+		};
+		volume=1.4;
+		range=3500;
+		rangeCurve[]={{0,0.5},{300,1},{3500,0}};
+	};
+	class FST_MSE_VLS_Launch_SoundShader
+	{
+		samples[]=
+		{
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_Launch_01_v1.ogg",1},
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_Launch_02_v1.ogg",1}
+		};
+		volume=2;
+		range=2500;
+		rangeCurve[]={{0,1},{800,0.6},{2500,0}};
+	};
+};
+
+class CfgSoundSets
+{
+	class FST_MSE_Cannon50_Shot_SoundSet
+	{
+		soundShaders[]={"FST_MSE_Cannon50_Shot_SoundShader"};
+		volumeFactor=1;
+		volumeCurve="InverseSquare2Curve";
+		sound3DProcessingType="WeaponMediumShot3DProcessingType";
+		distanceFilter="weaponShotDistanceFreqAttenuationFilter";
+		frequencyRandomizer=0.04;
+		spatial=1;
+		doppler=0;
+		loop=0;
+	};
+	class FST_MSE_Cannon50_Tail_SoundSet
+	{
+		soundShaders[]={"FST_MSE_Cannon50_Tail_SoundShader"};
+		volumeFactor=1;
+		volumeCurve="InverseSquare2Curve";
+		sound3DProcessingType="WeaponMediumShotTail3DProcessingType";
+		distanceFilter="weaponShotTailDistanceFreqAttenuationFilter";
+		frequencyRandomizer=0.03;
+		spatial=1;
+		doppler=0;
+		loop=0;
+	};
+	class FST_MSE_VLS_Launch_SoundSet
+	{
+		soundShaders[]={"FST_MSE_VLS_Launch_SoundShader"};
+		volumeFactor=1;
+		volumeCurve="InverseSquare2Curve";
+		sound3DProcessingType="WeaponMediumShot3DProcessingType";
+		distanceFilter="weaponShotDistanceFreqAttenuationFilter";
+		frequencyRandomizer=0.03;
+		spatial=1;
+		doppler=0;
+		loop=0;
+	};
+};
+
+// ------------------------------------------------------------
 // Weapons. Kept in this addon so the vehicle is self-contained; they can move into
 // FST_Vehicles_Weapons later. Balance numbers are first-pass placeholders scaled from the Sabre.
 // ------------------------------------------------------------
@@ -153,6 +238,7 @@ class CfgAmmo
 		missileLockCone = 180;
 		missileKeepLockedCone = 180;
 		initTime = 0.15;
+		soundFly[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_MissileFly_v1.ogg",1.4,1,900};	// MSE motor loop in flight
 	};
 };
 
@@ -194,7 +280,11 @@ class CfgWeapons
 		class medium;
 		class far;
 	};
-	class FST_VW_Sabre_LG_MissileLauncher;
+	class FST_VW_Sabre_LG_MissileLauncher
+	{
+		class Player;
+		class TopDown;
+	};
 	class Laserdesignator_mounted;
 
 	// Slower, heavier than the Sabre's 30 mm.
@@ -203,11 +293,11 @@ class CfgWeapons
 		displayName = "$STR_FST_MSE_WPN_50MM";
 		magazines[] = {"FST_VW_MSE_60Rnd_50mm_HE_Bolts"};
 		discreteDistanceCameraPoint = "gunnerview";
-		class manual: manual {reloadTime = 0.75;};
-		class close: close {reloadTime = 0.75;};
-		class short: short {reloadTime = 0.75;};
-		class medium: medium {reloadTime = 0.75;};
-		class far: far {reloadTime = 0.75;};
+		class manual: manual {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_MSE_Cannon50_Shot_SoundSet","FST_MSE_Cannon50_Tail_SoundSet"};};};
+		class close: close {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_MSE_Cannon50_Shot_SoundSet","FST_MSE_Cannon50_Tail_SoundSet"};};};
+		class short: short {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_MSE_Cannon50_Shot_SoundSet","FST_MSE_Cannon50_Tail_SoundSet"};};};
+		class medium: medium {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_MSE_Cannon50_Shot_SoundSet","FST_MSE_Cannon50_Tail_SoundSet"};};};
+		class far: far {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_MSE_Cannon50_Shot_SoundSet","FST_MSE_Cannon50_Tail_SoundSet"};};};
 	};
 	class FST_VW_MSE_50mm_AP_Cannon: FST_VW_MSE_50mm_Cannon
 	{
@@ -219,6 +309,14 @@ class CfgWeapons
 		displayName = "$STR_FST_MSE_WPN_VLS";
 		magazines[] = {"FST_VW_MSE_8Rnd_VLS_Missiles"};
 		magazineReloadTime = 30;
+		class Player: Player
+		{
+			class StandardSound {soundSetShot[] = {"FST_MSE_VLS_Launch_SoundSet"};};
+		};
+		class TopDown: TopDown
+		{
+			class StandardSound {soundSetShot[] = {"FST_MSE_VLS_Launch_SoundSet"};};
+		};
 	};
 };
 
