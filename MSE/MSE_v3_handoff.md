@@ -32,11 +32,13 @@ FST_Vehicles_Land_APC_MSE/
   Functions/fn_startMSEOwner.sqf     one controller on the vehicle's owner (Sabre epoch scheme)
   Functions/fn_updateMSEOwner.sqf    10 Hz: VLS lids, VLS rocket hiding, Sabre hull rule
   Functions/fn_waterHover.sqf        keeps it upright and on the surface over water
+  Sounds/MSE_*_v1.ogg                engine and repulsor sound set v1 (see Sounds)
   FST_Vehicles_Land_APC_MSE_Model.p3d   (to export from MSE_v3.blend with A3OB, see below)
 MSE/Arma/check_mse_rig.py            checks configs vs model (see Verified)
+MSE/Arma/make_mse_sounds_v1.py       regenerates the sound set (numpy + ffmpeg)
 ```
 
-**Dependencies** (`requiredAddons`): `FST_Common`, `FST_Core`, `FST_Vehicles_Weapons` (weapon bases), `FST_Vehicles_Land_SabreAPC` (the shared armor status display and its `fn_showVehicleArmorStatus.sqf`), `A3_Armor_F_Gamma`. Through those it also uses 3AS (cannon and weapon bases) and FST_Sounds (the Sabre's engine sounds and weapon sound sets).
+**Dependencies** (`requiredAddons`): `FST_Common`, `FST_Core`, `FST_Vehicles_Weapons` (weapon bases), `FST_Vehicles_Land_SabreAPC` (the shared armor status display and its `fn_showVehicleArmorStatus.sqf`), `A3_Armor_F_Gamma`. Through those it also uses 3AS (cannon and weapon bases) and FST_Sounds (the Sabre's weapon sound sets).
 
 ## How it works
 
@@ -53,6 +55,29 @@ MSE/Arma/check_mse_rig.py            checks configs vs model (see Verified)
 - **Kept from the Sabre:** TFAR intercom channels, ACE cargo (90) and refuel point, airlift (`tas_canBlift`), lock and incoming-missile warnings, AMV exhaust effect.
 - **Actions:** lower/raise ramp (from behind the vehicle), open/close the driver's hatch (driver only).
 - **Horns are left off**, as asked.
+
+## Sounds (set v1)
+
+MSE has its own engine and repulsor sounds, synthesized from scratch by `Arma/make_mse_sounds_v1.py` (rerun it to regenerate; it is deterministic). They replace the Sabre's `TX180` engine sounds that v3 first borrowed as placeholders. All are Ogg Vorbis at 44.1 kHz. Exterior sounds are mono so Arma places them in 3D; interior sounds are stereo and muffled.
+
+| File | What it is | Length |
+|---|---|---|
+| `MSE_EngineStart_v1.ogg` | relay clunk, a charge-up sweep, then the drum and repulsor field spinning up | 3.6 s |
+| `MSE_EngineStop_v1.ogg` | spin-down, a falling discharge whine, a final relay click | 3.4 s |
+| `MSE_EngineLoop_Ext_v1.ogg` / `_Int_v1` | the engine drum: generator hum, turbine whine from its fins, a rotor throb | 4 s loop |
+| `MSE_RepulsorHum_Ext_v1.ogg` / `_Int_v1` | the hover field: a buzzy ~72 Hz drone that slowly beats ("wobbles"), with a shimmer on top | 4 s loop |
+| `MSE_RepulsorThrust_Ext_v1.ogg` / `_Int_v1` | repulsor airflow rush with a slow swirl and a thin energy whine | 4 s loop |
+
+How `config.cpp` (`class Sounds`) plays them:
+
+- **Engine:** pitch 0.92–1.25× and level follow rpm.
+- **Hum:** on whenever the engine runs; it lifts slightly in pitch with speed.
+- **Thrust:** rises with throttle and speed, and is silent when parked.
+- **Start/stop:** gated exactly as the Sabre's, since it is the same drivetrain.
+
+`previews/MSE_sounds_v1_demo.ogg` plays start, idle, drive off, cruise, slow down and stop with the layers blended roughly as the config blends them in game; it is a listening sample, not a game file.
+
+**Checked here:** the loops are exactly 4.000 s and join without a click after Vorbis encoding (each seam step is no bigger than an ordinary sample step). Levels sit at -17 to -21 dB RMS with headroom and nothing clips. The hum carries most of its energy in 80–300 Hz, so it still reads on small speakers. The start sound rises and the stop falls, as designed. How it all sits against gunfire and other vehicles can only be judged in game; tune the volume numbers in `class Sounds` (the second value of each `sound[]`) or regenerate with different recipes.
 
 ## What v3 changed in the model
 
@@ -73,7 +98,7 @@ Fire Geometry colours: hull gray, front armor red, left wall blue, right wall cy
 
 ## Verified here, and what is not
 
-- **Configs vs model:** `check_mse_rig.py` parses `config.cpp` and `model.cfg` and checks every bone, section, animation axis, memory point, Fire Geometry component, hit point, hidden selection and reflector they name, plus the scripts' memory points, against `MSE_v3.blend`. **It passes.** It was also run against deliberately broken copies and caught all 7 planted errors.
+- **Configs vs model:** `check_mse_rig.py` parses `config.cpp` and `model.cfg` and checks every bone, section, animation axis, memory point, Fire Geometry component, hit point, hidden selection and reflector they name, plus the scripts' memory points, against `MSE_v3.blend`. It also checks that every MSE sound file `config.cpp` plays is in the addon's `Sounds` folder. **It passes.** It was also run against deliberately broken copies and caught every planted error (7 rig errors, then a missing sound file).
   `blender --background MSE_v3.blend --python Arma/check_mse_rig.py -- Arma/FST_Vehicles_Land_APC_MSE` (needs `pip install armaclass`).
 - **Syntax:** both config files parse cleanly as Arma config. The four SQF files pass sqflint, except one false positive on `findIf` (sqflint predates the command; the Sabre's own `fn_updateSabreOwner.sqf` gets the identical warning).
 - **Not tested in game.** Nothing here has been loaded into Arma, packed or binarized. Expect to tune:
@@ -104,7 +129,7 @@ Export `MSE_v3.blend` with the Arma 3 Object Builder add-on (A3OB) as `FST_Vehic
 ## Still to do (team)
 
 - **Textures and materials.** The MSE texture set and `.rvmat`s, then the `Damage` class (normal, damaged, destroyed per material, Sabre style), `hiddenSelectionsTextures`, the editor picture and the map icon.
-- **Sounds.** MSE uses the Sabre's `TX180` engine layers as placeholders. Repulsor hum and power-up/down sounds can replace them later; the horns can be added as `CfgSounds` in a `Sounds\` `.hpp` when wanted.
+- **Sounds.** Engine and repulsor sounds are done (set v1, above); judge and tune them in game. Still open: the horns (add them as `CfgSounds` in a `Sounds\` `.hpp` when wanted), a turret traverse servo (the vanilla `servo_best` plays for now) and MSE-specific weapon sounds (the cannon and VLS use the Sabre's sound sets).
 - **Interior.** An interior and its view LODs; the hull is still a closed shell.
 - **Mass and handling.** Mass, then handling tuned in game.
 - **The name.** Then rename every `MSE` placeholder.
