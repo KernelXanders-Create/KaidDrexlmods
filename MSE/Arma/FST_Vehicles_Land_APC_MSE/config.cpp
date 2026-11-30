@@ -973,7 +973,8 @@ class CfgVehicles
 				turretInfoType="RscWeaponRangeZeroing";
 				discreteDistance[]={100,200,300,400,500,600,700,800,900,1000,1100,1200,1300,1400,1500,1600,1700,1800,1900,2000};
 				discreteDistanceInitIndex=2;
-				soundServo[]={"A3\Sounds_F\vehicles\armor\noises\servo_best",0.01,1,50};
+				soundServo[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_TurretServo_v1.ogg",0.6,1,60};		// MSE servo set v1: turret drive
+				soundServoVertical[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_GunServo_v1.ogg",0.45,1,40};	// gun elevation
 				memoryPointGunnerOptics="gunnerview";
 				gunnerOpticsEffect[]={};
 				gunnerForceOptics=1;
@@ -1102,7 +1103,8 @@ class CfgVehicles
 						turretInfoType="RscOptics_crows";
 						stabilizedInAxes=3;
 						showCrewAim=2;
-						soundServo[]={"A3\Sounds_F\vehicles\armor\noises\servo_best",0.01,1,50};
+						soundServo[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_GunServo_v1.ogg",0.3,1.15,25};		// commander sight: lighter, higher
+						soundServoVertical[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_GunServo_v1.ogg",0.25,1.25,25};
 						gunnerOpticsModel="\A3\weapons_f\reticle\Optics_Commander_02_F";
 						gunnerOutOpticsModel="";
 						gunnerForceOptics=0;
