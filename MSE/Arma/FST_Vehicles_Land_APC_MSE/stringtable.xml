@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MSE (placeholder name). Rename STR_FST_MSE_NAME once the vehicle has a name. -->
+<Project name="FST_Vehicles_Land_APC_MSE">
+	<Package name="MSE">
+		<Container name="Vehicle">
+			<Key ID="STR_FST_MSE_NAME"><English>MSE Hover IFV (Placeholder)</English></Key>
+			<Key ID="STR_FST_MSE_LIBRARY"><English>Repulsorlift infantry fighting vehicle. 3 crew and 13 passengers, 50 mm bolt cannon and an 8-cell vertical launch system.</English></Key>
+			<Key ID="STR_FST_MSE_GUNNER"><English>Gunner</English></Key>
+			<Key ID="STR_FST_MSE_COMMANDER"><English>Commander</English></Key>
+		</Container>
+		<Container name="Weapons">
+			<Key ID="STR_FST_MSE_WPN_50MM"><English>50mm Bolt Cannon</English></Key>
+			<Key ID="STR_FST_MSE_WPN_50MM_AP"><English>50mm Bolt Cannon (AP)</English></Key>
+			<Key ID="STR_FST_MSE_WPN_VLS"><English>VLS Missiles</English></Key>
+			<Key ID="STR_FST_MSE_MAG_50MM_HE"><English>60Rnd 50mm HE Bolts</English></Key>
+			<Key ID="STR_FST_MSE_MAG_50MM_AP"><English>40Rnd 50mm AP Bolts</English></Key>
+			<Key ID="STR_FST_MSE_MAG_VLS"><English>8Rnd VLS Missiles</English></Key>
+		</Container>
+		<Container name="HitPoints">
+			<Key ID="STR_FST_MSE_HIT_FRONT_ARMOR"><English>Front Armor</English></Key>
+			<Key ID="STR_FST_MSE_HIT_LEFT_ARMOR"><English>Left Armor Wall</English></Key>
+			<Key ID="STR_FST_MSE_HIT_RIGHT_ARMOR"><English>Right Armor Wall</English></Key>
+			<Key ID="STR_FST_MSE_HIT_REAR_ARMOR"><English>Rear Armor</English></Key>
+			<Key ID="STR_FST_MSE_HIT_BOTTOM_ARMOR"><English>Belly Armor</English></Key>
+			<Key ID="STR_FST_MSE_HIT_ENGINE"><English>Engine Drum</English></Key>
+			<Key ID="STR_FST_MSE_HIT_FUEL"><English>Power Cells</English></Key>
+			<Key ID="STR_FST_MSE_HIT_REAR_DOOR"><English>Rear Ramp</English></Key>
+			<Key ID="STR_FST_MSE_HIT_LEFT_REPULSOR"><English>Left Repulsors</English></Key>
+			<Key ID="STR_FST_MSE_HIT_RIGHT_REPULSOR"><English>Right Repulsors</English></Key>
+		</Container>
+		<Container name="Actions">
+			<Key ID="STR_FST_MSE_ACTION_OPEN_RAMP"><English>Lower Ramp</English></Key>
+			<Key ID="STR_FST_MSE_ACTION_CLOSE_RAMP"><English>Raise Ramp</English></Key>
+			<Key ID="STR_FST_MSE_ACTION_OPEN_DRIVER_HATCH"><English>Open Driver Hatch</English></Key>
+			<Key ID="STR_FST_MSE_ACTION_CLOSE_DRIVER_HATCH"><English>Close Driver Hatch</English></Key>
+		</Container>
+	</Package>
+</Project>
