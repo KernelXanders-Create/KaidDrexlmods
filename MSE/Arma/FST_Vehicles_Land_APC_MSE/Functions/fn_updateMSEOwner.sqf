@@ -11,6 +11,16 @@ private _lids=[0,1] select (_weapon==_vls);
 if (abs ((_vehicle animationSourcePhase "vls_hatches")-_lids)>0.01) then {
     _vehicle animateSource ["vls_hatches",_lids,true];
 };
+// Lid sound once per open/close. playSound3D is heard on every machine, so the owner alone plays it.
+private _lastLids=_vehicle getVariable ["FST_mseVlsLidTarget",round (_vehicle animationSourcePhase "vls_hatches")];
+if (_lids!=_lastLids) then {
+    _vehicle setVariable ["FST_mseVlsLidTarget",_lids];
+    private _file=[
+        "FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_LidsClose_v2.ogg",
+        "FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_LidsOpen_v2.ogg"
+    ] select _lids;
+    playSound3D [_file,_vehicle,false,getPosASL _vehicle,2,1,150];
+};
 
 // VLS rockets: cells empty in order 1..8 as the loaded magazine runs down, and refill on a
 // reload or rearm. weaponState reports the loaded magazine's ammo for the gunner's turret [0].

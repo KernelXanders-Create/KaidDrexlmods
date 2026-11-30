@@ -108,7 +108,8 @@ class Optics_Gunner_MBT_01: Optics_Armored
 // Persistent in-vehicle armor display; populated by fn_showSabreArmorStatus.sqf.
 
 // ------------------------------------------------------------
-// Weapon sounds (MSE weapon sound set v1, made by MSE/Arma/make_mse_weapon_sounds_v1.py).
+// Weapon sounds (MSE sound set v2, made by MSE/Arma/make_mse_sounds_v2.py: a real 50 mm
+// autocannon and missiles, heavier and less sci-fi than v1).
 // The 50 mm cannon plays a shot (near) and a tail (echo rolling off terrain) together; the VLS
 // plays a launch. Shot variations are picked at random. Curves, 3D processing and distance
 // filters are vanilla Arma 3 classes (A3_Sounds_F). Explosions and impacts stay the Sabre's/3AS's.
@@ -119,11 +120,11 @@ class CfgSoundShaders
 	{
 		samples[]=
 		{
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Shot_01_v1.ogg",1},
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Shot_02_v1.ogg",1},
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Shot_03_v1.ogg",1}
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Shot_01_v2.ogg",1},
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Shot_02_v2.ogg",1},
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Shot_03_v2.ogg",1}
 		};
-		volume=1.8;
+		volume=2.6;		// v2 files keep peaks under -2 dB; the extra punch is added here, where Arma mixes without clipping
 		range=1800;
 		rangeCurve[]={{0,1},{600,0.7},{1800,0}};
 	};
@@ -131,10 +132,10 @@ class CfgSoundShaders
 	{
 		samples[]=
 		{
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Tail_01_v1.ogg",1},
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Tail_02_v1.ogg",1}
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Tail_01_v2.ogg",1},
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Tail_02_v2.ogg",1}
 		};
-		volume=1.4;
+		volume=1.6;
 		range=3500;
 		rangeCurve[]={{0,0.5},{300,1},{3500,0}};
 	};
@@ -142,8 +143,8 @@ class CfgSoundShaders
 	{
 		samples[]=
 		{
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_Launch_01_v1.ogg",1},
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_Launch_02_v1.ogg",1}
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_Launch_01_v2.ogg",1},
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_Launch_02_v2.ogg",1}
 		};
 		volume=2;
 		range=2500;
@@ -238,7 +239,7 @@ class CfgAmmo
 		missileLockCone = 180;
 		missileKeepLockedCone = 180;
 		initTime = 0.15;
-		soundFly[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_MissileFly_v1.ogg",1.4,1,900};	// MSE motor loop in flight
+		soundFly[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_MissileFly_v2.ogg",1.4,1,900};	// MSE motor loop in flight
 	};
 };
 
@@ -485,71 +486,72 @@ class CfgVehicles
 		accelAidForceCoef=0.35;
 		accelAidForceYOffset=0;
 		accelAidForceSpd=0.9;
-		// MSE sound set v1 (Sounds\, made by MSE/Arma/make_mse_sounds_v1.py). Three layers:
-		//   engine  - the drum's generator hum and turbine whine; pitch and level follow rpm
-		//   hum     - the repulsor field, on whenever the engine runs; pitch lifts a little with speed
-		//   thrust  - repulsor airflow rush; rises with throttle and speed, silent when parked
+		// MSE sound set v2 (Sounds\, made by MSE/Arma/make_mse_sounds_v2.py). Three layers:
+		//   engine  - the drum's gas turbine and drivetrain rumble; pitch and level follow rpm
+		//   hum     - the repulsor lift fans' blade thrum and turbulence, on whenever the engine runs;
+		//             pitch lifts a little with speed
+		//   thrust  - displaced-air roar; rises with throttle and speed, silent when parked
 		// Start/stop gating is the Sabre's, tuned for this same drivetrain. Exterior files are mono
 		// (positioned in 3D), interior files stereo and muffled.
 		class Sounds
 		{
 			class EngineOnExt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStart_v1.ogg",2,1,600};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStart_v2.ogg",2,1,600};
 				frequency = "1";
 				volume = "engineOn*camPos*((rpm / 2640) factor[(0 / 2640),(300 / 2640)])*((rpm / 2640) factor[(850 / 2640),(650 / 2640)])";
 			};
 			class EngineOnInt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStart_v1.ogg",1.2,1};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStart_v2.ogg",1.2,1};
 				frequency = "1";
 				volume = "0.6*engineOn*(1-camPos)*((rpm / 2640) factor[(0 / 2640),(300 / 2640)])*((rpm / 2640) factor[(850 / 2640),(650 / 2640)])";
 			};
 			class EngineOffExt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStop_v1.ogg",2,1,600};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStop_v2.ogg",2,1,600};
 				frequency = "1";
 				volume = "(1-engineOn)*camPos*((rpm / 2640) factor[(0 / 2640),(700 / 2640)])";
 			};
 			class EngineOffInt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStop_v1.ogg",1.2,1};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStop_v2.ogg",1.2,1};
 				frequency = "1";
 				volume = "0.6*(1-engineOn)*(1-camPos)*((rpm / 2640) factor[(0 / 2640),(700 / 2640)])";
 			};
 			class EngineExt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineLoop_Ext_v1.ogg",2.2,1,600};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineLoop_Ext_v2.ogg",2.2,1,600};
 				frequency = "0.92 + 0.33*((rpm / 2640) factor[(850 / 2640),(2640 / 2640)])";
 				volume = "engineOn*camPos*((rpm / 2640) factor[(500 / 2640),(850 / 2640)])*(0.55 + 0.45*((rpm / 2640) factor[(850 / 2640),(2640 / 2640)]))";
 			};
 			class EngineInt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineLoop_Int_v1.ogg",1.6,1};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineLoop_Int_v2.ogg",1.6,1};
 				frequency = "0.92 + 0.33*((rpm / 2640) factor[(850 / 2640),(2640 / 2640)])";
 				volume = "engineOn*(1-camPos)*((rpm / 2640) factor[(500 / 2640),(850 / 2640)])*(0.55 + 0.45*((rpm / 2640) factor[(850 / 2640),(2640 / 2640)]))";
 			};
 			class RepulsorHumExt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorHum_Ext_v1.ogg",2,1,400};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorHum_Ext_v2.ogg",2,1,400};
 				frequency = "0.97 + 0.08*(speed factor[0,20])";
 				volume = "engineOn*camPos*((rpm / 2640) factor[(300 / 2640),(850 / 2640)])";
 			};
 			class RepulsorHumInt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorHum_Int_v1.ogg",1.4,1};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorHum_Int_v2.ogg",1.4,1};
 				frequency = "0.97 + 0.08*(speed factor[0,20])";
 				volume = "engineOn*(1-camPos)*((rpm / 2640) factor[(300 / 2640),(850 / 2640)])";
 			};
 			class RepulsorThrustExt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorThrust_Ext_v1.ogg",2.4,1,500};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorThrust_Ext_v2.ogg",2.4,1,500};
 				frequency = "0.85 + 0.40*(thrust factor[0.05,1])";
 				volume = "engineOn*camPos*(0.25 + 0.75*(thrust factor[0.05,1]))*((thrust factor[0.02,0.25]) max (speed factor[1,12]))";
 			};
 			class RepulsorThrustInt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorThrust_Int_v1.ogg",1.4,1};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorThrust_Int_v2.ogg",1.4,1};
 				frequency = "0.85 + 0.40*(thrust factor[0.05,1])";
 				volume = "engineOn*(1-camPos)*(0.25 + 0.75*(thrust factor[0.05,1]))*((thrust factor[0.02,0.25]) max (speed factor[1,12]))";
 			};
@@ -973,7 +975,8 @@ class CfgVehicles
 				turretInfoType="RscWeaponRangeZeroing";
 				discreteDistance[]={100,200,300,400,500,600,700,800,900,1000,1100,1200,1300,1400,1500,1600,1700,1800,1900,2000};
 				discreteDistanceInitIndex=2;
-				soundServo[]={"A3\Sounds_F\vehicles\armor\noises\servo_best",0.01,1,50};
+				soundServo[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_TurretServo_v2.ogg",0.6,1,60};		// MSE sound set v2: turret drive
+				soundServoVertical[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_GunServo_v2.ogg",0.45,1,40};	// gun elevation
 				memoryPointGunnerOptics="gunnerview";
 				gunnerOpticsEffect[]={};
 				gunnerForceOptics=1;
@@ -1102,7 +1105,8 @@ class CfgVehicles
 						turretInfoType="RscOptics_crows";
 						stabilizedInAxes=3;
 						showCrewAim=2;
-						soundServo[]={"A3\Sounds_F\vehicles\armor\noises\servo_best",0.01,1,50};
+						soundServo[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_GunServo_v2.ogg",0.3,1.15,25};		// commander sight: lighter, higher
+						soundServoVertical[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_GunServo_v2.ogg",0.25,1.25,25};
 						gunnerOpticsModel="\A3\weapons_f\reticle\Optics_Commander_02_F";
 						gunnerOutOpticsModel="";
 						gunnerForceOptics=0;

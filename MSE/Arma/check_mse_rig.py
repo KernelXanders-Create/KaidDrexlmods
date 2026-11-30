@@ -148,10 +148,14 @@ for cname, c in mse.items():
 
 # ---- sounds: every MSE sound file the config plays (vehicle sounds, sound shaders, missile
 # soundFly) is in the addon, and every FST_MSE_ sound set / shader that is used is defined
-raw = open(os.path.join(ADDON, "config.cpp"), encoding="utf-8").read()
-for rel in sorted(set(re.findall(r'FST_Vehicles_Land_APC_MSE\\(Sounds\\[^"]+)"', raw))):
-    if not os.path.isfile(os.path.join(ADDON, rel.replace("\\", os.sep))):
-        problems.append(f"config: sound file '{rel}' missing from the addon")
+# (the scripts too: fn_updateMSEOwner plays the VLS lid sounds with playSound3D)
+fn_dir = os.path.join(ADDON, "Functions")
+sources = ["config.cpp"] + [os.path.join("Functions", f) for f in sorted(os.listdir(fn_dir))]
+for src in sources:
+    raw = open(os.path.join(ADDON, src), encoding="utf-8").read()
+    for rel in sorted(set(re.findall(r'FST_Vehicles_Land_APC_MSE\\(Sounds\\[^"]+)"', raw))):
+        if not os.path.isfile(os.path.join(ADDON, rel.replace("\\", os.sep))):
+            problems.append(f"{src}: sound file '{rel}' missing from the addon")
 sets = cfg.get("CfgSoundSets", {})
 shaders = cfg.get("CfgSoundShaders", {})
 for path, k, v in walk(cfg):
