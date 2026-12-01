@@ -7,5 +7,11 @@
 | `SUDDRA_KERNEL_RETURN_JOB3.zip` | JOB_3 water and stilt kit | all ten pieces drafted (v1); class names to confirm in the editor; no engine tests run |
 | `SUDDRA_KERNEL_RETURN_JOB4_v1.zip` | JOB_4 new builds | NEW 1 Cauldron Refinery full spec (v1); NEW 2 Moraine Citadel outline (v1) |
 | `SUDDRA_KERNEL_RETURN_JOB5_v1.zip` | JOB_5 ops 5-8, coverage, parity | ops 5-8 to the site rules at sketch level; coverage grid and map; parity with fixes (v1) |
+| `SUDDRA_KERNEL_RETURN_OPS36_DROP2_v1.zip` | Ops 3-6 on the drop 2 ground | final planner plans for ops 3-6 with checks; all 40 ground changes to pack v10; approaches check (22 / 10 / 7 / 1); 6-M4 town joins; ops 7-8 hand-off (v1, 27 Nov) |
+| `SUDDRA_KERNEL_SCRIPTS_OPS36_DROP2_v1.zip` | Scripts behind the ops 3-6 return | planner and op modules, pack builders base to v10 with their inputs, the ops 5-8, approaches, town and hand-off checks; how each pack and plan was run (v1, 27 Nov). The one zip here with scripts |
+| `SUDDRA_KERNEL_RETURN_OPS36_DROP2_v2.zip` | Ops 3-6 on the drop 2 ground | replaces v1: adds the 6-M4 FOB and gun seats (G1); op 5-6 plan files carry the reviewed approaches (v2, 27 Nov) |
+| `SUDDRA_KERNEL_SCRIPTS_OPS36_DROP2_v2.zip` | Scripts behind the ops 3-6 return | replaces v1: adds the reviewed approaches module and the 6-M4 guard seat script (v2, 27 Nov) |
+| `SUDDRA_KERNEL_RETURN_OPS36_DROP2_v3.zip` | Ops 3-6 on the drop 2 ground | replaces v2: adds the 5-13 hamlet point, stubs and guards (H1-H3), the house fit, and the AI and player ways in for every off-net pad (X1-X3) (v3, 27 Nov) |
+| `SUDDRA_KERNEL_SCRIPTS_OPS36_DROP2_v3.zip` | Scripts behind the ops 3-6 return | replaces v2: adds the 5-13 hamlet, house fit and ways-in scripts (v3, 27 Nov) |
 
 Each zip has its own README on top. Data and proposals only; no scripts.

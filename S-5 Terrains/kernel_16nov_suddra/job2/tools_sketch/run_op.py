@@ -17,9 +17,10 @@ for f_ in ("pads_op1", "pads_op2"):
         if p_.get("hx") and p_.get("hy") and p_.get("comp") and p_["comp"] not in BUILT: BUILT[p_["comp"]] = (p_["hx"], p_["hy"], p_.get("site"))
 
 op = importlib.import_module(sys.argv[1]); OUT = sys.argv[2]; os.makedirs(OUT, exist_ok=True)
-N = sys.argv[1].replace("op", "").rstrip("s")     # op3s -> 3 (the sketch dry-run files)
+N = "".join(ch for ch in sys.argv[1].replace("op", "") if ch.isdigit())     # op3s / op3r -> 3 (sketch and drop 2 run files)
 D = world.objectives(); R = {s["id"]: s for s in D["sites"]}
 P = planner.Plan(op.BOX)
+P.min_margin = getattr(op, "ROUTE_MARGIN", 0)
 for k_, v_ in getattr(op, "PLAN_KW", {}).items(): setattr(P, k_, v_)     # per-op router settings (none change a rule)
 log = []
 
@@ -212,7 +213,7 @@ def trunk_leg(prev_list, a_xy, a_z, v, leg, k, key):
                         links=[pid, key], margin=margin, post=[tuple(a_xy)] if v is not None else None, own_ids=(pid, key))
             if r is None: continue
             ok = (r["max_cut_fill_m"] <= 4.0 and r["max_grade_pct"] <= leg["grade"] * 100 + 0.05 and r["clash_points"] == 0 and r["in_water_points"] <= 3
-                  and r["junction_step_max_m"] <= JMAX and house_clear(r) >= 3.0)
+                  and r["junction_step_max_m"] <= leg.get("jmax", JMAX) and house_clear(r) >= 3.0)     # a leg may allow a ramp piece at its start (leg "jmax")
             if ok: return r, (px, py, pz, pid)
             log.append(f"trunk leg {k} to {key} from {pid} (margin {margin}): grade {r['max_grade_pct']} %, cut/fill {r['max_cut_fill_m']} m, pad clash {r['clash_points']} {r['clash_with']}, junction {r['junction_step_max_m']} m, water {r['in_water_points']}")
     return None, None
@@ -324,6 +325,14 @@ def seat_astride():
         d0, r, x, y, yaw, z, ch, inside, jj, ii, angs_best = best
         near_ = [k for k in range(len(r["points"])) if pol_of(x, y, hx, hy, yaw).buffer(1.5 + r["width_m"] / 2 + 3.5).contains(_Pt(r["points"][k]))]
         for k in near_: r["points_z"][k] = round(z, 3)      # every road point whose band reaches the pad (+1.5 m) takes the pad's level
+        if near_ and getattr(op, "ASTRIDE_RAMP_PCT", None):     # re-run v2 decision 1 (HUMAN): ramp the flattened stretch back to the road's own profile
+            g_ = op.ASTRIDE_RAMP_PCT / 100.0; Pz = r["points_z"]; Px = r["points"]
+            for k0, step_ in ((max(near_), 1), (min(near_), -1)):
+                k = k0 + step_
+                while 0 <= k < len(Pz):
+                    ds_ = math.dist(Px[k], Px[k - step_]); lo_, hi_ = Pz[k - step_] - g_ * ds_, Pz[k - step_] + g_ * ds_
+                    if lo_ <= Pz[k] <= hi_: break
+                    Pz[k] = round(min(max(Pz[k], lo_), hi_), 3); k += step_
         r.setdefault("astride", []).append(sid)
         st = dict(id=sid, name=name, comp=comp, x=round(x, 1), y=round(y, 1), yaw=round(yaw), hx=hx, hy=hy, z=round(z, 3), cut_m=None, fill_m=None, max_change_m=round(ch, 2),
                   moved_m=round(d0), rough=(dx, dy), size_note=ev, water_ok=False, n_points=int(len(jj)), astride=dict(road=r["id"], axis_offset_m=0.0, max_angle_deg=round(max(angs_best), 1), passage_axis="local y (ASSUMED)"))
@@ -362,9 +371,11 @@ for phase in (0, 1):
             nodes[net] = []
             for r_ in EXT_ROADS:
                 ROADS_BY_ID[r_["id"]] = r_
+                if getattr(op, "JOIN_ONLY", None) and r_["id"] not in op.JOIN_ONLY: continue     # a narrowed search: only the named roads
                 nodes[net] += [n_ for n_ in own_nodes(r_, r_["id"]) if op.BOX[0] < n_[0] < op.BOX[1] and op.BOX[2] < n_[1] < op.BOX[3]] if not r_["id"].startswith("built:") else \
                                [n_ for n_ in level_nodes(r_["points"], r_["points_z"], r_["id"]) if op.BOX[0] < n_[0] < op.BOX[1] and op.BOX[2] < n_[1] < op.BOX[3]]
             served = [eid for eid, e in EXT.items() if any(Polygon(rect(e["x"], e["y"], e["hx"], e["hy"], e["yaw"])).distance(LineString(r_["points"])) <= 15.0 for r_ in EXT_ROADS)]
+            if getattr(op, "JOIN_ONLY", None): served = [eid for eid in served if eid in op.JOIN_ONLY]
             nodes[net] += [n_ for eid in served for n_ in pad_edge_nodes(EXT[eid], eid)]
         elif root in EXT:     # another op's pad: the net leaves it from its free edges (the edges its own op's road does not use)
             e = EXT[root]; a_ = math.radians(e["yaw"]); ex_ = np.array([math.cos(a_), -math.sin(a_)]); ey_ = np.array([math.sin(a_), math.cos(a_)])
@@ -400,6 +411,8 @@ for phase in (0, 1):
         done = False
         tries = [(q, 450, e) for q in picked[:2] for e in (0, 1)] + [(q, 900, e) for q in picked[:3] for e in (0, 1)]
         if pass_no > 0: tries += [(q, 1500, e) for q in picked[:12] for e in (0, 1, 2)]
+        if sid in getattr(op, "ALL_EDGES", ()): tries += [(q, 1500, e) for q in picked[:12] for e in (2, 3)]     # ops 5-6 planner v2: pads whose facing edges are wet try every edge
+        if sid in getattr(op, "SITE_MARGIN", {}): tries = [(q, op.SITE_MARGIN[sid], e) for q, _m, e in tries]      # a road known to wind far (5-12's 47.6 km, roads R5)
         if "_town" in s: tries = [(q, m_, e) for m_ in (450, 900, 1500) for q in picked[:4] for e in range(len(s["_town"]["ports"]))]
         for nd, margin, e_rank in tries:
             if "_town" in s:      # a town tries each of its road ports (street ends at the town's edge) in turn
@@ -416,14 +429,15 @@ for phase in (0, 1):
                 if zl is None: continue
                 rl = (r_own, r_own["points_z"]); P.uncommit(r_own); r_own["points_z"] = zl; P.recommit(r_own)
             t_r = time.time()
-            r = P.route(tuple(out), (nd[0], nd[1]), grade=getattr(op, "NET_GRADE", 0.14), width=7.0, za=s["z"], zb=nd[2], name=f"{sid}-{nd[3]}", kind="dirt", links=[sid, nd[3]], margin=margin, pre=[tuple(ep)], own_ids=(sid, nd[3]))
+            g_site = getattr(op, "SITE_GRADE", {}).get(sid)      # ops 5-6 planner P4 / P5 (HUMAN): a named road may route at its own grade, step limit = grade
+            r = P.route(tuple(out), (nd[0], nd[1]), grade=g_site or getattr(op, "NET_GRADE", 0.14), steep=1.0 if g_site else None, width=7.0, za=s["z"], zb=nd[2], name=f"{sid}-{nd[3]}", kind="dirt", links=[sid, nd[3]], margin=margin, pre=[tuple(ep)], own_ids=(sid, nd[3]))
             if os.environ.get("PLAN_VERBOSE"):
                 print(f"  {sid} -> {nd[3]} margin {margin} edge {e_rank}: {('no path ' + str(getattr(P, 'last_fail', ''))) if r is None else (r['max_cut_fill_m'], r['junction_step_max_m'], len(r['points']))} {time.time() - t_r:.0f} s", file=sys.stderr, flush=True)
             def undo():
                 if rl: P.uncommit(rl[0]); rl[0]["points_z"] = rl[1]; P.recommit(rl[0])
             if r is None: undo(); continue
-            if r["max_cut_fill_m"] > 4.0 or r["max_grade_pct"] > 14.05 or r["clash_points"] > 0 or r["in_water_points"] or r["junction_step_max_m"] > JMAX or house_clear(r) < 3.0:
-                log.append(f"road {sid} -> {nd[3]}: rejected (grade {r['max_grade_pct']} %, cut/fill {r['max_cut_fill_m']} m, pad clash {r['clash_points']} {r['clash_with']}, junction step {r['junction_step_max_m']} m, water {r['in_water_points']}, house {round(house_clear(r), 1)} m)"); undo(); continue
+            if r["max_cut_fill_m"] > 4.0 or r["max_grade_pct"] > 14.05 or r["clash_points"] > 0 or r["in_water_points"] or r["junction_step_max_m"] > getattr(op, "SITE_JMAX", {}).get(sid, JMAX) or house_clear(r) < 3.0:
+                log.append(f"road {sid} -> {nd[3]}: rejected (grade {r['max_grade_pct']} %, cut/fill {r['max_cut_fill_m']} m, pad clash {r['clash_points']} {r['clash_with']}, junction step {r['junction_step_max_m']} m, water {r['in_water_points']}, house {round(house_clear(r), 1)} m, joins at ({round(nd[0])}, {round(nd[1])}) net level {round(nd[2], 2)} m, road length {r.get('length_m')} m)"); undo(); continue     # the join point is logged (planner v3 P15)
             P.commit_road(r); ROADS_BY_ID[r["id"]] = r
             if rl:                # the re-levelled road's join points move with its new levels
                 rid_ = rl[0]["id"]; own_ = [n_ for n_ in nodes[net] if len(n_) > 4 and n_[4] == rid_][:1]
