@@ -3,10 +3,12 @@ A pinned seat has a 5 m search radius and one turn, so the planner keeps it wher
 Planner yaw is in 0-180 (a pad rectangle is the same turned 180), so the builder's 270 / 315 / 330 are 90 / 135 / 150.
 Hull axes (which side is the long one) are ASSUMED: the first number is the comp's local x."""
 import json, os
-_A = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../job5/drop2_check/pack7/artipad5f_435x208_v1.json")))["best"][0]
+_A = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../job5/drop2_check/pack7", os.environ.get("ARTIPAD", "artipad5f_435x208_v1.json"))))
+_AH = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../job5/drop2_check/pack7", os.environ.get("ARTIPAD", "artipad5f_435x208_v1.json"))))["hull_m"]
+_A = _A["best"][0]
 PIN = {   # id: (comp or None to keep, hx, hy, ev, xy, yaw)
  "5-F":    (None, 68.0, 39.0, "REAL HULL: 136 x 78 m at the builder's seat (pack 7 OPS56-17 5-F A, HUMAN)", (3000.0, 11000.0), 90),
- "5-F.3":  (None, 217.5, 104.0, "REAL HULL: 435 x 208 m on its v11 pad (OPS56-14 part 1 C, HUMAN; spot AI)", (_A["x"], _A["y"]), _A["yaw"]),
+ "5-F.3":  (None, _AH[0] / 2, _AH[1] / 2, f"REAL HULL: {_AH[0]:.0f} x {_AH[1]:.0f} m on its pack pad (OPS56-14 part 1 C, HUMAN; spot AI)", (_A["x"], _A["y"]), _A["yaw"]),
  "5-M1.2": (None, 20.5, 74.0, "REAL HULL: 41 x 148 m at the builder's seat (OPS56-17 5-M1 A, HUMAN)", (3400.0, 9472.0), 135),
  "5-08.2": (None, 29.9, 40.8, "KNOWN (built) pad size; seat moved 16 m NE (OPS56-15 B, HUMAN)", (4240.0, 13795.0), 90),
  "6-02":   (None, 84.0, 56.0, "REAL HULL: 168 x 112 m at the builder's seat (OPS56-17 6-02 A, HUMAN)", (12370.0, 11957.0), 150),
