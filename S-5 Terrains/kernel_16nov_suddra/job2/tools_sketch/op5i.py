@@ -2,3 +2,4 @@
 from op5e import *          # noqa: F401,F403
 import op5e, pack7_seats
 SITES, POINT_TARGETS, SITE_KW = pack7_seats.apply(op5e.SITES, dict(op5e.POINT_TARGETS))
+ALL_EDGES = tuple(op5e.ALL_EDGES) + ("5-F.3",)     # planner v2 run: the filled 5-F.3 pad faces water on its near edges, so it tries every edge
