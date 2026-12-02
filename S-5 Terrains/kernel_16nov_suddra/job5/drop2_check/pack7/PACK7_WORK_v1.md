@@ -91,13 +91,14 @@ Not given to the planner: the OPS56-16 adds (the builder seats them).
 | 2 | `planner_pack7_v2` (v11) | op 6 clean. Op 5: 5-M1.2 still had no pad, because its hull overlaps the planner's own 5-M1 and 5-M1.3 seats (0 m gap, MEASURED). 5-F.3 still had no road | 5-M1.2 becomes the op 5 trunk stop and is seated first. Land-link rule added to the pad search, giving pack v12 |
 | 3 | `planner_pack7_v3` (v12) | 5-M1.2 seated. 5-M1.3 had no pad within 144 m once the trunk took its ground (35 m away on open ground, MEASURED). 5-F.3 had no road: every edge midpoint opens onto water | access fill (pack v13); 5-M1.3 searched out to 150 m |
 | **4** | **`planner_pack7_v4` (v13)** | op 5 clean | — |
+| **5** | **`planner_pack7_v5` (v11), op 6 only** | the approaches re-check (section 5): 6-M2's 179-degree approach had no road. Kernel: re-route (HUMAN) | `op6g.py`: the 6-M2.2 tower joins the net before the arti-base's target point (AI), so its own road reaches the net toward 6-01 |
 
-### 4.2 Final plans: op 5 `planner_pack7_v4/op5`, op 6 `planner_pack7_v2/op6`
+### 4.2 Final plans: op 5 `planner_pack7_v4/op5`, op 6 `planner_pack7_v5/op6`
 
 | Op | Pack | Roads | Length | Worst grade | Only check not passed |
 |---|---|---|---|---|---|
 | 5 | v13 | 20 | 25.2 km | 12.8 % | One connected net: only 5-02 is not reached; it was already foot / boat / air in the v3 return |
-| 6 | v11 | 18 | 33.5 km | 13.8 % | One connected net: only 6-M3 is off the net (roads R2, accepted) |
+| 6 | v11 | 18 | 33.9 km | 13.8 % | One connected net: only 6-M3 is off the net (roads R2, accepted) |
 
 All MEASURED from each plan's checks file. Every other check passes. Before pack 7 (v3 return), op 5 had 19 roads, 24.4 km, 12.8 %, and op 6 had 18 roads, 33.0 km, 13.8 %.
 
@@ -106,12 +107,24 @@ All MEASURED from each plan's checks file. Every other check passes. Before pack
   - Junction steps are all 0.25 m or less, and no ramp is needed.
   - 5-F.3 joins the fortress by a 112 m road.
   - 5-M1.2 is at the builder's seat (level +0.5). 5-M1 is at (3385, 9385) and 5-M1.3 at (3330, 9330), both turned 135.
+- **Op 6:**
+  - The 6-03 join step is 0.32 m. That is within your P7 ramp allowance (0.7 m; the ramp spec covers a 0.67 m rise). The other join steps are 0.26 m or less.
+  - The 6-M2.2 → 6-01 road is 1,231 m long, worst grade 7.4 %.
 - **6-02 roads (OPS56-17 A):** the 6-02 → 6-M2 road no longer runs north past 7-M2. Its nearest pass to 7-M2's members (op 7-8 layout seats) is now:
   - 1,207 m from the Medium Logistics Base, whose size is ASSUMED (before: 63 m);
   - 1,328 m from the Turbolaser Tower;
   - 1,390 m from the Landing Position.
 
   The 6-M4 → 6-02 road comes no closer than 878 m. All MEASURED, member edge to road centre line.
+- **For Comedian (ops 7-8): the 7-M2 pass has moved, not gone.** The road from the arti-base's new spot north of 6-M2 (OPS56-14 part 2 A) winds 5.9 km to the 6-M2.2 tower. It passes 7-M2's members at these distances (MEASURED, member edge to road centre line):
+
+  | 7-M2 member | Distance |
+  |---|---|
+  | Medium Logistics Base (size ASSUMED) | 67 m |
+  | Landing Position | 102 m |
+  | Turbolaser Tower | 148 m |
+
+  The old 6-02 → 6-M2 road passed at 63 m. No other op 6 road comes within 150 m of any ops 7-8 member.
 
 ### 4.3 6-M2 arti-base: the builder's spot and our ground disagree (a question for the builder)
 - On pack v11, a 394 x 167 m rectangle at (11691, 12065) is 95-98 % at or under +0.5 m at every turn, and dips to -0.3 to -2.0 m (MEASURED).
@@ -121,20 +134,22 @@ All MEASURED from each plan's checks file. Every other check passes. Before pack
 - If the builder's outline is wet there too, this comes back to Kernel as a call.
 
 ## 5. Approaches re-check (`approaches36/approaches36_pack7_v1.json`)
-`approach36.py` was run on op 3 `run_a6`, op 4 v5, op 5 pack 7 pass 4 and op 6 pack 7 pass 2. Its tolerance is 45 degrees (ASSUMED in the script).
+`approach36.py` was run on op 3 `run_a6`, op 4 v5 and op 5 pack 7 pass 4. Op 6 was checked twice: on pass 2 (`approaches36_pack7_v1.json`) and on pass 5, the final (`approaches36_pack7_v2.json`). Its tolerance is 45 degrees (ASSUMED in the script).
 
-| Result | Before (v4) | Now |
-|---|---|---|
-| A road leaves the site on that side | 22 | 20 |
-| No road at the site | 10 | 10 |
-| No road on that side | 7 | 9 |
-| Not a land way | 1 | 1 |
+| Result | Before (v4) | Op 6 pass 2 | Final (op 6 pass 5) |
+|---|---|---|---|
+| A road leaves the site on that side | 22 | 20 | 21 |
+| No road at the site | 10 | 10 | 10 |
+| No road on that side | 7 | 9 | 8 |
+| Not a land way | 1 | 1 | 1 |
 
-Two approaches lost their road, both as a result of the pack 7 picks (MEASURED):
+On pass 2, two approaches lost their road, both as a result of the pack 7 picks (MEASURED):
 - **5-M3 North-west Battery, approach at 117 degrees:** the 5-M3 → 5-08 road now leaves 55 degrees off it.
 - **6-M2 Terrace Batteries, approach at 179 degrees:** the 6-M2.2 → 6-M2 road leaves 55 degrees off it, now that the arti-base stands 456 m north.
 
-Kernel's calls on these two are in `PACK7_ANSWERS` (rows "approach 5-M3" and "approach 6-M2").
+Kernel's calls (`PACK7_ANSWERS_v5.md`, rows "approach 5-M3" and "approach 6-M2"):
+- **5-M3: accept (HUMAN).** The approach is recorded as "no road on that side" by Kernel's decision.
+- **6-M2: re-route (HUMAN).** Done in pass 5. The 6-M2.2 → 6-01 road now leaves at 191 degrees, 12 degrees off the approach (MEASURED).
 
 ## 6. Not done here
 - The tree sweep, gap check and facing check from the 29 Nov lessons. Those are the builder's checks on the built sites.

@@ -15,3 +15,4 @@
 | `SUDDRA_KERNEL_SCRIPTS_OPS36_DROP2_v3.zip` | Scripts behind the ops 3-6 return | replaces v2: adds the 5-13 hamlet, house fit and ways-in scripts (v3, 27 Nov) |
 
 Each zip has its own README on top. Data and proposals only; no scripts.
+| `SUDDRA_KERNEL_RETURN_PACK7_v1.zip` | Pack 7 answers and the work they opened | every dated pack 7 call answered (29, 30, OPS56-7 to -18); pack v13 ground (P16 dropped, 5-F arti pad and access fill); op 5 and op 6 plans; approaches re-check (v1, 2 Dec) |
