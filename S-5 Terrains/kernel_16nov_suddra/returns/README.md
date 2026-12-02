@@ -13,6 +13,6 @@
 | `SUDDRA_KERNEL_SCRIPTS_OPS36_DROP2_v2.zip` | Scripts behind the ops 3-6 return | replaces v1: adds the reviewed approaches module and the 6-M4 guard seat script (v2, 27 Nov) |
 | `SUDDRA_KERNEL_RETURN_OPS36_DROP2_v3.zip` | Ops 3-6 on the drop 2 ground | replaces v2: adds the 5-13 hamlet point, stubs and guards (H1-H3), the house fit, and the AI and player ways in for every off-net pad (X1-X3) (v3, 27 Nov) |
 | `SUDDRA_KERNEL_SCRIPTS_OPS36_DROP2_v3.zip` | Scripts behind the ops 3-6 return | replaces v2: adds the 5-13 hamlet, house fit and ways-in scripts (v3, 27 Nov) |
+| `SUDDRA_KERNEL_RETURN_PACK7_v1.zip` | Pack 7 answers and the work they opened | every dated pack 7 call answered (29, 30, OPS56-7 to -18); pack v13 ground (P16 dropped, 5-F arti pad and access fill); op 5 and op 6 plans; approaches re-check (v1, 2 Dec) |
 
 Each zip has its own README on top. Data and proposals only; no scripts.
-| `SUDDRA_KERNEL_RETURN_PACK7_v1.zip` | Pack 7 answers and the work they opened | every dated pack 7 call answered (29, 30, OPS56-7 to -18); pack v13 ground (P16 dropped, 5-F arti pad and access fill); op 5 and op 6 plans; approaches re-check (v1, 2 Dec) |
