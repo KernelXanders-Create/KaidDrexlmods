@@ -109,7 +109,7 @@ def place_sites(only=None, skip=()):
         # sizes to try: your built pad of the same composition first (MEASURED), then the op file's size (with its stated basis)
         sizes = []
         bk = comp if comp in BUILT else comp.split(" + ")[0] if comp.split(" + ")[0] in BUILT else None
-        if bk and (abs(BUILT[bk][0] - hx) > 0.5 or abs(BUILT[bk][1] - hy) > 0.5) and not ev.startswith("REDUCED: the stack"):
+        if bk and (abs(BUILT[bk][0] - hx) > 0.5 or abs(BUILT[bk][1] - hy) > 0.5) and not ev.startswith("REDUCED: the stack") and not ev.startswith("REAL HULL"):     # pack 7: a comp seated at its real hull skips the Thirra pad size
             sizes.append((BUILT[bk][0], BUILT[bk][1], f"KNOWN (built): your {BUILT[bk][2]} pad of {bk}, {2 * BUILT[bk][0]:.0f} x {2 * BUILT[bk][1]:.0f} m"))
         sizes.append((hx, hy, ev if not bk or sizes == [] else f"REDUCED: your built pad ({BUILT[bk][2]}, {2 * BUILT[bk][0]:.0f} x {2 * BUILT[bk][1]:.0f} m) holds 4 m nowhere within {rad * 2.4:.0f} m; this {2 * hx:.0f} x {2 * hy:.0f} m pad needs a trimmed composition. Was: {ev}"))
         s = None

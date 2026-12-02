@@ -1,0 +1,131 @@
+{
+ "pack": "/tmp/claude-0/-home-user-KaidDrexlmods/26af07e0-d6a7-5929-a785-5af4721599ef/scratchpad/packs/v9",
+ "hull_m": [
+  394.0,
+  167.0
+ ],
+ "rules": "Pack 7 OPS56-14 part 1 (C, HUMAN; spot: builder picks the least earthwork beside the fortress, AI).\nSearches a levelled pad for the [Burnzy] CIS Arti-base + Flower Tower 2 at its real size beside the 5-F Mini Fortress\nat the builder's seat (OPS56-17 5-F A, HUMAN). Usage: artipad5f.py <pack> <hx> <hy> <out.json>\nRules: pad = hull + 1.5 m; level = median ground under the pad, never below +0.75 m (the pack's fill level);\nclear of the fortress hull and the 5-F trench line by SEP 17 m; 'beside' = hull gap to the fortress no more than GAP_MAX (ASSUMED 150 m);\nclear of every other op 5 pad of the v4 plan by 17 m. Score = cut + fill (m3). Every volume is MEASURED on the pack grid (5 m cells).",
+ "n_candidates": 26695,
+ "best": [
+  {
+   "total_m3": 35281.25,
+   "x": 3180.0,
+   "y": 11030.0,
+   "yaw": 90,
+   "level_m": 0.75,
+   "cut_m3": 5462.5,
+   "fill_m3": 29818.75,
+   "ground_min_m": -1.69,
+   "ground_max_m": 2.37,
+   "gap_to_fortress_m": 57.5
+  },
+  {
+   "total_m3": 35327.0,
+   "x": 3180.0,
+   "y": 11020.0,
+   "yaw": 90,
+   "level_m": 0.75,
+   "cut_m3": 5604.75,
+   "fill_m3": 29722.25,
+   "ground_min_m": -1.64,
+   "ground_max_m": 2.37,
+   "gap_to_fortress_m": 57.5
+  },
+  {
+   "total_m3": 35346.5,
+   "x": 3370.0,
+   "y": 10790.0,
+   "yaw": 45,
+   "level_m": 0.75,
+   "cut_m3": 0.25,
+   "fill_m3": 35346.25,
+   "ground_min_m": -0.37,
+   "ground_max_m": 0.76,
+   "gap_to_fortress_m": 146.3
+  },
+  {
+   "total_m3": 35511.0,
+   "x": 3180.0,
+   "y": 11040.0,
+   "yaw": 90,
+   "level_m": 0.75,
+   "cut_m3": 5313.75,
+   "fill_m3": 30197.25,
+   "ground_min_m": -1.74,
+   "ground_max_m": 2.37,
+   "gap_to_fortress_m": 57.5
+  },
+  {
+   "total_m3": 35645.5,
+   "x": 3200.0,
+   "y": 11170.0,
+   "yaw": 105,
+   "level_m": 0.75,
+   "cut_m3": 11321.75,
+   "fill_m3": 24323.75,
+   "ground_min_m": -2.04,
+   "ground_max_m": 4.0,
+   "gap_to_fortress_m": 29.4
+  },
+  {
+   "total_m3": 35652.5,
+   "x": 3180.0,
+   "y": 11010.0,
+   "yaw": 90,
+   "level_m": 0.75,
+   "cut_m3": 5680.0,
+   "fill_m3": 29972.5,
+   "ground_min_m": -1.6,
+   "ground_max_m": 2.37,
+   "gap_to_fortress_m": 57.5
+  },
+  {
+   "total_m3": 35794.25,
+   "x": 3370.0,
+   "y": 10800.0,
+   "yaw": 45,
+   "level_m": 0.75,
+   "cut_m3": 0.0,
+   "fill_m3": 35794.25,
+   "ground_min_m": -0.51,
+   "ground_max_m": 0.4,
+   "gap_to_fortress_m": 142.4
+  },
+  {
+   "total_m3": 35914.75,
+   "x": 3180.0,
+   "y": 11050.0,
+   "yaw": 90,
+   "level_m": 0.75,
+   "cut_m3": 5182.25,
+   "fill_m3": 30732.5,
+   "ground_min_m": -2.12,
+   "ground_max_m": 2.37,
+   "gap_to_fortress_m": 57.5
+  },
+  {
+   "total_m3": 36094.75,
+   "x": 3180.0,
+   "y": 11000.0,
+   "yaw": 90,
+   "level_m": 0.75,
+   "cut_m3": 5687.0,
+   "fill_m3": 30407.75,
+   "ground_min_m": -0.88,
+   "ground_max_m": 2.37,
+   "gap_to_fortress_m": 57.5
+  },
+  {
+   "total_m3": 36102.5,
+   "x": 3350.0,
+   "y": 10770.0,
+   "yaw": 60,
+   "level_m": 0.75,
+   "cut_m3": 0.25,
+   "fill_m3": 36102.25,
+   "ground_min_m": -1.3,
+   "ground_max_m": 0.76,
+   "gap_to_fortress_m": 144.1
+  }
+ ]
+}
