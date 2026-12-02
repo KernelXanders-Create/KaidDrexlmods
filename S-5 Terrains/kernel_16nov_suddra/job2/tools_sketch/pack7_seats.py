@@ -36,5 +36,6 @@ def apply(sites, points):
             if sid == "5-M1.2": wm = True         # planner v2 run: its water rule (+0.3 m, 15 m off) fails here; lowest ground +0.28 m (MEASURED) passes the builder's +0.25 dry rule
         elif sid in NEAR:      # planner v2 run: the 394 x 167 m rectangle is 95 % at or under +0.5 m here on our ground (MEASURED); the builder's
             points[sid] = NEAR[sid][4]; continue   # real-outline seat is theirs, so the road goes to the builder's spot as a target point (pad NOT MEASURED)
+        if sid == "5-M1.3": rad = 150     # planner pass 3: no pad within 144 m once the trunk road to 5-M1.2 holds its ground; the open ground alone has one 35 m away (MEASURED)
         out.append((sid, name, comp, hx, hy, ev, xy, rad, wm))
     return out, points, kw

@@ -1,0 +1,27 @@
+/home/user/KaidDrexlmods/S-5 Terrains/kernel_16nov_suddra/job2/tools_sketch/planner.py:273: RuntimeWarning: invalid value encountered in add
+  mid = np.where(np.isfinite(lo), (lo + hi) / 2, gz)
+5-M1.3: NO PAD FOUND within 144 m at 60 x 82 m
+road 5-03 -> 5-M1.2: rejected (grade 8.7 %, cut/fill 1.17 m, pad clash 1 ['5-03'], junction step 0.93 m, water 0, house 1000000000.0 m, joins at (5146, 7799) net level 1.1 m, road length 15963 m)
+road 5-03 -> 5-M1.2: rejected (grade 8.1 %, cut/fill 1.31 m, pad clash 0 [], junction step 1.23 m, water 0, house 1000000000.0 m, joins at (5146, 7799) net level 1.1 m, road length 15922 m)
+road 5-03 -> 5-M1.2: rejected (grade 8.7 %, cut/fill 1.17 m, pad clash 1 ['5-03'], junction step 0.93 m, water 0, house 1000000000.0 m, joins at (5146, 7799) net level 1.1 m, road length 15963 m)
+road 5-03 -> 5-M1.2: rejected (grade 8.1 %, cut/fill 1.31 m, pad clash 0 [], junction step 1.23 m, water 0, house 1000000000.0 m, joins at (5146, 7799) net level 1.1 m, road length 15922 m)
+road 5-F.2 -> 5-F: rejected (grade 48.3 %, cut/fill 2.56 m, pad clash 0 [], junction step 0.0 m, water 0, house 1000000000.0 m, joins at (2995, 11072) net level 5.0 m, road length 25 m)
+road 5-08 -> 5-03: rejected (grade 12.2 %, cut/fill 0.74 m, pad clash 0 [], junction step 0.34 m, water 0, house 1000000000.0 m, joins at (4270, 14643) net level 4.9 m, road length 1910 m)
+road 5-08 -> 5-03: rejected (grade 12.8 %, cut/fill 0.7 m, pad clash 0 [], junction step 0.46 m, water 0, house 1000000000.0 m, joins at (4270, 14643) net level 4.9 m, road length 1989 m)
+road 5-08.2 -> 5-08: rejected (grade 0.0 %, cut/fill 0.3 m, pad clash 3 ['5-08.2'], junction step 0.0 m, water 0, house 1000000000.0 m, joins at (4240, 13844) net level 2.93 m, road length 15 m)
+road 5-M2.4 -> 5-03: rejected (grade 12.8 %, cut/fill 2.24 m, pad clash 0 [], junction step 0.59 m, water 0, house 1000000000.0 m, joins at (2497, 12282) net level 4.05 m, road length 8309 m)
+road 5-M2.4 -> 5-03: rejected (grade 10.1 %, cut/fill 2.25 m, pad clash 0 [], junction step 0.84 m, water 0, house 1000000000.0 m, joins at (2423, 12425) net level 6.08 m, road length 8147 m)
+road 5-M2.4 -> 5-03: rejected (grade 12.8 %, cut/fill 2.24 m, pad clash 0 [], junction step 0.62 m, water 0, house 1000000000.0 m, joins at (2538, 12128) net level 4.97 m, road length 8476 m)
+road 5-M2.4 -> 5-03: rejected (grade 10.1 %, cut/fill 2.24 m, pad clash 0 [], junction step 0.89 m, water 0, house 1000000000.0 m, joins at (2352, 12570) net level 4.0 m, road length 7983 m)
+road 5-M2.4 -> 5-03: rejected (grade 10.1 %, cut/fill 2.25 m, pad clash 0 [], junction step 0.59 m, water 0, house 1000000000.0 m, joins at (2581, 11974) net level 6.28 m, road length 8642 m)
+road 5-M2.4 -> 5-03: rejected (grade 12.0 %, cut/fill 2.24 m, pad clash 0 [], junction step 0.88 m, water 0, house 1000000000.0 m, joins at (2282, 12716) net level 2.38 m, road length 7821 m)
+road 5-M2.2 -> 5-M2.5: rejected (grade 0.0 %, cut/fill 0.0 m, pad clash 1 ['5-M2.2'], junction step 0.0 m, water 0, house 1000000000.0 m, joins at (3355, 12606) net level 0.94 m, road length 16 m)
+road 5-M2.2 -> 5-M2.5: rejected (grade 1.4 %, cut/fill 0.06 m, pad clash 8 ['5-M2.2'], junction step 0.0 m, water 0, house 1000000000.0 m, joins at (3355, 12606) net level 0.94 m, road length 53 m)
+road 5-M2.2 -> 5-M2.5: rejected (grade 0.0 %, cut/fill 0.0 m, pad clash 1 ['5-M2.2'], junction step 0.0 m, water 0, house 1000000000.0 m, joins at (3355, 12606) net level 0.94 m, road length 16 m)
+road 5-M2.2 -> 5-M2.5: rejected (grade 1.4 %, cut/fill 0.06 m, pad clash 8 ['5-M2.2'], junction step 0.0 m, water 0, house 1000000000.0 m, joins at (3355, 12606) net level 0.94 m, road length 53 m)
+road 5-M2.2 -> 5-M2.5: rejected (grade 0.0 %, cut/fill 0.0 m, pad clash 1 ['5-M2.2'], junction step 0.0 m, water 0, house 1000000000.0 m, joins at (3355, 12606) net level 0.94 m, road length 16 m)
+road 5-M2.2 -> 5-M2.5: rejected (grade 1.4 %, cut/fill 0.06 m, pad clash 8 ['5-M2.2'], junction step 0.0 m, water 0, house 1000000000.0 m, joins at (3355, 12606) net level 0.94 m, road length 53 m)
+road 5-M2.2 -> 5-M2.5: rejected (grade 1.7 %, cut/fill 0.06 m, pad clash 11 ['5-M2.2'], junction step 0.0 m, water 0, house 1000000000.0 m, joins at (3355, 12606) net level 0.94 m, road length 64 m)
+road for 5-F.3: NO ROUTE found to the op 5 net
+road for 5-02: NO ROUTE found to the op 5 net
+{'1 grid: pads at different levels >= 14 m (17 m diagonal; checked at 17 m)': 'PASS', '1 grid: road points vs pad points at another level (5 cm)': 'PASS', "1 grid: junction steps (a road joining the net meets the earlier road's points at another level; the earlier road keeps its level)": 'REPORT', '2 pad ground change <= 4.0 m': 'PASS', '3 roads: dirt grade <= 14 %': 'PASS', '3 roads: cut / fill <= 4 m (every grid point the road fixes)': 'PASS', '3 roads: one connected net per island': 'FAIL', '3 roads: no straight run over 150 m (within 1 m of the chord)': 'PASS', '3 roads: nothing built within 3 m of a road edge': 'PASS', '4 pads: no two within 12 m': 'PASS', '4 pads: edge >= 10 m from the +0.3 m line (harbour / beach works exempt)': 'PASS', '5 final and mains >= 400 m apart': 'PASS', '6 approaches (two per main, designed)': 'SEE NOTES', '7 no rock walls / rock towers as dressing on fought ground': 'PASS (none placed by this plan)'}
