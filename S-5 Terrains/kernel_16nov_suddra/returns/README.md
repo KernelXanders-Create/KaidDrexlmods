@@ -15,5 +15,6 @@
 | `SUDDRA_KERNEL_SCRIPTS_OPS36_DROP2_v3.zip` | Scripts behind the ops 3-6 return | replaces v2: adds the 5-13 hamlet, house fit and ways-in scripts (v3, 27 Nov) |
 | `SUDDRA_KERNEL_RETURN_PACK7_v1.zip` | Pack 7 answers and the work they opened | every dated pack 7 call answered (29, 30, OPS56-7 to -18); pack v13 ground (P16 dropped, 5-F arti pad and access fill); op 5 and op 6 plans; approaches re-check (v1, 2 Dec) |
 | `SUDDRA_KERNEL_RETURN_PACK7_v2.zip` | Replaces PACK7_v1: all of v1, plus pack 6 Calls 31-45 answered and four clashes settled | Calls 31-42, 44, 45 (HUMAN); rule 8 cap of 2 per op; Call 36 boat channel and Call 38 benches measured; plans and ground unchanged from v1 (3 Dec) |
+| `SUDDRA_KERNEL_RETURN_PACK7_v3.zip` | Replaces PACK7_v2: the 31-45 answers carried into the ground and plans | pack v15 ground (three Call 38 benches, Call 36 boat channel); op 5 and op 6 plans on pack v14 (same roads); wall bunker swaps; boat channel bridge for the builder (3 Dec) |
 
 Each zip has its own README on top. Data and proposals only; no scripts.
