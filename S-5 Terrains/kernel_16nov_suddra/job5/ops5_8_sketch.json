@@ -373,7 +373,7 @@
    "floor": "NOT MEASURED",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Pits on the esker foot",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -402,7 +402,7 @@
    "floor": "meets",
    "garrison_planned": 50,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Covers the west sky",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -431,7 +431,7 @@
    "floor": "NOT MEASURED",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Between the pools",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -460,7 +460,7 @@
    "floor": "NOT MEASURED",
    "garrison_planned": 50,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Walkers for counterattacks",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -520,7 +520,7 @@
    "floor": "meets",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Links the west to the citadel",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -549,7 +549,7 @@
    "floor": "NOT MEASURED",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Sees the moraine",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -608,7 +608,7 @@
    "floor": "meets",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Burns",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -637,7 +637,7 @@
    "floor": "NOT MEASURED",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Snipers in the bog",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -666,7 +666,7 @@
    "floor": "NOT MEASURED",
    "garrison_planned": 50,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Post on the moraine's west end",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -695,7 +695,7 @@
    "floor": "air-only, exempt",
    "garrison_planned": 25,
    "air_only": true,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Air only",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -928,7 +928,7 @@
    "floor": "NOT MEASURED",
    "garrison_planned": 50,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed); HUMAN (J5-8 Turbolaser rule)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set); HUMAN (J5-8 Turbolaser rule)",
    "reason_tag": "from the K3 stake: Roofed cuts in the spoil (library tunnel 3 of 3)",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -957,7 +957,7 @@
    "floor": "NOT MEASURED",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: High spoil heaps",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -986,7 +986,7 @@
    "floor": "meets",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Pumps fuel north",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -1015,7 +1015,7 @@
    "floor": "air-only, exempt",
    "garrison_planned": 25,
    "air_only": true,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Air only; big burn",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -1044,7 +1044,7 @@
    "floor": "meets",
    "garrison_planned": 50,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Covers the crater",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -1073,7 +1073,7 @@
    "floor": "NOT MEASURED",
    "garrison_planned": 50,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Fort on the north-east esker",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -1102,7 +1102,7 @@
    "floor": "NOT MEASURED",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Watches the north-east bog",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -1131,7 +1131,7 @@
    "floor": "meets",
    "garrison_planned": 50,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Stores for the citadel's east wing",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -1160,7 +1160,7 @@
    "floor": "NOT MEASURED",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Shields the refinery until blown",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -1189,7 +1189,7 @@
    "floor": "NOT MEASURED",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Cover the east approach",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -1218,7 +1218,7 @@
    "floor": "meets",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Links the refinery to the citadel",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
@@ -1247,7 +1247,7 @@
    "floor": "meets",
    "garrison_planned": 25,
    "air_only": false,
-   "source": "AI (K3 pick, not reviewed)",
+   "source": "HUMAN (pack 6 Call 41 A, 3 Dec 2026: kept as drafted, as a set)",
    "reason_tag": "from the K3 stake: Burns",
    "landmass": 1,
    "pad": "NOT MEASURED (drop 2)"
