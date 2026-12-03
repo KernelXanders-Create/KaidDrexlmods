@@ -1,0 +1,1205 @@
+{
+ "lake_centre": [
+  10993,
+  10998
+ ],
+ "lake_cells": 36660,
+ "width_m": 20.0,
+ "floor_m": -1.5,
+ "rules": "Pack 6 Call 36 B (HUMAN): a boat channel through the Refinery (6-F) crater rim to the nearest boat water. Measures, for every 5 degrees,\na straight channel from the crater lake's edge out to the first boat_core cell outside the lake.\nUsage: boatchannel6f.py <drop2 dir> <op 6 plan json> <out json>\nLake: the water cells joined to the crater centre (11000, 11000) (the drafts' centre). Channel: 20 m wide (ASSUMED), floor -1.5 m\n(the masks' designed boat depth, 'designed 1.5 m deep or more'). Cut = ground above the floor inside the channel, MEASURED on the 4 m grid.\nAlso reports where each channel crosses an op 6 road (a bridge or a culvert needed there) and the highest ground it cuts through.",
+ "best": [
+  {
+   "bearing": 15,
+   "from_xy": [
+    11106,
+    11419
+   ],
+   "to_xy": [
+    11191,
+    11736
+   ],
+   "length_m": 328,
+   "highest_ground_m": 11.19,
+   "cut_m3": 55663,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 20,
+   "from_xy": [
+    11140,
+    11402
+   ],
+   "to_xy": [
+    11260,
+    11733
+   ],
+   "length_m": 352,
+   "highest_ground_m": 11.07,
+   "cut_m3": 56389,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 10,
+   "from_xy": [
+    11070,
+    11435
+   ],
+   "to_xy": [
+    11125,
+    11745
+   ],
+   "length_m": 314,
+   "highest_ground_m": 11.2,
+   "cut_m3": 58584,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 5,
+   "from_xy": [
+    11032,
+    11439
+   ],
+   "to_xy": [
+    11060,
+    11765
+   ],
+   "length_m": 328,
+   "highest_ground_m": 11.95,
+   "cut_m3": 60420,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 0,
+   "from_xy": [
+    10993,
+    11434
+   ],
+   "to_xy": [
+    10993,
+    11764
+   ],
+   "length_m": 330,
+   "highest_ground_m": 12.22,
+   "cut_m3": 62418,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 355,
+   "from_xy": [
+    10956,
+    11427
+   ],
+   "to_xy": [
+    10927,
+    11753
+   ],
+   "length_m": 328,
+   "highest_ground_m": 12.27,
+   "cut_m3": 66282,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 25,
+   "from_xy": [
+    11172,
+    11382
+   ],
+   "to_xy": [
+    11433,
+    11941
+   ],
+   "length_m": 616,
+   "highest_ground_m": 11.36,
+   "cut_m3": 66883,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 350,
+   "from_xy": [
+    10919,
+    11420
+   ],
+   "to_xy": [
+    10854,
+    11788
+   ],
+   "length_m": 374,
+   "highest_ground_m": 12.13,
+   "cut_m3": 67595,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 60,
+   "from_xy": [
+    11376,
+    11219
+   ],
+   "to_xy": [
+    11861,
+    11499
+   ],
+   "length_m": 560,
+   "highest_ground_m": 12.94,
+   "cut_m3": 71960,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 65,
+   "from_xy": [
+    11392,
+    11184
+   ],
+   "to_xy": [
+    11897,
+    11420
+   ],
+   "length_m": 558,
+   "highest_ground_m": 12.96,
+   "cut_m3": 74516,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 55,
+   "from_xy": [
+    11355,
+    11252
+   ],
+   "to_xy": [
+    11845,
+    11595
+   ],
+   "length_m": 598,
+   "highest_ground_m": 12.84,
+   "cut_m3": 74616,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 35,
+   "from_xy": [
+    11240,
+    11350
+   ],
+   "to_xy": [
+    11592,
+    11853
+   ],
+   "length_m": 614,
+   "highest_ground_m": 11.98,
+   "cut_m3": 74713,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "bearing": 15,
+   "from_xy": [
+    11106,
+    11419
+   ],
+   "to_xy": [
+    11191,
+    11736
+   ],
+   "length_m": 328,
+   "highest_ground_m": 11.19,
+   "cut_m3": 55663,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 20,
+   "from_xy": [
+    11140,
+    11402
+   ],
+   "to_xy": [
+    11260,
+    11733
+   ],
+   "length_m": 352,
+   "highest_ground_m": 11.07,
+   "cut_m3": 56389,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 10,
+   "from_xy": [
+    11070,
+    11435
+   ],
+   "to_xy": [
+    11125,
+    11745
+   ],
+   "length_m": 314,
+   "highest_ground_m": 11.2,
+   "cut_m3": 58584,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 5,
+   "from_xy": [
+    11032,
+    11439
+   ],
+   "to_xy": [
+    11060,
+    11765
+   ],
+   "length_m": 328,
+   "highest_ground_m": 11.95,
+   "cut_m3": 60420,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 0,
+   "from_xy": [
+    10993,
+    11434
+   ],
+   "to_xy": [
+    10993,
+    11764
+   ],
+   "length_m": 330,
+   "highest_ground_m": 12.22,
+   "cut_m3": 62418,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 355,
+   "from_xy": [
+    10956,
+    11427
+   ],
+   "to_xy": [
+    10927,
+    11753
+   ],
+   "length_m": 328,
+   "highest_ground_m": 12.27,
+   "cut_m3": 66282,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 25,
+   "from_xy": [
+    11172,
+    11382
+   ],
+   "to_xy": [
+    11433,
+    11941
+   ],
+   "length_m": 616,
+   "highest_ground_m": 11.36,
+   "cut_m3": 66883,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 350,
+   "from_xy": [
+    10919,
+    11420
+   ],
+   "to_xy": [
+    10854,
+    11788
+   ],
+   "length_m": 374,
+   "highest_ground_m": 12.13,
+   "cut_m3": 67595,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 60,
+   "from_xy": [
+    11376,
+    11219
+   ],
+   "to_xy": [
+    11861,
+    11499
+   ],
+   "length_m": 560,
+   "highest_ground_m": 12.94,
+   "cut_m3": 71960,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 65,
+   "from_xy": [
+    11392,
+    11184
+   ],
+   "to_xy": [
+    11897,
+    11420
+   ],
+   "length_m": 558,
+   "highest_ground_m": 12.96,
+   "cut_m3": 74516,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 55,
+   "from_xy": [
+    11355,
+    11252
+   ],
+   "to_xy": [
+    11845,
+    11595
+   ],
+   "length_m": 598,
+   "highest_ground_m": 12.84,
+   "cut_m3": 74616,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 35,
+   "from_xy": [
+    11240,
+    11350
+   ],
+   "to_xy": [
+    11592,
+    11853
+   ],
+   "length_m": 614,
+   "highest_ground_m": 11.98,
+   "cut_m3": 74713,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 30,
+   "from_xy": [
+    11204,
+    11364
+   ],
+   "to_xy": [
+    11523,
+    11916
+   ],
+   "length_m": 638,
+   "highest_ground_m": 11.51,
+   "cut_m3": 74757,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 100,
+   "from_xy": [
+    11430,
+    10921
+   ],
+   "to_xy": [
+    12165,
+    10792
+   ],
+   "length_m": 746,
+   "highest_ground_m": 11.03,
+   "cut_m3": 75575,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 95,
+   "from_xy": [
+    11431,
+    10960
+   ],
+   "to_xy": [
+    12169,
+    10895
+   ],
+   "length_m": 740,
+   "highest_ground_m": 11.28,
+   "cut_m3": 76033,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 345,
+   "from_xy": [
+    10884,
+    11404
+   ],
+   "to_xy": [
+    10731,
+    11978
+   ],
+   "length_m": 594,
+   "highest_ground_m": 12.13,
+   "cut_m3": 76418,
+   "crosses_op6_roads": [
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 40,
+   "from_xy": [
+    11272,
+    11331
+   ],
+   "to_xy": [
+    11656,
+    11789
+   ],
+   "length_m": 598,
+   "highest_ground_m": 12.27,
+   "cut_m3": 77362,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01",
+    "6-M2-6-M2.2"
+   ]
+  },
+  {
+   "bearing": 50,
+   "from_xy": [
+    11329,
+    11280
+   ],
+   "to_xy": [
+    11807,
+    11681
+   ],
+   "length_m": 624,
+   "highest_ground_m": 12.4,
+   "cut_m3": 77622,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 70,
+   "from_xy": [
+    11399,
+    11146
+   ],
+   "to_xy": [
+    11957,
+    11349
+   ],
+   "length_m": 594,
+   "highest_ground_m": 12.89,
+   "cut_m3": 77757,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 105,
+   "from_xy": [
+    11432,
+    10881
+   ],
+   "to_xy": [
+    12177,
+    10681
+   ],
+   "length_m": 772,
+   "highest_ground_m": 11.83,
+   "cut_m3": 78093,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 45,
+   "from_xy": [
+    11300,
+    11305
+   ],
+   "to_xy": [
+    11737,
+    11742
+   ],
+   "length_m": 618,
+   "highest_ground_m": 12.65,
+   "cut_m3": 78880,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 90,
+   "from_xy": [
+    11415,
+    10998
+   ],
+   "to_xy": [
+    12217,
+    10998
+   ],
+   "length_m": 802,
+   "highest_ground_m": 12.85,
+   "cut_m3": 80008,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 85,
+   "from_xy": [
+    11411,
+    11035
+   ],
+   "to_xy": [
+    12296,
+    11112
+   ],
+   "length_m": 888,
+   "highest_ground_m": 12.75,
+   "cut_m3": 81279,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 110,
+   "from_xy": [
+    11416,
+    10844
+   ],
+   "to_xy": [
+    12198,
+    10560
+   ],
+   "length_m": 832,
+   "highest_ground_m": 11.8,
+   "cut_m3": 82120,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 80,
+   "from_xy": [
+    11411,
+    11072
+   ],
+   "to_xy": [
+    12161,
+    11204
+   ],
+   "length_m": 762,
+   "highest_ground_m": 13.04,
+   "cut_m3": 83307,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 75,
+   "from_xy": [
+    11406,
+    11109
+   ],
+   "to_xy": [
+    12057,
+    11283
+   ],
+   "length_m": 674,
+   "highest_ground_m": 13.16,
+   "cut_m3": 86219,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 115,
+   "from_xy": [
+    11392,
+    10812
+   ],
+   "to_xy": [
+    12240,
+    10417
+   ],
+   "length_m": 936,
+   "highest_ground_m": 11.97,
+   "cut_m3": 87406,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 140,
+   "from_xy": [
+    11263,
+    10676
+   ],
+   "to_xy": [
+    12419,
+    9299
+   ],
+   "length_m": 1798,
+   "highest_ground_m": 11.2,
+   "cut_m3": 120903,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2",
+    "6-12-6-01.2"
+   ]
+  },
+  {
+   "bearing": 145,
+   "from_xy": [
+    11235,
+    10653
+   ],
+   "to_xy": [
+    12597,
+    8708
+   ],
+   "length_m": 2374,
+   "highest_ground_m": 11.27,
+   "cut_m3": 128501,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2",
+    "6-12-6-01.2"
+   ]
+  },
+  {
+   "bearing": 125,
+   "from_xy": [
+    11344,
+    10753
+   ],
+   "to_xy": [
+    13059,
+    9552
+   ],
+   "length_m": 2094,
+   "highest_ground_m": 12.17,
+   "cut_m3": 134151,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 120,
+   "from_xy": [
+    11371,
+    10780
+   ],
+   "to_xy": [
+    13104,
+    9779
+   ],
+   "length_m": 2002,
+   "highest_ground_m": 11.79,
+   "cut_m3": 135057,
+   "crosses_op6_roads": [
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 165,
+   "from_xy": [
+    11105,
+    10581
+   ],
+   "to_xy": [
+    11781,
+    8056
+   ],
+   "length_m": 2614,
+   "highest_ground_m": 13.45,
+   "cut_m3": 139728,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 135,
+   "from_xy": [
+    11298,
+    10693
+   ],
+   "to_xy": [
+    12588,
+    9403
+   ],
+   "length_m": 1824,
+   "highest_ground_m": 11.49,
+   "cut_m3": 141378,
+   "crosses_op6_roads": []
+  },
+  {
+   "bearing": 130,
+   "from_xy": [
+    11319,
+    10724
+   ],
+   "to_xy": [
+    13225,
+    9125
+   ],
+   "length_m": 2488,
+   "highest_ground_m": 12.03,
+   "cut_m3": 155203,
+   "crosses_op6_roads": [
+    "6-01-6-01.2",
+    "6-M2.2-6-01"
+   ]
+  },
+  {
+   "bearing": 160,
+   "from_xy": [
+    11139,
+    10596
+   ],
+   "to_xy": [
+    12377,
+    7194
+   ],
+   "length_m": 3620,
+   "highest_ground_m": 13.37,
+   "cut_m3": 165695,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 150,
+   "from_xy": [
+    11204,
+    10633
+   ],
+   "to_xy": [
+    12973,
+    7569
+   ],
+   "length_m": 3538,
+   "highest_ground_m": 12.09,
+   "cut_m3": 179898,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2",
+    "6-12-6-01.2"
+   ]
+  },
+  {
+   "bearing": 155,
+   "from_xy": [
+    11175,
+    10608
+   ],
+   "to_xy": [
+    12830,
+    7059
+   ],
+   "length_m": 3916,
+   "highest_ground_m": 12.78,
+   "cut_m3": 190018,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2",
+    "6-12-6-01.2"
+   ]
+  },
+  {
+   "bearing": 175,
+   "from_xy": [
+    11030,
+    10578
+   ],
+   "to_xy": [
+    11324,
+    7219
+   ],
+   "length_m": 3372,
+   "highest_ground_m": 13.0,
+   "cut_m3": 232174,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 225,
+   "from_xy": [
+    10692,
+    10697
+   ],
+   "to_xy": [
+    8347,
+    8352
+   ],
+   "length_m": 3316,
+   "highest_ground_m": 12.27,
+   "cut_m3": 233191,
+   "crosses_op6_roads": [
+    "6-M1.2-6-M1"
+   ]
+  },
+  {
+   "bearing": 230,
+   "from_xy": [
+    10662,
+    10721
+   ],
+   "to_xy": [
+    8280,
+    8721
+   ],
+   "length_m": 3110,
+   "highest_ground_m": 12.3,
+   "cut_m3": 235979,
+   "crosses_op6_roads": [
+    "trunk-1:6-M1 causeway end-6-M1",
+    "6-05-6-M1"
+   ]
+  },
+  {
+   "bearing": 170,
+   "from_xy": [
+    11068,
+    10573
+   ],
+   "to_xy": [
+    11681,
+    7098
+   ],
+   "length_m": 3528,
+   "highest_ground_m": 13.26,
+   "cut_m3": 238831,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 215,
+   "from_xy": [
+    10744,
+    10643
+   ],
+   "to_xy": [
+    8636,
+    7631
+   ],
+   "length_m": 3676,
+   "highest_ground_m": 12.63,
+   "cut_m3": 240028,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 180,
+   "from_xy": [
+    10993,
+    10576
+   ],
+   "to_xy": [
+    10993,
+    7318
+   ],
+   "length_m": 3258,
+   "highest_ground_m": 12.58,
+   "cut_m3": 254627,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 195,
+   "from_xy": [
+    10886,
+    10600
+   ],
+   "to_xy": [
+    10047,
+    7467
+   ],
+   "length_m": 3244,
+   "highest_ground_m": 12.54,
+   "cut_m3": 254662,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 190,
+   "from_xy": [
+    10920,
+    10585
+   ],
+   "to_xy": [
+    10341,
+    7299
+   ],
+   "length_m": 3336,
+   "highest_ground_m": 12.26,
+   "cut_m3": 257244,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 200,
+   "from_xy": [
+    10847,
+    10598
+   ],
+   "to_xy": [
+    9615,
+    7211
+   ],
+   "length_m": 3604,
+   "highest_ground_m": 12.37,
+   "cut_m3": 262133,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 205,
+   "from_xy": [
+    10810,
+    10605
+   ],
+   "to_xy": [
+    9225,
+    7206
+   ],
+   "length_m": 3750,
+   "highest_ground_m": 12.8,
+   "cut_m3": 267976,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 185,
+   "from_xy": [
+    10957,
+    10582
+   ],
+   "to_xy": [
+    10686,
+    7492
+   ],
+   "length_m": 3102,
+   "highest_ground_m": 12.36,
+   "cut_m3": 270644,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 220,
+   "from_xy": [
+    10717,
+    10669
+   ],
+   "to_xy": [
+    8073,
+    7519
+   ],
+   "length_m": 4112,
+   "highest_ground_m": 12.33,
+   "cut_m3": 275724,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 210,
+   "from_xy": [
+    10775,
+    10621
+   ],
+   "to_xy": [
+    8781,
+    7167
+   ],
+   "length_m": 3988,
+   "highest_ground_m": 12.36,
+   "cut_m3": 297655,
+   "crosses_op6_roads": [
+    "6-01.2-6-M1.2"
+   ]
+  },
+  {
+   "bearing": 240,
+   "from_xy": [
+    10608,
+    10776
+   ],
+   "to_xy": [
+    6980,
+    8681
+   ],
+   "length_m": 4190,
+   "highest_ground_m": 12.45,
+   "cut_m3": 299799,
+   "crosses_op6_roads": [
+    "trunk-1:6-M1 causeway end-6-M1",
+    "6-05-6-M1"
+   ]
+  },
+  {
+   "bearing": 245,
+   "from_xy": [
+    10589,
+    10810
+   ],
+   "to_xy": [
+    6182,
+    8755
+   ],
+   "length_m": 4862,
+   "highest_ground_m": 12.79,
+   "cut_m3": 306407,
+   "crosses_op6_roads": [
+    "trunk-1:6-M1 causeway end-6-M1",
+    "6-05-6-M1",
+    "6-04-6-05",
+    "6-03-6-05"
+   ]
+  },
+  {
+   "bearing": 235,
+   "from_xy": [
+    10637,
+    10749
+   ],
+   "to_xy": [
+    6260,
+    7684
+   ],
+   "length_m": 5344,
+   "highest_ground_m": 12.46,
+   "cut_m3": 316314,
+   "crosses_op6_roads": [
+    "trunk-1:6-M1 causeway end-6-M1",
+    "6-05-6-M1"
+   ]
+  },
+  {
+   "bearing": 275,
+   "from_xy": [
+    10561,
+    11036
+   ],
+   "to_xy": [
+    6506,
+    11391
+   ],
+   "length_m": 4070,
+   "highest_ground_m": 12.68,
+   "cut_m3": 329815,
+   "crosses_op6_roads": [
+    "6-05-6-M1",
+    "6-03-6-05"
+   ]
+  },
+  {
+   "bearing": 250,
+   "from_xy": [
+    10578,
+    10847
+   ],
+   "to_xy": [
+    5614,
+    9040
+   ],
+   "length_m": 5282,
+   "highest_ground_m": 12.71,
+   "cut_m3": 332229,
+   "crosses_op6_roads": [
+    "trunk-1:6-M1 causeway end-6-M1",
+    "6-05-6-M1",
+    "6-04-6-05",
+    "6-03-6-05"
+   ]
+  },
+  {
+   "bearing": 255,
+   "from_xy": [
+    10578,
+    10887
+   ],
+   "to_xy": [
+    5435,
+    9509
+   ],
+   "length_m": 5324,
+   "highest_ground_m": 12.46,
+   "cut_m3": 337249,
+   "crosses_op6_roads": [
+    "trunk-1:6-M1 causeway end-6-M1",
+    "6-05-6-M1",
+    "6-04-6-05",
+    "6-03-6-05"
+   ]
+  },
+  {
+   "bearing": 285,
+   "from_xy": [
+    10585,
+    11107
+   ],
+   "to_xy": [
+    5211,
+    12547
+   ],
+   "length_m": 5564,
+   "highest_ground_m": 12.93,
+   "cut_m3": 381370,
+   "crosses_op6_roads": [
+    "6-05-6-M1",
+    "6-03-6-05"
+   ]
+  }
+ ]
+}
