@@ -1,0 +1,233 @@
+{
+ "rules": "Pack 6 Call 38 B (HUMAN): graded benches at the six high-ground sites, kept at their K3 points.\nUsage: benches38.py <ground npz (5 m, H[j,i], x=5i, y=5j)> <drop2 masks npz> <sketch json> <op5 plan> <op6 plan> <out json>\nTwo footprints per site: (1) the call's grade square (squad 60, two-squad 90, platoon 120 m), turned 0-85 deg in 5 deg steps, best kept;\n(2) the real comp footprint where our plans already seat it (planner's half sizes, yaw and level). Bench level = the median ground\n(least earth moved) unless the planner gave one. Cut and fill are inside the footprint only; side batters are NOT MEASURED.",
+ "ground": "/tmp/claude-0/-home-user-KaidDrexlmods/26af07e0-d6a7-5929-a785-5af4721599ef/scratchpad/packs/v13/ground/height_whole_cm.npz",
+ "sites": [
+  {
+   "site": "5-F",
+   "name": "Esker Redoubt",
+   "grade": "platoon",
+   "xy": [
+    3000,
+    11000
+   ],
+   "comps": [
+    "CIS Mini Fortress with GPs",
+    "CIS Metal Trench Line with GPs",
+    "[Burnzy] CIS Arti-base + Flower Tower 2"
+   ],
+   "grade_square": {
+    "yaw": 45,
+    "size_m": [
+     120.0,
+     120.0
+    ],
+    "level_m": 5.54,
+    "cut_m3": 10965,
+    "fill_m3": 14054,
+    "max_cut_m": 2.7,
+    "max_fill_m": 4.64,
+    "range_p2_p98_m": 6.79,
+    "over_4m": true,
+    "water_pct": 0.0
+   },
+   "real_footprint": {
+    "comp": "CIS Mini Fortress with GPs",
+    "centre": [
+     2995.0,
+     11000.0
+    ],
+    "size_note": "REAL HULL: 136 x 78 m at the builder's seat (pack 7 OPS56-17 5-F A, HUMAN)",
+    "yaw": 90,
+    "size_m": [
+     136.0,
+     78.0
+    ],
+    "level_m": 5.0,
+    "cut_m3": 10996,
+    "fill_m3": 3929,
+    "max_cut_m": 3.24,
+    "max_fill_m": 3.21,
+    "range_p2_p98_m": 5.83,
+    "over_4m": false,
+    "water_pct": 0.0
+   }
+  },
+  {
+   "site": "5-M3",
+   "name": "North-west Battery",
+   "grade": "two_squad",
+   "xy": [
+    1800,
+    13400
+   ],
+   "comps": [
+    "[Burnzy] CIS Arti-base + Flower Tower 2"
+   ],
+   "grade_square": {
+    "yaw": 45,
+    "size_m": [
+     90.0,
+     90.0
+    ],
+    "level_m": 6.45,
+    "cut_m3": 2362,
+    "fill_m3": 4308,
+    "max_cut_m": 0.98,
+    "max_fill_m": 2.94,
+    "range_p2_p98_m": 3.46,
+    "over_4m": false,
+    "water_pct": 0.0
+   },
+   "real_footprint": {
+    "comp": "CIS Small Artillery Base with GPs",
+    "centre": [
+     1800.0,
+     13400.0
+    ],
+    "size_note": "KNOWN (built): 128 x 63 m (OPS56-14 part 3 C, HUMAN)",
+    "yaw": 45,
+    "size_m": [
+     128.0,
+     63.0
+    ],
+    "level_m": 5.5,
+    "cut_m3": 7190,
+    "fill_m3": 972,
+    "max_cut_m": 2.02,
+    "max_fill_m": 1.76,
+    "range_p2_p98_m": 3.25,
+    "over_4m": false,
+    "water_pct": 0.0
+   }
+  },
+  {
+   "site": "5-11",
+   "name": "Moraine West Post",
+   "grade": "two_squad",
+   "xy": [
+    4600,
+    15000
+   ],
+   "comps": [
+    "CIS Outpost with GPs (D)"
+   ],
+   "grade_square": {
+    "yaw": 45,
+    "size_m": [
+     90.0,
+     90.0
+    ],
+    "level_m": 11.07,
+    "cut_m3": 3542,
+    "fill_m3": 4064,
+    "max_cut_m": 2.29,
+    "max_fill_m": 2.71,
+    "range_p2_p98_m": 4.27,
+    "over_4m": false,
+    "water_pct": 0.0
+   }
+  },
+  {
+   "site": "5-07",
+   "name": "Esker North Watch",
+   "grade": "squad",
+   "xy": [
+    2600,
+    14800
+   ],
+   "comps": [
+    "CIS Guard Tower with GPs"
+   ],
+   "grade_square": {
+    "yaw": 40,
+    "size_m": [
+     60.0,
+     60.0
+    ],
+    "level_m": 1.17,
+    "cut_m3": 2055,
+    "fill_m3": 179,
+    "max_cut_m": 3.44,
+    "max_fill_m": 0.11,
+    "range_p2_p98_m": 2.85,
+    "over_4m": false,
+    "water_pct": 0.0
+   }
+  },
+  {
+   "site": "6-09",
+   "name": "Refinery Shield Pylon",
+   "grade": "squad",
+   "xy": [
+    11000,
+    12400
+   ],
+   "comps": [
+    "Destructable Shield Generator and its shield template"
+   ],
+   "grade_square": {
+    "yaw": 50,
+    "size_m": [
+     60.0,
+     60.0
+    ],
+    "level_m": 3.28,
+    "cut_m3": 466,
+    "fill_m3": 2229,
+    "max_cut_m": 0.32,
+    "max_fill_m": 2.24,
+    "range_p2_p98_m": 2.56,
+    "over_4m": false,
+    "water_pct": 0.0
+   }
+  },
+  {
+   "site": "6-04",
+   "name": "Gas Holder",
+   "grade": "squad",
+   "xy": [
+    8800,
+    10600
+   ],
+   "comps": [
+    "CIS Fuel Depot with GPs"
+   ],
+   "grade_square": {
+    "yaw": 50,
+    "size_m": [
+     60.0,
+     60.0
+    ],
+    "level_m": 10.85,
+    "cut_m3": 399,
+    "fill_m3": 1613,
+    "max_cut_m": 0.48,
+    "max_fill_m": 3.34,
+    "range_p2_p98_m": 3.03,
+    "over_4m": false,
+    "water_pct": 0.0
+   },
+   "real_footprint": {
+    "comp": "CIS Fuel Depot with GPs",
+    "centre": [
+     8800.0,
+     10600.0
+    ],
+    "size_note": "KNOWN (built): your built pad of CIS Fuel Depot with GPs on Thirra (11 Nov C pack), 87 x 65 m",
+    "yaw": 30,
+    "size_m": [
+     87.2,
+     64.6
+    ],
+    "level_m": 9.75,
+    "cut_m3": 5003,
+    "fill_m3": 719,
+    "max_cut_m": 1.63,
+    "max_fill_m": 1.49,
+    "range_p2_p98_m": 2.79,
+    "over_4m": false,
+    "water_pct": 0.0
+   }
+  }
+ ]
+}
