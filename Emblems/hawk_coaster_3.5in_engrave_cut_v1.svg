@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hawk emblem, laser engrave artwork for a 3.5 in (88.9 mm) round coaster.
+     Black fill = engrave. 1 unit = 88.9/512 mm. Red 0.01 mm hairline = cut the 3.5 in circle (for cutting coasters from sheet). -->
+<svg xmlns="http://www.w3.org/2000/svg" width="88.9mm" height="88.9mm" viewBox="0 0 512 512">
+  <g id="engrave" fill="#000000" stroke="none" fill-rule="evenodd">
+    <path id="ring" d="M256,20 A236,236 0 1,1 256,492 A236,236 0 1,1 256,20 Z M256,36 A220,220 0 1,0 256,476 A220,220 0 1,0 256,36 Z"/>
+    <path id="hawk" d="M82,300 C84,290 90,282 98,276 C108,262 122,252 140,248 C162,244 184,246 202,232 C216,220 228,198 242,180 C250,170 264,166 280,164 C314,160 354,154 400,158 L376,172 L354,176 L364,186 L340,192 L328,208 L308,212 L316,222 L292,232 L272,240 L278,248 C248,256 230,264 220,276 C210,288 212,300 224,310 C240,324 252,340 250,356 C248,368 240,376 238,386 L244,402 L232,396 L228,406 L220,398 C220,384 226,372 230,362 C234,348 222,334 202,328 C182,322 162,318 144,310 C132,305 122,301 112,302 C104,304 96,304 92,298 C90,302 86,304 82,300 Z"/>
+  </g>
+  <circle id="cut_3.5in" cx="256" cy="256" r="256" fill="none" stroke="#FF0000" stroke-width="0.0577"/>
+</svg>
