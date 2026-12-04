@@ -18,5 +18,6 @@
 | `SUDDRA_KERNEL_RETURN_PACK7_v3.zip` | Replaces PACK7_v2: the 31-45 answers carried into the ground and plans | pack v15 ground (three Call 38 benches, Call 36 boat channel); op 5 and op 6 plans on pack v14 (same roads); wall bunker swaps; boat channel bridge for the builder (3 Dec) |
 | `SUDDRA_KERNEL_SCRIPTS_PACK7_v1.zip` | Scripts behind the pack 7 returns, on top of SCRIPTS_OPS36_DROP2_v3 | packs v11-v15 builders and inputs, pack 7 / Calls 31-45 op modules, measurement scripts, rebuild guide (tested: v12-v15 rebuild identically) (3 Dec) |
 | `SUDDRA_KERNEL_RETURN_PACK7_v4.zip` | Replaces PACK7_v3: all of v3, plus the last choices and checks | bench side slopes (left to the builder), pipe bridge crossing and clearance rule, 22 supporting sites HUMAN in the sketch, approaches re-checked (unchanged), 5-05 trenchline swap for next pack; scripts in SCRIPTS_PACK7_v1 (3 Dec) |
+| `SUDDRA_KERNEL_RETURN_PACK7_v5.zip` | Replaces PACK7_v4: the same return, with Calls 31-45 now in `PACK7_ANSWERS.md` (answers v7) as the pack's one-file format asks | each 31-45 row gives Kernel's final answer; `PACK7_ANSWERS_31_45.md` stays as the record behind them (4 Dec) |
 
 Each zip has its own README on top. Data and proposals only; no scripts.
