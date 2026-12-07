@@ -24,3 +24,9 @@ Each row: HUMAN = Kernel chose it; AI = suggestion not chosen or not reviewed.
 | 16 | Weak points, landform A | Lanes along the Sound; the ice is unproven; a bright inland. In the sheet. | HUMAN | not chosen (kept here only): the Capital on its terraces vs the 8 % ramp rule (still tagged in the numbers table); a crowded north-east; nothing to see from the coast |
 
 **Landform A: all five K1 items done (plan view, story, numbers, districts, weak points).**
+
+## Landform B (the Cape)
+
+| # | Item | Choice | Mark | Options not chosen |
+|---|---|---|---|---|
+| B1 | The frozen water | Pack ice along the whole north coast: a walkable ice shelf between the north port and the open sea (built as snow-covered flat land, hard edge to open sea, same reading objects as A); the west bay stays open water. Unproven-ice risk sits on a long edge. | HUMAN | same as A in the west bay; no walkable ice at all |
