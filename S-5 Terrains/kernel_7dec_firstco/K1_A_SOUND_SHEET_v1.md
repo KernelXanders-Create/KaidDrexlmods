@@ -44,3 +44,9 @@ Centres are the centroids of each district's objectives in `objectives_draft.jso
 | The Seat | 13,130 / 12,450 | The lone peak, the resort town at its foot |
 
 Flags: the airfield plateau is the Seat's nearest neighbour (4-5 km); the north-west and west-coast squares have one site each (K3).
+
+## Honest weak points (HUMAN: Kernel chose these three from six candidates)
+
+1. **Lanes along the Sound.** The coastal rail runs on a shelf on the fjord wall, the shore ring roads sit on narrow terraces, and the ice itself is open with no cover. Fights along the Sound may squeeze into long, narrow corridors, which the house rules work against. (ASSUMED: judged from the plan, not tested.)
+2. **The ice is unproven.** No ice texture exists in the modset, so the Sound is snow-covered flat land at sea level beside open sea. UNSURE: whether it reads as ice or as a white field, whether the edge at the sill reads as a beach, and whether AI and vehicles treat it as normal ground. Settled by an engine test on the first prototype cell, ice-road objects included.
+3. **A bright inland.** At 39.4 % forest, below Chernarus's 44 %, the farm belt and the airfield plateau are wide snowfields: glare under low grey light and long crossings with no cover, the "bare, bright, sparse" problem from Thirra. (ASSUMED.)
