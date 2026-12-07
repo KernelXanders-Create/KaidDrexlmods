@@ -32,3 +32,15 @@ Centres are design positions (no source objectives for B). Reasons unchanged fro
 | The Seat | 13,400 / 7,600 | A spur halfway along the range | - |
 
 Flags: crowded north-east (junction, mine and Seat within about 4 km); the south-east 3.75 km square has only rail (K3); the west-bay town stands outside any district.
+
+## Numbers (HUMAN: accepted 7 Dec)
+
+| Measure | Landform B | Tag |
+|---|---|---|
+| Land area | 134 km² (plus 15.8 km² of walkable pack ice; frozen lakes 2.7 km²; open sea 72 km²) | MEASURED: cells counted on the concept plan at 15 m |
+| Coast length | 39.9 km | MEASURED: length of the drawn shoreline at plan scale; a real shoreline will be longer |
+| Land under 10° | 82 % | ASSUMED: slope of illustrative heights, not a heightmap; house-rule floor is 75 % |
+| Forest share | 44.2 % of land | MEASURED on the plan; matches Chernarus's 44 % (decision B7) |
+| Start to the Seat | west north of the bay 11.8 km; west south of the bay 11.6 km; south coast 11.2 km | MEASURED: straight line to the Seat at 13,400 / 7,600 |
+| Port city bench | 45 ha | ASSUMED: inside K2's 40-50 ha target |
+| Capital bench | 57 ha, on the flat between two lakes | ASSUMED: inside K2's 50-60 ha target; a flat site, unlike A's terraces |
