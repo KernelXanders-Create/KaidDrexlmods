@@ -30,3 +30,4 @@ Each row: HUMAN = Kernel chose it; AI = suggestion not chosen or not reviewed.
 | # | Item | Choice | Mark | Options not chosen |
 |---|---|---|---|---|
 | B1 | The frozen water | Pack ice along the whole north coast: a walkable ice shelf between the north port and the open sea (built as snow-covered flat land, hard edge to open sea, same reading objects as A); the west bay stays open water. Unproven-ice risk sits on a long edge. | HUMAN | same as A in the west bay; no walkable ice at all |
+| B2 | What made the Cape | A plain the ice left behind: low rolling ground with lakes and ridges between two vanished glaciers; the seas north and south fill their troughs, the west bay is a drowned end; gentle coast, few cliffs; high ground in the east. | HUMAN | a tilted block; raised sea terraces |
