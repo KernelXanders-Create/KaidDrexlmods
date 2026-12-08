@@ -21,3 +21,37 @@ How the two rule checks were worked (ASSUMED inputs, arithmetic MEASURED from th
 - Sci-fi volume: district shares weighted by area as a stand-in for volume = 66 %. UNSURE until model volumes from `LIBRARY_MEASURED_SIZES.csv`.
 
 Carried from K1 (weak point, unproven): both terraces must hold their districts with ramps of 8 % or less and no terrace-wall grids.
+
+## (b) Layout 1: two terraces across the ice (draft, pending Kernel's review)
+
+Plan: `K2_CAPITAL_LAYOUT1_PLAN_v1.png`. Arrangement from K2-20 and K2-23 (HUMAN): north terrace holds the civic core (Assembly Hall on the top step), old town, half the worker blocks and half the ice-front; south terrace holds the terminus yard, industry, the other halves; the Two Bridges span the Sound head. Everything else below is an AI draft. Geometry is ASSUMED; lengths and areas are MEASURED on the drawing. The bridges stand where K1 drew them (x 7,850 and x 8,250).
+
+| District | Terrace | Where | Street angle | Area (drawn) | Abutting blocks / standalone |
+|---|---|---|---|---|---|
+| Civic core | North | Top step, round Assembly Square | 0° (on the axis of the bridges) | 8.1 ha | Street walls round Assembly Square; the Assembly Hall spire stands alone |
+| Old town | North | Middle step, west | 25° | 10.0 ha | Street walls round Market Square |
+| Worker blocks N | North | Middle step, east, above the river mouth | 115° | 6.0 ha | Abutting housing blocks; the housing tower stands alone |
+| Ice-front N | North | Lowest step along the shore, the two north bridgeheads | 100° (along the shore) | 4.0 ha | Half and half: shore-front rows abut, the station and the beacon mast stand alone |
+| Terminus yard | South | West, on the coast line | 88° (along the rail) | 9.0 ha | Sheds and the dispatch tower stand alone |
+| Worker blocks S | South | Middle, behind Bridge Square | 15° | 6.0 ha | Abutting housing blocks; the housing tower stands alone |
+| Industry | South | East, where the rail turns south-east | 120° | 10.0 ha | Halls and the generator stack stand alone |
+| Ice-front S | South | Lowest step along the shore, the two south bridgeheads | 80° (along the shore) | 4.0 ha | As the north ice-front |
+
+North terrace 28.1 ha, south terrace 29.0 ha, total 57.1 ha (MEASURED on the drawing; matches K2-22 within rounding).
+
+**Main roads:** the north ring road comes in from the west through the old town and the civic core and leaves north-east up the river; the south ring road comes in from the west below the south terrace and leaves south-east for the rail junction. Streets run down from each terrace to the bridges.
+**Rail:** the coast line runs through the south terrace, through the terminus yard and industry, and on south-east to the junction (from K1). It is a through line, so "Terminus Yard" (CD) is a name only; UNSURE whether the owner wants a true end-of-line terminus.
+**Waterfront:** the frozen Sound head and the frozen river mouth. The ice road from the west ends at the north ice-front.
+**Bridges:** the Two Bridges, 365 m (west) and 225 m (east), 400 m apart (MEASURED on the drawing).
+**Squares:** Assembly Square (civic core), Market Square (old town), Bridge Square (south terrace, at the west bridge).
+**Levels:** the north terrace climbs about 450 m from the shore to the civic core. At 8 % that allows about 36 m of rise (ASSUMED; the real height comes with the heightmap).
+
+**Objectives:** CA Assembly Hall and CB Treasury Archive in the civic core; CC the Two Bridges (both bridgeheads); CD Terminus Yard on the coast line; LB Ice Road Station at the west end of the north ice-front, where the ice road lands.
+
+**Ways in for a platoon (no order implied):**
+- West, north bank: along the north ring road into the old town.
+- West, south bank: along the south ring road and the coast line into the terminus yard.
+- East: from the junction road and the rail into industry; or down the river road into the north worker blocks.
+- Over the ice: along the ice road or across the Sound onto either ice-front; LB stands where the ice road lands.
+
+**Change to tell the owner:** the terraces are 28 / 29 ha here, against K1's 32 / 25 ha (K2-23).
