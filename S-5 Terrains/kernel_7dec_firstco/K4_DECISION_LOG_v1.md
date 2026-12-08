@@ -26,3 +26,6 @@ Options were A summit first (domes pull, palace is the surprise), B palace first
 
 ## K4-7: Observatory, what a player sees (HUMAN, accepted)
 Kernel accepted part 2 of page A as drafted.
+
+## K4-8: Observatory ways in, three on the ground plus air (HUMAN, option B)
+Options were A five ground ways, B three ground ways plus air onto the summit terrace, C three per level. Kernel chose B. Part 3 drafted.

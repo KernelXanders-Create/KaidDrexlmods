@@ -34,3 +34,21 @@ Direction: summit first (K4-6, HUMAN). Distances are from the palace gate, on th
 **At the gate.** The road turns through the tree belt and the bench opens at once: the palace front, 220 m wide and 22 m high, with the 12 x 16 m arch on its axis and the clock tower above it. Through the arch the court of honour is a lit, open square; at its back the gallery's covered mouth starts its climb to the summit, and the domes stand above and behind, framed by the two wings. The banner hangs over the arch; the annex kit's black mast and red light stand at the north-west corner by the middle cable station.
 
 **The other approaches (short).** From the north col (SB) and the east road (SC) the summit is closer than the palace: the domes and the dish appear first at 2 km and stay in view, and the palace is below and behind the summit, seen only from the summit terrace's south-west edge (ASSUMED).
+
+## 3. Ways in (draft, pending Kernel's review)
+
+Direction: three on the ground plus air (K4-8, HUMAN). Every way is open from mission start (house rule 8); nothing unlocks another. Heights and distances are MEASURED on the K1 plan (illustrative); the routes themselves are ASSUMED design.
+
+| Way | From | To | Length and climb | Who | Why it is not a single choke |
+|---|---|---|---|---|---|
+| 1. The resort road | The resort town and SA (south-west) | The palace front | 610 m straight line, 89 m climb (700 m bench from 611 m); switchbacks about 1.1 km at 8-10 % | Foot, trucks, armour | The palace is a U open to the south-west: the whole 140 m mouth of the court is a front, not just the arch; the wing ends and the court's side doors give five or more entries |
+| 2. The north col path | SB, the North Col Gate (north) | The summit terrace's north edge | 1.22 km, 273 m climb, 12.6° on average | Foot only | A wide forest ridge, not a stair: squads can spread across it; it ends on the open terrace edge, not at a door |
+| 3. The east service road | SC, the East Road Gate (east) | The summit's north service yard | 1.27 km straight line, 280 m climb (12.4°); switchbacks about 2.8 km at 10 % | Foot, trucks; armour to the yard | Joins the resort service road at the yard; the yard opens onto the terrace along its whole north side |
+| 4. Air | Anywhere | The summit terrace | Terrace 200 x 200 m, flat (cut) | Gunships, two at a time | Always a landing zone; the Seat AA Crown (SD), 1.56 km north-east, and the dish turret's guns make it costly, not shut |
+
+How they relate:
+- **Two places, each with its own ways.** The palace is reached by way 1; the summit by ways 2, 3 and 4. The gallery and the cable line join them from inside: a squad on the summit can come down the gallery onto the palace, and a squad in the palace can go up it. No one has to use the gallery.
+- **The gallery is not a way in from outside.** Its middle landings have breach doors on the uphill side, so a squad on the ridge can cut into it, but nobody needs it to reach either place.
+- **The cable line is not counted** as a way in. Whether troops can ride cabins in the engine is UNSURE; as drafted the cabins are set pieces that run while the Seat is lit.
+- **Change to the massing:** way 3 adds an east service road from SC to the summit yard. It is not drawn on `K4_A_OBSERVATORY_MASSING_v1.png` (AI addition for this part).
+- **Gates:** GUARD's effect from the design summary ("the lower gate stands open") falls on the palace arch: shut, the arch is closed, but the open mouth of the court is still a way in.
