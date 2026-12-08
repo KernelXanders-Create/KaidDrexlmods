@@ -21,3 +21,6 @@ Baseline on the 42 (before K3), at 2.5 km links: north beach 1 (every path passe
 Kernel accepted `K3_SITES_v1.md` section (a) as drafted: 20 stations, 12 squad and 8 two-squad, 3 built from more than one comp. With them, the straight-line count gives 2 independent ways from all 4 starts and from the Old Keep (MEASURED). Names, positions, comps and text were AI drafts; acceptance is HUMAN.
 
 Ordinary sites left per district (K3-3 total less stations): Capital 11, Airfield 8, North shore 5, the Seat 5, Port 4, Rail junction 4, Mines 3, Keep 3, Farm belt 2 = 45.
+
+## K3-8: platoon sites weighted by size (HUMAN, option B)
+Options were A minimum (1 platoon per district), B weighted by size, C fixed ratio. Kernel chose B. Platoon sites: Capital 3, Airfield 3, every other district 1 = 13 (the 3/3 within the offered "2-3" is AI, pending). The other 32 ordinary sites are squad or two-squad, filling what each district lacks first: Farm belt and Airfield lack a two-squad, the Capital lacks a squad, the Seat lacks both (MEASURED from the station grades).
