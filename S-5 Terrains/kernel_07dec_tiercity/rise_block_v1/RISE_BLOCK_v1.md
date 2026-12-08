@@ -19,3 +19,7 @@ One 48 x 48 m block that climbs through every tier (D3: T0 +0, T1 +16, T2 +32, T
 UNSURE until seen in game: which way the ladders face (the climbing side may need turning 180 degrees); the ladders' real heights (assumed 10 / 5 / 3 m; the script adapts); and whether the catwalks look solid enough for D8 (solid decks). AI won't use ladders, so this is for players and for the look.
 
 Run it in Eden on the VR map (Debug Console, LOCAL EXEC, or `execVM "place_rise_block_v1.sqf"`). It builds at (2200, 2300) and moves the camera there. Ctrl+Z undoes it.
+
+## v2 script: place_rise_block_v2.sqf
+
+v1 showed nothing at all when Kernel ran it. v2 is the same block. It says "Rise block: starting" the moment it runs and counts up every 25 objects, so a run that never starts can be told apart from one that is still building. It also renames two variables I'd called `_x` and `_y`, which clash with Arma's loop variable `_x`. If v2 shows nothing either, check the file is in the scenario folder (`hint str fileExists "place_rise_block_v2.sqf"`), or turn on "Show script errors" in the launcher.
