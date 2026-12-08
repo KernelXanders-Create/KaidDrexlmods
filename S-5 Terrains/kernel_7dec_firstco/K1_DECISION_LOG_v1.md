@@ -69,3 +69,4 @@ Each row: HUMAN = Kernel chose it; AI = suggestion not chosen or not reviewed.
 | C14 | Weak points, landform C | The river splits the map; the starts are closer to the Seat and the rail is a lane; no beach landing. In the sheet. | HUMAN | not chosen (kept here only): an overloaded Capital; a forest band along the range; the lake ice is unproven |
 
 **Landform C: all five K1 items done (plan view, story, numbers, districts, weak points). K1 A, B and C complete.**
+| A13b | Plan view A v2 (K1_A_SOUND_PLAN_v2.png) | Accepted: the two owed fixes only (peak broader and slightly taller, max 944 m, with bold contours at 300/500/700/900 m; Sound label on a white tag north of the ice-road poles). Land under 10 deg 89 % -> 88.6 % (ASSUMED); all other numbers unchanged. A's sheet now points at v2. | HUMAN | - |

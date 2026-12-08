@@ -1,6 +1,6 @@
 # K1, landform A: THE SOUND (sheet v1)
 
-Plan view: `K1_A_SOUND_PLAN_v1.png` (HUMAN: accepted 7 Dec). Choices behind it: `K1_DECISION_LOG_v1.md`.
+Plan view: `K1_A_SOUND_PLAN_v2.png` (HUMAN: accepted; v2 enlarges the peak and moves the Sound label clear of the ice-road poles; v1 kept for the record). Choices behind it: `K1_DECISION_LOG_v1.md`.
 
 ## Landform story (HUMAN: drafted by the assistant in Kernel's chosen direction, read and approved by Kernel; every line ASSUMED as design)
 
@@ -21,7 +21,7 @@ Plan view: `K1_A_SOUND_PLAN_v1.png` (HUMAN: accepted 7 Dec). Choices behind it: 
 |---|---|---|
 | Land area | 186 km² (plus 7.2 km² of walkable ice; open sea 32 km²) | MEASURED: cells counted on the concept plan at 15 m |
 | Coast length | 17.1 km open coast, plus 14.1 km of Sound shore | MEASURED: length of the drawn shoreline at plan scale; a real shoreline with every cove will be longer |
-| Land under 10° | 89 % | ASSUMED: slope of illustrative heights, not a heightmap; house-rule floor is 75 % |
+| Land under 10° | 88.6 % (89 % on v1; the broader peak on v2) | ASSUMED: slope of illustrative heights, not a heightmap; house-rule floor is 75 % |
 | Forest share | 39.4 % of land (dark frame 35.4 % + Keep block 4.0 %) | MEASURED on the plan; below Chernarus's 44 % by choice (decisions 8 and 10) |
 | Start to the Seat | north beach 11.3 km; south beach 14.2 km; south coast 14.1 km; south edge 13.1 km | MEASURED: straight line to the Seat at 13,300 / 12,700 |
 | Port city bench | 45 ha | ASSUMED: inside K2's 40-50 ha target |
