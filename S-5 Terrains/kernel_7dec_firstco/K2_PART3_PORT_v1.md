@@ -2,7 +2,7 @@
 
 Choices behind this file: K2-13 (two layouts go to the owner: one long quay; two basins) and K2-14 (six districts, the same set in both layouts). Both HUMAN.
 
-## (a) District numbers, shared by both layouts (draft, pending Kernel's review)
+## (a) District numbers, shared by both layouts (HUMAN: accepted 8 Dec)
 
 Totals from Part 2 (HUMAN, K2-8): 300 real buildings, 555 with sheds, 45 ha. The split, shares and tallest buildings below are AI drafts; every figure is ASSUMED until a layout is drawn and counted. Street angles and positions differ by layout and go in each layout's own table.
 
