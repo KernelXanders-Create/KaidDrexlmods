@@ -45,7 +45,7 @@ Shape from K2-31 (HUMAN): the works stands out on a long pier into the frozen co
 
 Note for the fight (MEASURED on the drawing): the works is reached only along the 265 m pier or across open ice, both without cover.
 
-## 3. Rail-yard town (draft, pending Kernel's review)
+## 3. Rail-yard town (HUMAN: accepted 8 Dec)
 
 Shape from K2-33 (HUMAN): the houses fill the wedge between the two lines where they split, the Droid Works at the fork point; edge of yard sidings on both sides. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft. The archetype shows one line splitting in two; on landform A more lines meet at the junction, and K3 places the real town.
 
