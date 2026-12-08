@@ -14,8 +14,8 @@ Totals from Part 2 (HUMAN, K2-8): 300 real buildings, 555 with sheds, 45 ha. The
 | Worker blocks | 80 | 148 | 9 ha | 70 % | 80 % | Sci-fi housing tower | none |
 | Rail yard | 25 | 46 | 7 ha | 70 % | 20 % | Signal gantry (sci-fi) | none |
 | Industry | 45 | 83 | 8 ha | 85 % | 30 % | Tank-farm flare stack (sci-fi) | PD Tank Farm |
-| **Port** | **300** | **555** | **45 ha** | **about 68 % (rule: 60 %)** | **62 % (rule: 60 %)** | Customs House tower | LA Shore Town Toll stands at the city edge on the shore road |
+| **Port** | **300** | **555** | **45 ha** | **about 69 % (rule: 60 %)** | **62 % (rule: 60 %)** | Customs House tower | LA Shore Town Toll stands at the city edge on the shore road |
 
 How the two rule checks were worked (ASSUMED inputs, arithmetic MEASURED from the table):
 - Abutting: 45 x 0.40 + 35 x 0.70 + 70 x 0.85 + 80 x 0.80 + 25 x 0.20 + 45 x 0.30 = 184.5 of 300 = 62 %.
-- Sci-fi volume: district shares weighted by area as a stand-in for volume = 68 %. A real check needs model volumes from `LIBRARY_MEASURED_SIZES.csv` once buildings are picked (UNSURE until then).
+- Sci-fi volume: district shares weighted by area as a stand-in for volume = 69 %. A real check needs model volumes from `LIBRARY_MEASURED_SIZES.csv` once buildings are picked (UNSURE until then).
