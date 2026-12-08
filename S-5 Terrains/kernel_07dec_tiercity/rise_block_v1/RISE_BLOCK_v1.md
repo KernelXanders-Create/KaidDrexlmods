@@ -1,0 +1,21 @@
+# Rise block v1: a full-rise street block in Eden
+
+One 48 x 48 m block that climbs through every tier (D3: T0 +0, T1 +16, T2 +32, T3 +48, T4 +64), built from 3AS props so it can be walked in Eden tonight. The real block is the one-object BLK48 model (`../greybox_v2/`), which still needs exporting to P3D. Plan and side view: `RISE_BLOCK_v1_plan.png`.
+
+| Level | What's there |
+|---|---|
+| T0 | 12 m streets on all four sides, street lights on both kerbs (v4 facing rule) |
+| T1 +16 | deck over the whole block, 49.7 x 51.8 m (10 x 4 catwalks) |
+| T2 +32 | 34.8 x 38.8 m (7 x 3) |
+| T3 +48 | 24.8 x 25.9 m (5 x 2) |
+| T4 +64 | 9.9 x 12.9 m (2 x 1) |
+
+- Decks: `3AS_Sullust_4x12_catwalk` edge to edge; `3AS_Sullust_Railing_4` on the edges; a `land_3AS_light_s_small` on each corner.
+- Pillars: `3AS_Pipe_Pillar`, stacked 3 high, about every 12 m, standing on the deck or street below.
+- Climb: pipe ladders (10 + 5 + 3 m), one per tier, going round the block: T1 from the north street, T2 east, T3 south, T4 west. The railing has a gap where each ladder arrives.
+- The script measures every prop when it runs and fits the block to those sizes. It puts the measured sizes on the clipboard.
+- About 390 objects. `rise_block_v1_check.py` mirrors the maths with the props' measured sizes. Pillars and ladders all land on the surface below, and nothing clashes.
+
+UNSURE until seen in game: which way the ladders face (the climbing side may need turning 180 degrees); the ladders' real heights (assumed 10 / 5 / 3 m; the script adapts); and whether the catwalks look solid enough for D8 (solid decks). AI won't use ladders, so this is for players and for the look.
+
+Run it in Eden on the VR map (Debug Console, LOCAL EXEC, or `execVM "place_rise_block_v1.sqf"`). It builds at (2200, 2300) and moves the camera there. Ctrl+Z undoes it.
