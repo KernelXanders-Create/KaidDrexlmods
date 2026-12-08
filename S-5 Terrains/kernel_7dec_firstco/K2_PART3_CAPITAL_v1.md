@@ -56,7 +56,7 @@ North terrace 28.1 ha, south terrace 29.0 ha, total 57.1 ha (MEASURED on the dra
 
 **Change to tell the owner:** the terraces are 28 / 29 ha here, against K1's 32 / 25 ha (K2-23).
 
-## (c) Layout 2: twin city (draft, pending Kernel's review)
+## (c) Layout 2: twin city (HUMAN: accepted 8 Dec)
 
 Plan: `K2_CAPITAL_LAYOUT2_PLAN_v1.png`. Arrangement from K2-20 and K2-25 (HUMAN): each terrace is a half-city with its own centre; old north (Assembly half, old town, north worker blocks, north ice-front), new south (Treasury half, south worker blocks, terminus yard, industry, south ice-front); one avenue joins the two centres over the Two Bridges. Which bridge carries the avenue, and everything else below, is an AI draft. Geometry is ASSUMED; lengths and areas are MEASURED on the drawing. The bridges stand where K1 drew them.
 
