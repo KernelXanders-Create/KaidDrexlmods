@@ -103,3 +103,23 @@ Shape from K2-37 (HUMAN): a street village with the collective at one end, the s
 | Street angle | Houses stand square to the street (about 0°) |
 | Edge | Fields on both sides behind the houses, with tree lines along their edges; a frozen pond west of the village; sheds and a fuel-tank yard round the collective |
 | What happens (from Part 2) | Each farm-belt village hides one find (V1-V7: cash box, ledger page, radio farmer, barn relay, vehicle dump, roadblock, field hospital) |
+
+## 6. Sawmill town (draft, pending Kernel's review)
+
+Shape from K2-39 (HUMAN): the mill and log yard on one bank of the stream, the houses on the flat across one bridge; edge of forest all round. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft.
+
+| Item | Sawmill town |
+|---|---|
+| Real buildings | 70 (MEASURED on the drawing; K2-8 target 70) |
+| With sheds | about 130 (K2-8) |
+| Footprint | 9.6 ha (MEASURED, less the stream; K2-8 target 9 ha) |
+| In abutting rows | 25 of 70 = 36 % (rule: 35 %) |
+| Sci-fi share of volume | 63 % (rule: 60 %), on ASSUMED heights: mill hall 16 m, conveyor gantry 20 m, drying kiln 14 m, power house 12 m, housing block 15 m |
+| Centre landmark | The mill conveyor gantry, carried over the forest road beside the mill hall (sci-fi; the tallest structure) |
+| Centre | The square at the town end of the bridge, framed by abutting rows on the main street |
+| Road through | The forest road comes in from the west through the mill yard, crosses the one bridge and runs east as the town's main street |
+| Street angle | The main street runs at about 0° (east-west); rows stand along it; lanes run north-south off it |
+| Edge | Forest all round the clearing; log stacks in the mill yard; the frozen stream between the mill and the town |
+| What happens (from Part 2) | KB Sawmill Town (clear the mill, on the west bank); KC The Lodge lies outside the town |
+
+Note for the fight: the bridge is the only road link between the mill and the town, but the stream is drawn frozen, so infantry can cross anywhere on the ice (UNSURE whether streams freeze on the real map; on landform A the river is ice).
