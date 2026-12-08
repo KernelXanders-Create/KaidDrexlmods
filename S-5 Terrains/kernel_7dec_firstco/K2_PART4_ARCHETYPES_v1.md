@@ -65,7 +65,7 @@ Shape from K2-33 (HUMAN): the houses fill the wedge between the two lines where 
 
 Note for the fight (MEASURED on the drawing): every way in crosses track except from the east, where the branches are about 500 m apart at the panel's edge.
 
-## 4. Mine company town (draft, pending Kernel's review)
+## 4. Mine company town (HUMAN: accepted 8 Dec)
 
 Shape from K2-35 (HUMAN): the houses ring the mine yard, the company post and store stand on the yard; edge of spoil heaps and the works fence. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft.
 
