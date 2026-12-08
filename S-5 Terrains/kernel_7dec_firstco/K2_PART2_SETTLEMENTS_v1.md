@@ -54,3 +54,34 @@ These are things inside villages, not sites or objectives. K3 places sites and m
 | V16 | Powder village | Mines valley (HOST, GUARD) | 20 | 37 | 2.5 ha | An explosives store for the mine | GUARD |
 
 Totals (MEASURED from the table): 400 real, 740 with sheds.
+
+## (c) Farm and hamlet groups (draft, pending Kernel's review)
+
+Pattern (HUMAN, K2-11): even scatter like Chernarus, about every 1-1.5 km along roads across all open land. Kinds and shares are AI drafts. K3 places the actual groups.
+
+**How many: about 44 groups.**
+- Chernarus has 53 groups of 8-14 buildings (median 10), MEASURED from `CHERNARUS_SETTLEMENTS_MEASURED.csv`. The file counts nothing under 8 buildings, so lone farms are not in that number (UNSURE how many there are).
+- Scaled from Chernarus's 225 km² map to A's 186 km² of land: 44 (ASSUMED).
+- Cross-check: A's plan has 62 km of drawn road (48 km main, 14 km secondary, MEASURED). One group per 1-1.5 km gives 41-62, less the road inside towns and forest, so about 44 fits (ASSUMED).
+
+**How big:** 8-14 buildings each with sheds, about 5 real (ASSUMED from the 54 % real share). In all about 440 buildings, about 240 real.
+
+**Spacing rules (AI):**
+- One group per 1-1.5 km of road, set back 50-150 m on its own track.
+- None within 500 m of a village or town edge, so they do not blur into the settlement.
+- None inside forest blocks; woodcutters' yards sit at forest edges only.
+- A few off-road at the end of field tracks, so not every one is on a road.
+
+**Kinds (AI):**
+
+| Kind | Share | About how many | What it is |
+|---|---|---|---|
+| Farmstead | 50 % | 22 | House, barn, sheds, fenced yard |
+| Barn and store group | 20 % | 9 | Barns and silos, no house |
+| Woodcutters' yard | 15 % | 7 | Hut and log stacks at a forest edge |
+| Roadside stop | 10 % | 4 | Fuel pump and workshop on a main road |
+| Utility post | 5 % | 2 | Sci-fi relay or weather mast with a hut |
+
+Totals (MEASURED from the table): 44 groups.
+
+Open question: house rule 15 (60 % sci-fi by volume) names towns. Whether it applies to hamlets too is UNSURE; as drafted, only the utility posts are sci-fi.
