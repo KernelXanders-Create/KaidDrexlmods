@@ -27,3 +27,9 @@ v1 showed nothing at all when Kernel ran it. v2 is the same block. It says "Rise
 ## v3 script: place_rise_block_v3.sqf
 
 v2 ran, but the decks had gaps of about 1 m between the catwalks. The catwalk measures 4.97 x 12.95 m, but its walkway plate is the 4 x 12 m in its name; the rest is trim. v3 lays the catwalks at 4 x 12 m, so the decks are now exactly 48, 36, 24 and 12 m square, on the 12 m grid. Check and plan: `rise_block_v3_check.py`, `RISE_BLOCK_v3_plan.png`. If the trim now overlaps and flickers where tiles meet, the plate size is the number to tune (`_deckPitch`).
+
+## v4 script: place_rise_block_v4.sqf
+
+v3 (pasted into the Debug Console) built only T1's deck and pillars, with no railings, ladders or higher tiers. It built one tier completely before the next, and something in T1's ladder or railing step stopped the rest. Also, Arma ladders can't be stacked: you step off each one into the air, and no 3AS ladder spans a 16 m tier.
+
+v4 builds in separate passes (all decks, all pillars, railings, corner lights, street lights, test bay), so one failing pass can't stop the others. The final hint lists what each pass built. The block has no climbs yet. Instead, a climb test bay on the north street has one of each 3AS ladder (`Pipe_Ladder_10`, `Pipe_Ladder_20`, `Ladder10`, `Ladder5`) against the T1 deck, plus the stair pieces (`GenericStairsL`, `GenericStairsLongL`, `GenericLandingL`), each labelled. Kernel checks which can be climbed and which way they face, and the measured sizes go on the clipboard. The next version builds real climbs from that.
