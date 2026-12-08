@@ -70,3 +70,4 @@ Each row: HUMAN = Kernel chose it; AI = suggestion not chosen or not reviewed.
 
 **Landform C: all five K1 items done (plan view, story, numbers, districts, weak points). K1 A, B and C complete.**
 | A13b | Plan view A v2 (K1_A_SOUND_PLAN_v2.png) | Accepted: the two owed fixes only (peak broader and slightly taller, max 944 m, with bold contours at 300/500/700/900 m; Sound label on a white tag north of the ice-road poles). Land under 10 deg 89 % -> 88.6 % (ASSUMED); all other numbers unchanged. A's sheet now points at v2. | HUMAN | - |
+| K1-R1 | README direction | Working notes for the team: required sections plus every swap the owner must be told about and every flag left for K2, K3 and K4. | HUMAN | short index; side-by-side owner summary |
