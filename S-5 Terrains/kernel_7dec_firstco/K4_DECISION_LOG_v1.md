@@ -50,3 +50,6 @@ Options were A one row per past build, B what is new in a few lines, C both plus
 
 ## K4-15: Observatory, how it differs (HUMAN, accepted)
 Kernel accepted part 6 of page A as drafted.
+
+## K4-16: Observatory risks, sorted by what settles them (HUMAN, option C)
+Options were A the four named risks only, B the four plus this build's own, C the same as B sorted by what settles each. Kernel chose C. Part 7 drafted.

@@ -129,3 +129,29 @@ Direction: one row per past build, then the nearest overlap (K4-14, HUMAN). What
 - Tantiss is a hangar base: its life is aircraft and the inside of the mountain. The Observatory has no hangar; its one air link is an open landing on the summit terrace, and its rooms are under domes on top, not in the rock.
 - Tantiss is a base; the Observatory is a palace and a scientific station that his organisation took. Its look is terraces, a clock tower and domes, not blast doors in a rock face.
 - The risk that remains: "a big build on a mountain at the far end" will be the first thing anyone says. The domes and the palace are the answer; whether that is enough is for the owner to judge.
+
+## 7. Honest risks (draft, pending Kernel's review)
+
+Direction: the job's four risks plus this build's own, sorted by what settles each (K4-16, HUMAN). The job's four are marked (job).
+
+**Settled by an engine test**
+- **Frame rate (job).** The summit packs three domes, a dish, a turret, four searchlights, six rings of lights and a full interior into 200 x 200 m, with the palace 1 km below in the same 2 km draw circle. Object count is UNSURE until pieces are picked. Test: one prototype of the summit terrace with its lights on, measured against our usual frame floor with a full server.
+- **Moving parts in multiplayer.** The dish's sweep and the cable cabins are animated objects; whether they stay in step for every player, and what they cost, is UNSURE. If they fail the test, the dish can turn in steps and the cabins stand still, with no change to the play.
+- **Riding the cable line.** Whether troops can ride a cabin is UNSURE. As drafted it is not a way in (part 3), so the build does not depend on it.
+- **Lights beyond 2 km.** Whether the rings and searchlight cones show past object distance is UNSURE (part 2, part 5). If not, the rings are a within-2 km read and the far draw is the mountain alone.
+- **AI on the summit.** Droids holding the war room's ring gallery and the gallery's stair landings need pathing that works; UNSURE until tested.
+
+**Settled by the heightmap**
+- **Benches on a peak.** The palace needs a 280 x 320 m bench at about 700 m and the summit a 200 x 200 m terrace; the K1 summit is rounded, so both are cut. On the K1 plan's illustrative heights the cut at the summit edge is tens of metres (ASSUMED). The ground must be shaped first, before anything is placed (house rule 21).
+- **The hiding tree belt.** The palace stays hidden at 1 km only if the belt on the bench lip stands higher than the roof line from the resort road: 7.0° against 6.3° on the K1 heights (MEASURED, part 2), a margin of under a degree. A real heightmap can lose it.
+- **Road grades.** The resort road (89 m climb) and the east service road (280 m) must keep to 10 % with bends of 12 m or more; the lengths in part 3 assume switchbacks fit the slope (ASSUMED).
+
+**Settled by the modset inventory**
+- **Pieces we may not have (job).** A 45 m dish, 64 m and 32 m domes, a 220 m old-world palace and a clock tower, cable-car pylons and cabins, a shield dome, clean CIS interior walls with railings: none is checked against the modset. Any missing piece becomes new build work on top of the centrepiece itself.
+- **Winter roofs.** The palace and the domes on snow ground with bare roofs is the design summary's open winter-kit risk, felt most on the biggest roofs on the map.
+
+**Settled by a design choice**
+- **A lane by nature (job).** The 860 m gallery and the north col ridge both run straight up a slope. Neither is needed to reach anything (part 3), and the summit has three ways of its own, but a squad that chooses the gallery is in a long tube. Choice: leave it as an option, or add more breach doors.
+- **Players getting lost (job).** The interior is one level plus one ramp, lit and signed (part 4); the risk is low inside. Outside, the two places a kilometre apart may split a platoon. Choice: none needed; it is Command's call.
+- **The long walk.** 245 m of climb from the palace to the summit, 333 m from the resort (MEASURED on the K1 plan). Trucks on the east road and the air landing shorten it.
+- **The palace may be skipped.** Everything that matters for the proof is on the summit; a force that lands by air or comes over the north col may never enter the palace. The rules allow skipping, so this is a cost, not a fault: the palace is a large build that some ops will not fight in.
