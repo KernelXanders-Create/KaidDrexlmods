@@ -19,3 +19,32 @@ Totals from Part 2 (HUMAN, K2-8): 300 real buildings, 555 with sheds, 45 ha. The
 How the two rule checks were worked (ASSUMED inputs, arithmetic MEASURED from the table):
 - Abutting: 45 x 0.40 + 35 x 0.70 + 70 x 0.85 + 80 x 0.80 + 25 x 0.20 + 45 x 0.30 = 184.5 of 300 = 62 %.
 - Sci-fi volume: district shares weighted by area as a stand-in for volume = 69 %. A real check needs model volumes from `LIBRARY_MEASURED_SIZES.csv` once buildings are picked (UNSURE until then).
+
+## (b) Layout 1: one long quay (draft, pending Kernel's review)
+
+Plan: `K2_PORT_LAYOUT1_PLAN_v1.png`. Arrangement from K2-16 (HUMAN): quay along the west coast, tank farm and industry at the north end by the breakwater and the Sound mouth, old quarter at the south end. Everything else below (shapes, angles, streets, squares, ways in) is an AI draft. Geometry is ASSUMED; lengths and areas are MEASURED on the drawing.
+
+| District | Where | Street angle | Area (drawn) | Abutting blocks / standalone |
+|---|---|---|---|---|
+| Docks | Strip behind the quay, middle 600 m | 0° (along the quay) | 9.0 ha | Warehouses abut in rows behind the quay; cranes and sheds stand alone |
+| Industry | North end, between the breakwater root and the Sound shore | 85° (along the Sound shore) | 8.0 ha | Tanks and halls stand alone |
+| Old quarter | South end of the quay | 20° | 7.0 ha | Street walls round Market Square and along the coast road |
+| Civic core | Behind the middle of the quay | 45° | 5.0 ha | Street walls round Customs Square; the Customs House tower stands alone |
+| Worker blocks | Inland east of the civic core | 12° | 9.0 ha | Abutting housing blocks; the housing tower stands alone |
+| Rail yard | Inland north-east, where the two rail lines meet | 62° (along the rail) | 7.0 ha | Sheds and the signal gantry stand alone |
+
+All six districts total 45.0 ha (MEASURED on the drawing, matches K2-15).
+
+**Main road:** the coast road comes in from the south through the old quarter and Customs Square, then turns east as the shore road toward the Capital.
+**Rail:** the coast line (from the east) and the inland line (from the south-east) meet in the rail yard, with a spur along the back of the docks. On the K1 plan the two lines ended separately near the Port; joining them here is an AI change (ASSUMED).
+**Waterfront:** quay 1,000 m; breakwater 440 m, with the battery at its tip; the industry district fronts the Sound mouth where open water meets the ice at the sill (MEASURED on the drawing).
+**Bridges:** none; no river crosses this window.
+**Squares:** Customs Square (civic core) and Market Square (old quarter).
+
+**Objectives:** PA Customs House on Customs Square; PB Container Quay mid-quay; PC Breakwater Battery at the mole's tip; PD Tank Farm in the industry district; LA Shore Town Toll on the shore road at the east edge.
+
+**Ways in for a platoon (no order implied):**
+- South: along the coast road into the old quarter.
+- East: along the shore road and the rail past LA into the rail yard; or by the secondary road from the south-east into the worker blocks.
+- North: across the Sound ice onto the industry shore at PD.
+- West: from the sea onto the quay, by boat only (open water).
