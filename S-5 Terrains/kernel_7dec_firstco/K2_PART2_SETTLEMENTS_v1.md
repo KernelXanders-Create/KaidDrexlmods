@@ -1,8 +1,8 @@
-# K2 Part 2: settlements on landform A (draft, pending Kernel's review)
+# K2 Part 2: settlements on landform A
 
 Choices behind this part: K2-4 (landform A), K2-5 (2 cities, 7 towns, 16 villages), K2-6 (villages weighted to the farm belt), K2-7 (sized by intel threads). All HUMAN.
 
-## (a) Cities and towns
+## (a) Cities and towns (HUMAN: accepted 8 Dec)
 
 Sizing rule (HUMAN, K2-7) worked through by the assistant:
 - Cities stay at the team's targets (ASSUMED): Capital 350 real, Port 300 real.
