@@ -22,7 +22,7 @@ How the two rule checks were worked (ASSUMED inputs, arithmetic MEASURED from th
 
 Carried from K1 (weak point, unproven): both terraces must hold their districts with ramps of 8 % or less and no terrace-wall grids.
 
-## (b) Layout 1: two terraces across the ice (draft, pending Kernel's review)
+## (b) Layout 1: two terraces across the ice (HUMAN: accepted 8 Dec)
 
 Plan: `K2_CAPITAL_LAYOUT1_PLAN_v1.png`. Arrangement from K2-20 and K2-23 (HUMAN): north terrace holds the civic core (Assembly Hall on the top step), old town, half the worker blocks and half the ice-front; south terrace holds the terminus yard, industry, the other halves; the Two Bridges span the Sound head. Everything else below is an AI draft. Geometry is ASSUMED; lengths and areas are MEASURED on the drawing. The bridges stand where K1 drew them (x 7,850 and x 8,250).
 
