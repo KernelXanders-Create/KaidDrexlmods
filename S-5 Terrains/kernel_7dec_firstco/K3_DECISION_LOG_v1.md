@@ -48,3 +48,6 @@ Options were A district by district, B thread by thread, C all 45 in one draft. 
 
 ## K3-11: the 45 ordinary sites (HUMAN, accepted)
 Kernel accepted `K3_SITES_v1.md` section (b) as drafted. All 65 new sites are now accepted. On all 107: 2 or more independent ways from every start (3 / 5 / 4 / 3, the Old Keep 5), 32 of 65 new sites built from more than one comp, every 3.75 km square holds 2 or more sites (all MEASURED).
+
+## K3-12: images in the return (HUMAN, option C)
+Options were A no image, B one site map, C the site map plus a coverage image. Kernel chose C. Made: `K3_SITES_MAP_v1.png` (all 107 sites, letter ids, shape = grade, colour = objective / new line station / new ordinary site; starts and the final; no routes, arrows, order or suggested areas) and `K3_COVERAGE_v1.png` (sites per 3.75 km square, before and after). Also written: `K3_NEW_SITES_v1.json`, the 65 new rows in the objectives_draft shape plus main_comp, member_comps, annex_kit, line, source and accepted.
