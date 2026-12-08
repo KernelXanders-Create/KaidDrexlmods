@@ -24,7 +24,7 @@ Shape from K2-29 (HUMAN): round a slipway square, houses climbing to the relay m
 | Edge | South: boat yards, net sheds and drying racks out on the ice, with boats frozen in. North: forest above the terrace. East and west: forest on the slope ends |
 | What happens (from Part 2) | ND North Shore Relay (the mast); LC Coast Road Post on the coast road |
 
-## 2. Cannery town (draft, pending Kernel's review)
+## 2. Cannery town (HUMAN: accepted 8 Dec)
 
 Shape from K2-31 (HUMAN): the works stands out on a long pier into the frozen cove, the town lines the shore facing it; edge of the pier and the ice. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft. The cove is drawn frozen with open sea beyond the headland (ASSUMED).
 
