@@ -142,7 +142,7 @@ Direction: the job's four risks plus this build's own, sorted by what settles ea
 - **AI on the summit.** Droids holding the war room's ring gallery and the gallery's stair landings need pathing that works; UNSURE until tested.
 
 **Settled by the heightmap**
-- **Benches on a peak.** The palace needs a 280 x 320 m bench at about 700 m and the summit a 200 x 200 m terrace; the K1 summit is rounded, so both are cut. On the K1 plan's illustrative heights the cut at the summit edge is tens of metres (ASSUMED). The ground must be shaped first, before anything is placed (house rule 21).
+- **Benches on a peak.** The palace needs a 280 x 320 m bench at about 700 m and the summit a 200 x 200 m terrace; the K1 summit is rounded, so both are cut. On the K1 plan's illustrative heights the summit terrace is nearly flat already (about 10 m of fall to its corners), but the palace bench sits on a slope of about 30 %, so a 280 m deep bench spans roughly 85 m of height (MEASURED on the K1 profile): far more cut and fill than any library site. The ground must be shaped first, before anything is placed (house rule 21).
 - **The hiding tree belt.** The palace stays hidden at 1 km only if the belt on the bench lip stands higher than the roof line from the resort road: 7.0° against 6.3° on the K1 heights (MEASURED, part 2), a margin of under a degree. A real heightmap can lose it.
 - **Road grades.** The resort road (89 m climb) and the east service road (280 m) must keep to 10 % with bends of 12 m or more; the lengths in part 3 assume switchbacks fit the slope (ASSUMED).
 
