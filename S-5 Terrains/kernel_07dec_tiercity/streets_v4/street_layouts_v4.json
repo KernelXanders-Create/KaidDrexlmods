@@ -1,0 +1,2814 @@
+{
+ "frame": "x across (street -6..+6, block faces at +/-6), y along (-24..+24, junctions -6..+6), z above street level, dir = Arma heading",
+ "sizes_source": "MEASURED",
+ "streets": [
+  {
+   "code": "S1",
+   "name": "Freight lane",
+   "section": "2 walk / 8 road / 2 walk",
+   "length": 48.0,
+   "custom_piece": null,
+   "note": "",
+   "objects": [
+    {
+     "cls": "land_3AS_street_light",
+     "x": -5.4,
+     "y": -12,
+     "z": 0.0,
+     "dir": 180,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": -5.4,
+     "y": 12,
+     "z": 0.0,
+     "dir": 180,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": 5.4,
+     "y": -12,
+     "z": 0.0,
+     "dir": 0,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": 5.4,
+     "y": 12,
+     "z": 0.0,
+     "dir": 0,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_decal_5x5_arrow_white",
+     "x": -2,
+     "y": -10,
+     "z": 0.0,
+     "dir": 180,
+     "role": "lane arrow",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\Signs\\models\\Decals\\Decals_5x5\\3AS_decal_5x5_arrow_white.p3d",
+     "size": [
+      5.0,
+      5.0,
+      0.0
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_decal_5x5_arrow_white",
+     "x": 2,
+     "y": 10,
+     "z": 0.0,
+     "dir": 0,
+     "role": "lane arrow",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\Signs\\models\\Decals\\Decals_5x5\\3AS_decal_5x5_arrow_white.p3d",
+     "size": [
+      5.0,
+      5.0,
+      0.0
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Barricade_Prop",
+     "x": 5.2,
+     "y": -18,
+     "z": 0.0,
+     "dir": 0,
+     "role": "cover at block base",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_structures\\Barricades\\barricade.p3d",
+     "size": [
+      1.16176,
+      6.27065,
+      1.41619
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Barricade_Prop",
+     "x": -5.2,
+     "y": 5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "cover at block base",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_structures\\Barricades\\barricade.p3d",
+     "size": [
+      1.16176,
+      6.27065,
+      1.41619
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Small_Box_6_Civilian_Prop",
+     "x": 5.4,
+     "y": 3,
+     "z": 0.0,
+     "dir": 0,
+     "role": "cover at block base",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props\\crates\\models\\small_box_6.p3d",
+     "size": [
+      0.812213,
+      0.822178,
+      0.894182
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Land_3as_Barrel_Rhydonium",
+     "x": -5.4,
+     "y": -20,
+     "z": 0.0,
+     "dir": 0,
+     "role": "cover at block base",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\crates2\\models\\rhydonium\\3as_barrel_rhydonium.p3d",
+     "size": [
+      0.999292,
+      1.01843,
+      1.33517
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_barrel_7_o",
+     "x": -5.5,
+     "y": 19,
+     "z": 0.0,
+     "dir": 0,
+     "role": "clutter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\crates2\\models\\utilitycrates\\3as_barrel_7_o.p3d",
+     "size": [
+      0.601243,
+      0.600786,
+      0.856312
+     ],
+     "size_src": "MEASURED"
+    }
+   ]
+  },
+  {
+   "code": "S2",
+   "name": "Market street",
+   "section": "3 stalls / 6 road / 3 stalls",
+   "length": 48.0,
+   "custom_piece": null,
+   "note": "",
+   "objects": [
+    {
+     "cls": "Kernel_Streets_Awning6",
+     "x": -6.0,
+     "y": -18,
+     "z": 0.0,
+     "dir": 270,
+     "role": "stall roof (metal awning)",
+     "mod": "tier city (ours, greybox)",
+     "model": "kernel_streets\\data\\str_awning6.p3d",
+     "size": [
+      6.0,
+      3.0,
+      3.3
+     ],
+     "size_src": "GREYBOX"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -3.45,
+     "y": -19.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -3.45,
+     "y": -16.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Small_Box_6_Civilian_Prop",
+     "x": -5.4,
+     "y": -16.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props\\crates\\models\\small_box_6.p3d",
+     "size": [
+      0.812213,
+      0.822178,
+      0.894182
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_barrel_7_o",
+     "x": -5.5,
+     "y": -19.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\crates2\\models\\utilitycrates\\3as_barrel_7_o.p3d",
+     "size": [
+      0.601243,
+      0.600786,
+      0.856312
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Kernel_Streets_Awning6",
+     "x": 6.0,
+     "y": -18,
+     "z": 0.0,
+     "dir": 90,
+     "role": "stall roof (metal awning)",
+     "mod": "tier city (ours, greybox)",
+     "model": "kernel_streets\\data\\str_awning6.p3d",
+     "size": [
+      6.0,
+      3.0,
+      3.3
+     ],
+     "size_src": "GREYBOX"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": 3.45,
+     "y": -19.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": 3.45,
+     "y": -16.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Small_Box_6_Civilian_Prop",
+     "x": 5.4,
+     "y": -16.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props\\crates\\models\\small_box_6.p3d",
+     "size": [
+      0.812213,
+      0.822178,
+      0.894182
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_barrel_7_o",
+     "x": 5.5,
+     "y": -19.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\crates2\\models\\utilitycrates\\3as_barrel_7_o.p3d",
+     "size": [
+      0.601243,
+      0.600786,
+      0.856312
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_holosign_food",
+     "x": 5.9,
+     "y": -18,
+     "z": 4.5,
+     "dir": 270,
+     "role": "shop sign on block face",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props2\\Holosigns\\models\\icons\\3as_holosign_food.p3d",
+     "size": [
+      1.0,
+      0.00569275,
+      1.0
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Kernel_Streets_Awning6",
+     "x": -6.0,
+     "y": -6,
+     "z": 0.0,
+     "dir": 270,
+     "role": "stall roof (metal awning)",
+     "mod": "tier city (ours, greybox)",
+     "model": "kernel_streets\\data\\str_awning6.p3d",
+     "size": [
+      6.0,
+      3.0,
+      3.3
+     ],
+     "size_src": "GREYBOX"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -3.45,
+     "y": -7.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -3.45,
+     "y": -4.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Small_Box_6_Civilian_Prop",
+     "x": -5.4,
+     "y": -4.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props\\crates\\models\\small_box_6.p3d",
+     "size": [
+      0.812213,
+      0.822178,
+      0.894182
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_barrel_7_o",
+     "x": -5.5,
+     "y": -7.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\crates2\\models\\utilitycrates\\3as_barrel_7_o.p3d",
+     "size": [
+      0.601243,
+      0.600786,
+      0.856312
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Kernel_Streets_Awning6",
+     "x": 6.0,
+     "y": -6,
+     "z": 0.0,
+     "dir": 90,
+     "role": "stall roof (metal awning)",
+     "mod": "tier city (ours, greybox)",
+     "model": "kernel_streets\\data\\str_awning6.p3d",
+     "size": [
+      6.0,
+      3.0,
+      3.3
+     ],
+     "size_src": "GREYBOX"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": 3.45,
+     "y": -7.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": 3.45,
+     "y": -4.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Small_Box_6_Civilian_Prop",
+     "x": 5.4,
+     "y": -4.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props\\crates\\models\\small_box_6.p3d",
+     "size": [
+      0.812213,
+      0.822178,
+      0.894182
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_barrel_7_o",
+     "x": 5.5,
+     "y": -7.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\crates2\\models\\utilitycrates\\3as_barrel_7_o.p3d",
+     "size": [
+      0.601243,
+      0.600786,
+      0.856312
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_holosign_credits",
+     "x": -5.9,
+     "y": -6,
+     "z": 4.5,
+     "dir": 90,
+     "role": "shop sign on block face",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props2\\Holosigns\\models\\icons\\3as_holosign_credits.p3d",
+     "size": [
+      1.0,
+      0.00569275,
+      1.0
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Kernel_Streets_Awning6",
+     "x": -6.0,
+     "y": 6,
+     "z": 0.0,
+     "dir": 270,
+     "role": "stall roof (metal awning)",
+     "mod": "tier city (ours, greybox)",
+     "model": "kernel_streets\\data\\str_awning6.p3d",
+     "size": [
+      6.0,
+      3.0,
+      3.3
+     ],
+     "size_src": "GREYBOX"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -3.45,
+     "y": 4.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -3.45,
+     "y": 7.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Small_Box_6_Civilian_Prop",
+     "x": -5.4,
+     "y": 7.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props\\crates\\models\\small_box_6.p3d",
+     "size": [
+      0.812213,
+      0.822178,
+      0.894182
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_barrel_7_o",
+     "x": -5.5,
+     "y": 4.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\crates2\\models\\utilitycrates\\3as_barrel_7_o.p3d",
+     "size": [
+      0.601243,
+      0.600786,
+      0.856312
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Kernel_Streets_Awning6",
+     "x": 6.0,
+     "y": 6,
+     "z": 0.0,
+     "dir": 90,
+     "role": "stall roof (metal awning)",
+     "mod": "tier city (ours, greybox)",
+     "model": "kernel_streets\\data\\str_awning6.p3d",
+     "size": [
+      6.0,
+      3.0,
+      3.3
+     ],
+     "size_src": "GREYBOX"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": 3.45,
+     "y": 4.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": 3.45,
+     "y": 7.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Small_Box_6_Civilian_Prop",
+     "x": 5.4,
+     "y": 7.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props\\crates\\models\\small_box_6.p3d",
+     "size": [
+      0.812213,
+      0.822178,
+      0.894182
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_barrel_7_o",
+     "x": 5.5,
+     "y": 4.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\crates2\\models\\utilitycrates\\3as_barrel_7_o.p3d",
+     "size": [
+      0.601243,
+      0.600786,
+      0.856312
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_holosign_holo",
+     "x": 5.9,
+     "y": 6,
+     "z": 4.5,
+     "dir": 270,
+     "role": "shop sign on block face",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props2\\Holosigns\\models\\icons\\3as_holosign_holo.p3d",
+     "size": [
+      1.0,
+      0.00569275,
+      1.0
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Kernel_Streets_Awning6",
+     "x": -6.0,
+     "y": 18,
+     "z": 0.0,
+     "dir": 270,
+     "role": "stall roof (metal awning)",
+     "mod": "tier city (ours, greybox)",
+     "model": "kernel_streets\\data\\str_awning6.p3d",
+     "size": [
+      6.0,
+      3.0,
+      3.3
+     ],
+     "size_src": "GREYBOX"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -3.45,
+     "y": 16.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -3.45,
+     "y": 19.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Small_Box_6_Civilian_Prop",
+     "x": -5.4,
+     "y": 19.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props\\crates\\models\\small_box_6.p3d",
+     "size": [
+      0.812213,
+      0.822178,
+      0.894182
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_barrel_7_o",
+     "x": -5.5,
+     "y": 16.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\crates2\\models\\utilitycrates\\3as_barrel_7_o.p3d",
+     "size": [
+      0.601243,
+      0.600786,
+      0.856312
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Kernel_Streets_Awning6",
+     "x": 6.0,
+     "y": 18,
+     "z": 0.0,
+     "dir": 90,
+     "role": "stall roof (metal awning)",
+     "mod": "tier city (ours, greybox)",
+     "model": "kernel_streets\\data\\str_awning6.p3d",
+     "size": [
+      6.0,
+      3.0,
+      3.3
+     ],
+     "size_src": "GREYBOX"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": 3.45,
+     "y": 16.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": 3.45,
+     "y": 19.5,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "stall counter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Small_Box_6_Civilian_Prop",
+     "x": 5.4,
+     "y": 19.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props\\crates\\models\\small_box_6.p3d",
+     "size": [
+      0.812213,
+      0.822178,
+      0.894182
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_barrel_7_o",
+     "x": 5.5,
+     "y": 16.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stall stock",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\crates2\\models\\utilitycrates\\3as_barrel_7_o.p3d",
+     "size": [
+      0.601243,
+      0.600786,
+      0.856312
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_holosign_food",
+     "x": -5.9,
+     "y": 18,
+     "z": 4.5,
+     "dir": 90,
+     "role": "shop sign on block face",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props2\\Holosigns\\models\\icons\\3as_holosign_food.p3d",
+     "size": [
+      1.0,
+      0.00569275,
+      1.0
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Terminal_2_Prop",
+     "x": -5.4,
+     "y": 0,
+     "z": 0.0,
+     "dir": 90,
+     "role": "vendor terminal",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props\\Terminals\\Terminal_2.p3d",
+     "size": [
+      1.09444,
+      1.1,
+      2.20284
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Jukebox",
+     "x": 5.4,
+     "y": 0,
+     "z": 0.0,
+     "dir": 270,
+     "role": "cantina front",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3as_props2\\Terminals2\\Models\\Jukebox\\3AS_Jukebox.p3d",
+     "size": [
+      1.04845,
+      1.56761,
+      1.81926
+     ],
+     "size_src": "MEASURED"
+    }
+   ]
+  },
+  {
+   "code": "S3",
+   "name": "Pipe alley",
+   "section": "3 pipe bundle / 7 road / 2 walk",
+   "length": 48.0,
+   "custom_piece": null,
+   "note": "",
+   "objects": [
+    {
+     "cls": "3AS_Pipe_Ten",
+     "x": -4.9,
+     "y": -17.25,
+     "z": -0.6,
+     "dir": 0.0,
+     "role": "pipe run, chest-high cover",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_ten.p3d",
+     "size": [
+      2.10403,
+      10.0,
+      2.10403
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Ten",
+     "x": -4.9,
+     "y": -5.75,
+     "z": -0.6,
+     "dir": 0.0,
+     "role": "pipe run, chest-high cover",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_ten.p3d",
+     "size": [
+      2.10403,
+      10.0,
+      2.10403
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Ten",
+     "x": -4.9,
+     "y": 5.75,
+     "z": -0.6,
+     "dir": 0.0,
+     "role": "pipe run, chest-high cover",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_ten.p3d",
+     "size": [
+      2.10403,
+      10.0,
+      2.10403
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Ten",
+     "x": -4.9,
+     "y": 17.25,
+     "z": -0.6,
+     "dir": 0.0,
+     "role": "pipe run, chest-high cover",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_ten.p3d",
+     "size": [
+      2.10403,
+      10.0,
+      2.10403
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": 5.4,
+     "y": -16,
+     "z": 0.0,
+     "dir": 0,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": 5.4,
+     "y": 8,
+     "z": 0.0,
+     "dir": 0,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Sullust_Vent_2_Small",
+     "x": 5.5,
+     "y": -4,
+     "z": 0.0,
+     "dir": 270,
+     "role": "wall vent",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\Vents\\3AS_Sullust_Vent_2_Small.p3d",
+     "size": [
+      0.94487,
+      0.959446,
+      1.88538
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Steam_Vent_1_Small",
+     "x": 5.5,
+     "y": 14,
+     "z": 0.0,
+     "dir": 0,
+     "role": "steam vent",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\prop_sullust\\models\\Vents\\3AS_Sullust_Vent_1_Small.p3d",
+     "size": [
+      0.94487,
+      0.959446,
+      1.88538
+     ],
+     "size_src": "MEASURED"
+    }
+   ]
+  },
+  {
+   "code": "S4",
+   "name": "Drain street",
+   "section": "2 walk / 3.5 road / 1 drain / 3.5 road / 2 walk",
+   "length": 48.0,
+   "custom_piece": "Kernel_Streets_Drain48 (ours): drain lining in a terrain trough, grates and end step-downs built in.",
+   "note": "",
+   "objects": [
+    {
+     "cls": "Kernel_Streets_Drain48",
+     "x": 0,
+     "y": 0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "drain lining (ours)",
+     "mod": "tier city (ours, greybox)",
+     "model": "kernel_streets\\data\\str_drain48.p3d",
+     "size": [
+      3.5,
+      48.0,
+      1.6
+     ],
+     "size_src": "GREYBOX"
+    },
+    {
+     "cls": "land_3AS_Sullust_Steam_Vent_1_Small",
+     "x": 0,
+     "y": -18,
+     "z": 0.0,
+     "dir": 0,
+     "role": "steam through a grate",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\prop_sullust\\models\\Vents\\3AS_Sullust_Vent_1_Small.p3d",
+     "size": [
+      0.94487,
+      0.959446,
+      1.88538
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Steam_Vent_1_Small",
+     "x": 0,
+     "y": 6,
+     "z": 0.0,
+     "dir": 0,
+     "role": "steam through a grate",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\prop_sullust\\models\\Vents\\3AS_Sullust_Vent_1_Small.p3d",
+     "size": [
+      0.94487,
+      0.959446,
+      1.88538
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": -5.4,
+     "y": -12,
+     "z": 0.0,
+     "dir": 180,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": -5.4,
+     "y": 12,
+     "z": 0.0,
+     "dir": 180,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": 5.4,
+     "y": -12,
+     "z": 0.0,
+     "dir": 0,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": 5.4,
+     "y": 12,
+     "z": 0.0,
+     "dir": 0,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Land_3as_Barrel_Rhydonium",
+     "x": 5.3,
+     "y": 20,
+     "z": 0.0,
+     "dir": 0,
+     "role": "clutter",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\crates2\\models\\rhydonium\\3as_barrel_rhydonium.p3d",
+     "size": [
+      0.999292,
+      1.01843,
+      1.33517
+     ],
+     "size_src": "MEASURED"
+    }
+   ]
+  },
+  {
+   "code": "S5",
+   "name": "Barricade street",
+   "section": "2 walk / 8 road with chicane / 2 walk",
+   "length": 48.0,
+   "custom_piece": null,
+   "note": "",
+   "objects": [
+    {
+     "cls": "3as_hbarrierWall_4",
+     "x": -3.0,
+     "y": -12.0,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "chicane wall, west",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\HBarriers\\Models\\3as_HBarrierWall_4.p3d",
+     "size": [
+      5.57977,
+      2.91485,
+      2.78988
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3as_hbarrierWall_4",
+     "x": 3.0,
+     "y": 0.0,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "chicane wall, east",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\HBarriers\\Models\\3as_HBarrierWall_4.p3d",
+     "size": [
+      5.57977,
+      2.91485,
+      2.78988
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3as_hbarrierWall_4",
+     "x": -3.0,
+     "y": 12.0,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "chicane wall, west",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\HBarriers\\Models\\3as_HBarrierWall_4.p3d",
+     "size": [
+      5.57977,
+      2.91485,
+      2.78988
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Barricade_cis_Prop",
+     "x": 5.2,
+     "y": -20,
+     "z": 0.0,
+     "dir": 0,
+     "role": "CIS barricade on the walk",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_structures\\Barricades\\barricade.p3d",
+     "size": [
+      1.16176,
+      6.27065,
+      1.41619
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Barricade_cis_Prop",
+     "x": -5.2,
+     "y": 5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "CIS barricade on the walk",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_structures\\Barricades\\barricade.p3d",
+     "size": [
+      1.16176,
+      6.27065,
+      1.41619
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Hedgehog",
+     "x": 2.5,
+     "y": 17,
+     "z": 0.0,
+     "dir": 30,
+     "role": "hedgehog",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_Hedgehog.p3d",
+     "size": [
+      1.50617,
+      1.50102,
+      1.49731
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Hedgehog",
+     "x": -2.0,
+     "y": -20,
+     "z": 0.0,
+     "dir": 10,
+     "role": "hedgehog",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_Hedgehog.p3d",
+     "size": [
+      1.50617,
+      1.50102,
+      1.49731
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Sign_Stand_Octagon",
+     "x": 5.2,
+     "y": -23.5,
+     "z": 0.0,
+     "dir": 180,
+     "role": "stop sign",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props\\Posters\\Models\\Signs\\3as_sign_stand_octagon.p3d",
+     "size": [
+      0.823669,
+      0.152857,
+      2.62938
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Sullust_Factory_Light_Red_Blinking",
+     "x": 5.9,
+     "y": 0,
+     "z": 3,
+     "dir": 270,
+     "role": "warning light",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Red.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    }
+   ]
+  },
+  {
+   "code": "S6",
+   "name": "Loading bays",
+   "section": "4 bays / 6 road / 2 walk",
+   "length": 48.0,
+   "custom_piece": "Kernel_Streets_Bays48 (ours): bay frame with canopy over bays 1, 3 and 4.",
+   "note": "",
+   "objects": [
+    {
+     "cls": "Kernel_Streets_Bays48",
+     "x": 4.0,
+     "y": 0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "bay frame (ours)",
+     "mod": "tier city (ours, greybox)",
+     "model": "kernel_streets\\data\\str_bays48.p3d",
+     "size": [
+      4.2,
+      48.0,
+      5.75
+     ],
+     "size_src": "GREYBOX"
+    },
+    {
+     "cls": "Land_3AS_Crate_Container_S_Blue",
+     "x": 4.0,
+     "y": -18,
+     "z": 0.0,
+     "dir": 90,
+     "role": "container in bay 1",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props2\\ShippingContainer\\models\\SmallContainers\\3as_crate_container_s_Blue.p3d",
+     "size": [
+      7.34653,
+      2.80342,
+      2.70564
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Land_3AS_Crate_Container_S_Blue",
+     "x": 4.0,
+     "y": 18,
+     "z": 0.0,
+     "dir": 90,
+     "role": "container in bay 4",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props2\\ShippingContainer\\models\\SmallContainers\\3as_crate_container_s_Blue.p3d",
+     "size": [
+      7.34653,
+      2.80342,
+      2.70564
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_decal_5x10_box_yellow",
+     "x": 4.0,
+     "y": -6,
+     "z": 0.0,
+     "dir": 90,
+     "role": "bay marking",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\Signs\\models\\Decals\\Decals_5x10\\3AS_decal_5x10_box_yellow.p3d",
+     "size": [
+      10.0,
+      5.0,
+      0.0
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_decal_5x10_box_yellow",
+     "x": 4.0,
+     "y": 6,
+     "z": 0.0,
+     "dir": 90,
+     "role": "bay marking",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\Signs\\models\\Decals\\Decals_5x10\\3AS_decal_5x10_box_yellow.p3d",
+     "size": [
+      10.0,
+      5.0,
+      0.0
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Factory_Light_Yellow",
+     "x": 5.9,
+     "y": -18,
+     "z": 4.5,
+     "dir": 270,
+     "role": "bay light under the canopy",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Yellow.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Factory_Light_Yellow",
+     "x": 5.9,
+     "y": 6,
+     "z": 4.5,
+     "dir": 270,
+     "role": "bay light under the canopy",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Yellow.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Factory_Light_Yellow",
+     "x": 5.9,
+     "y": 18,
+     "z": 4.5,
+     "dir": 270,
+     "role": "bay light under the canopy",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Yellow.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": -5.4,
+     "y": 0,
+     "z": 0.0,
+     "dir": 180,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    }
+   ]
+  },
+  {
+   "code": "S7",
+   "name": "Rail street",
+   "section": "2 walk / 8 road with tram track / 2 walk",
+   "length": 48.0,
+   "custom_piece": null,
+   "note": "3AS has no track: Land_Track_01_10m_F is base-game (Apex data).",
+   "objects": [
+    {
+     "cls": "Land_Track_01_10m_F",
+     "x": 0.0,
+     "y": -15.02,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "tram track",
+     "mod": "expansion",
+     "model": "\\A3\\Structures_F_Exp\\Infrastructure\\Railways\\Track_01_10m_F.p3d",
+     "size": [
+      2.10683,
+      10.012,
+      0.333212
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Land_Track_01_10m_F",
+     "x": 0.0,
+     "y": -5.01,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "tram track",
+     "mod": "expansion",
+     "model": "\\A3\\Structures_F_Exp\\Infrastructure\\Railways\\Track_01_10m_F.p3d",
+     "size": [
+      2.10683,
+      10.012,
+      0.333212
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Land_Track_01_10m_F",
+     "x": 0.0,
+     "y": 5.01,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "tram track",
+     "mod": "expansion",
+     "model": "\\A3\\Structures_F_Exp\\Infrastructure\\Railways\\Track_01_10m_F.p3d",
+     "size": [
+      2.10683,
+      10.012,
+      0.333212
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "Land_Track_01_10m_F",
+     "x": 0.0,
+     "y": 15.02,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "tram track",
+     "mod": "expansion",
+     "model": "\\A3\\Structures_F_Exp\\Infrastructure\\Railways\\Track_01_10m_F.p3d",
+     "size": [
+      2.10683,
+      10.012,
+      0.333212
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Pillar",
+     "x": -5.5,
+     "y": -12,
+     "z": 0.0,
+     "dir": 90,
+     "role": "overhead-wire mast",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_pillar.p3d",
+     "size": [
+      2.20612,
+      0.285104,
+      5.64449
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Pillar",
+     "x": -5.5,
+     "y": -12,
+     "z": 5.64,
+     "dir": 90,
+     "role": "overhead-wire mast (upper)",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_pillar.p3d",
+     "size": [
+      2.20612,
+      0.285104,
+      5.64449
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Pillar",
+     "x": 5.5,
+     "y": -12,
+     "z": 0.0,
+     "dir": 90,
+     "role": "overhead-wire mast",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_pillar.p3d",
+     "size": [
+      2.20612,
+      0.285104,
+      5.64449
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Pillar",
+     "x": 5.5,
+     "y": -12,
+     "z": 5.64,
+     "dir": 90,
+     "role": "overhead-wire mast (upper)",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_pillar.p3d",
+     "size": [
+      2.20612,
+      0.285104,
+      5.64449
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Ten",
+     "x": 0.0,
+     "y": -12.0,
+     "z": 11.3,
+     "dir": 90.0,
+     "role": "wire gantry",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_ten.p3d",
+     "size": [
+      2.10403,
+      10.0,
+      2.10403
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Pillar",
+     "x": -5.5,
+     "y": 12,
+     "z": 0.0,
+     "dir": 90,
+     "role": "overhead-wire mast",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_pillar.p3d",
+     "size": [
+      2.20612,
+      0.285104,
+      5.64449
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Pillar",
+     "x": -5.5,
+     "y": 12,
+     "z": 5.64,
+     "dir": 90,
+     "role": "overhead-wire mast (upper)",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_pillar.p3d",
+     "size": [
+      2.20612,
+      0.285104,
+      5.64449
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Pillar",
+     "x": 5.5,
+     "y": 12,
+     "z": 0.0,
+     "dir": 90,
+     "role": "overhead-wire mast",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_pillar.p3d",
+     "size": [
+      2.20612,
+      0.285104,
+      5.64449
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Pillar",
+     "x": 5.5,
+     "y": 12,
+     "z": 5.64,
+     "dir": 90,
+     "role": "overhead-wire mast (upper)",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_pillar.p3d",
+     "size": [
+      2.20612,
+      0.285104,
+      5.64449
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Pipe_Ten",
+     "x": 0.0,
+     "y": 12.0,
+     "z": 11.3,
+     "dir": 90.0,
+     "role": "wire gantry",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "\\3AS\\3AS_props\\Pipes\\models\\pipe_ten.p3d",
+     "size": [
+      2.10403,
+      10.0,
+      2.10403
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Hose_20",
+     "x": 0.0,
+     "y": 0.0,
+     "z": 10.6,
+     "dir": 0.0,
+     "role": "overhead wire (one 29 m hose)",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\Pipes2\\models\\Hoses\\3AS_Hose_20.p3d",
+     "size": [
+      2.58335,
+      29.3031,
+      0.576602
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_light_s_small",
+     "x": -5.4,
+     "y": 0,
+     "z": 0.0,
+     "dir": 90,
+     "role": "platform light",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_light_s_small.p3d",
+     "size": [
+      0.670461,
+      0.670461,
+      0.74017
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_light_s_small",
+     "x": 5.4,
+     "y": 0,
+     "z": 0.0,
+     "dir": 270,
+     "role": "platform light",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_light_s_small.p3d",
+     "size": [
+      0.670461,
+      0.670461,
+      0.74017
+     ],
+     "size_src": "MEASURED"
+    }
+   ]
+  },
+  {
+   "code": "S8",
+   "name": "Stair street",
+   "section": "12 m of steps and landings, 1:2.5",
+   "length": 48.0,
+   "custom_piece": "Kernel_Streets_Stair48 (ours): 4 flights down 16 m to the Sump, retaining walls and parapets built in.",
+   "note": "",
+   "objects": [
+    {
+     "cls": "Kernel_Streets_Stair48",
+     "x": 0,
+     "y": 0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stair street (ours)",
+     "mod": "tier city (ours, greybox)",
+     "model": "kernel_streets\\data\\str_stair48.p3d",
+     "size": [
+      13.2,
+      48.0,
+      17.6
+     ],
+     "size_src": "GREYBOX"
+    },
+    {
+     "cls": "land_3AS_Sullust_Factory_Light_Yellow",
+     "x": -5.9,
+     "y": 12.7,
+     "z": -1.5,
+     "dir": 90,
+     "role": "stair light",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Yellow.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Factory_Light_Yellow",
+     "x": 5.9,
+     "y": 12.7,
+     "z": -1.5,
+     "dir": 270,
+     "role": "stair light",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Yellow.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Factory_Light_Yellow",
+     "x": -5.9,
+     "y": 0.0,
+     "z": -5.5,
+     "dir": 90,
+     "role": "stair light",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Yellow.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Factory_Light_Yellow",
+     "x": 5.9,
+     "y": 0.0,
+     "z": -5.5,
+     "dir": 270,
+     "role": "stair light",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Yellow.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Factory_Light_Yellow",
+     "x": -5.9,
+     "y": -12.7,
+     "z": -9.5,
+     "dir": 90,
+     "role": "stair light",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Yellow.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Factory_Light_Yellow",
+     "x": 5.9,
+     "y": -12.7,
+     "z": -9.5,
+     "dir": 270,
+     "role": "stair light",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Yellow.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_holosign_arrow",
+     "x": -5.9,
+     "y": 22,
+     "z": 2.2,
+     "dir": 90,
+     "role": "sign at the top: down to the Sump",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props2\\Holosigns\\models\\icons\\3as_holosign_arrow.p3d",
+     "size": [
+      1.0,
+      0.00569275,
+      1.0
+     ],
+     "size_src": "MEASURED"
+    }
+   ]
+  },
+  {
+   "code": "S9",
+   "name": "Cable street",
+   "section": "S1 section + cables, signs and lamps at +6 to +12 m",
+   "length": 48.0,
+   "custom_piece": null,
+   "note": "",
+   "objects": [
+    {
+     "cls": "land_3AS_street_light",
+     "x": -5.4,
+     "y": -12,
+     "z": 0.0,
+     "dir": 180,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": -5.4,
+     "y": 12,
+     "z": 0.0,
+     "dir": 180,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": 5.4,
+     "y": -12,
+     "z": 0.0,
+     "dir": 0,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_street_light",
+     "x": 5.4,
+     "y": 12,
+     "z": 0.0,
+     "dir": 0,
+     "role": "lamp",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light.p3d",
+     "size": [
+      3.73519,
+      0.751307,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Sullust_4x12_catwalk",
+     "x": 0,
+     "y": -9,
+     "z": 10,
+     "dir": 90,
+     "role": "hanging catwalk across the street",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\catwalks\\3as_sullust_4x12_catwalk.p3d",
+     "size": [
+      4.96526,
+      12.9468,
+      0.517993
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Hose_20",
+     "x": 0.0,
+     "y": -10.2,
+     "z": 8.0,
+     "dir": 24.3,
+     "role": "slung cable",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\Pipes2\\models\\Hoses\\3AS_Hose_20.p3d",
+     "size": [
+      2.58335,
+      29.3031,
+      0.576602
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Hose_20",
+     "x": 0.0,
+     "y": 10.7,
+     "z": 11.0,
+     "dir": 335.7,
+     "role": "slung cable",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_props2\\Pipes2\\models\\Hoses\\3AS_Hose_20.p3d",
+     "size": [
+      2.58335,
+      29.3031,
+      0.576602
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_holosign_holo",
+     "x": -5.9,
+     "y": -3,
+     "z": 7,
+     "dir": 90,
+     "role": "hanging sign",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props2\\Holosigns\\models\\icons\\3as_holosign_holo.p3d",
+     "size": [
+      1.0,
+      0.00569275,
+      1.0
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_holosign_credits",
+     "x": 5.9,
+     "y": 5,
+     "z": 9,
+     "dir": 270,
+     "role": "hanging sign",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props2\\Holosigns\\models\\icons\\3as_holosign_credits.p3d",
+     "size": [
+      1.0,
+      0.00569275,
+      1.0
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_holosign_food",
+     "x": -5.9,
+     "y": 15,
+     "z": 11,
+     "dir": 90,
+     "role": "hanging sign",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props2\\Holosigns\\models\\icons\\3as_holosign_food.p3d",
+     "size": [
+      1.0,
+      0.00569275,
+      1.0
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_holosign_hazard",
+     "x": 5.9,
+     "y": -19,
+     "z": 8,
+     "dir": 270,
+     "role": "hanging sign",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props2\\Holosigns\\models\\icons\\3as_holosign_hazard.p3d",
+     "size": [
+      1.0,
+      0.00569275,
+      1.0
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Factory_Light_Purple",
+     "x": 5.9,
+     "y": -21,
+     "z": 9,
+     "dir": 270,
+     "role": "lamp rig",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Purple.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Factory_Light_Purple",
+     "x": -5.9,
+     "y": 0,
+     "z": 9,
+     "dir": 90,
+     "role": "lamp rig",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Purple.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3AS_Sullust_Factory_Light_Purple",
+     "x": 5.9,
+     "y": 21,
+     "z": 9,
+     "dir": 270,
+     "role": "lamp rig",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\prop_Sullust\\models\\factory\\3as_Sullust_Factory_Light_Purple.p3d",
+     "size": [
+      0.259703,
+      0.259703,
+      0.280328
+     ],
+     "size_src": "MEASURED"
+    }
+   ]
+  },
+  {
+   "code": "S10x",
+   "name": "Junction X",
+   "section": "12 x 12 junction",
+   "length": 12,
+   "custom_piece": null,
+   "note": "open sides: NESW",
+   "objects": [
+    {
+     "cls": "land_3AS_street_light_double",
+     "x": -5.4,
+     "y": -5.4,
+     "z": 0.0,
+     "dir": 225,
+     "role": "signal mast",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light_double.p3d",
+     "size": [
+      6.71906,
+      0.751308,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": -5.5,
+     "y": -4.0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": -4.0,
+     "y": -5.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": -5.5,
+     "y": 4.0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": -4.0,
+     "y": 5.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": 5.5,
+     "y": -4.0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": 4.0,
+     "y": -5.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": 5.5,
+     "y": 4.0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": 4.0,
+     "y": 5.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Sign_Stand_Octagon",
+     "x": -5.6,
+     "y": 5.6,
+     "z": 0.0,
+     "dir": 0,
+     "role": "stop sign",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props\\Posters\\Models\\Signs\\3as_sign_stand_octagon.p3d",
+     "size": [
+      0.823669,
+      0.152857,
+      2.62938
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Sign_Stand_Octagon",
+     "x": 5.6,
+     "y": 5.6,
+     "z": 0.0,
+     "dir": 90,
+     "role": "stop sign",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props\\Posters\\Models\\Signs\\3as_sign_stand_octagon.p3d",
+     "size": [
+      0.823669,
+      0.152857,
+      2.62938
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Sign_Stand_Octagon",
+     "x": 5.6,
+     "y": -5.6,
+     "z": 0.0,
+     "dir": 180,
+     "role": "stop sign",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props\\Posters\\Models\\Signs\\3as_sign_stand_octagon.p3d",
+     "size": [
+      0.823669,
+      0.152857,
+      2.62938
+     ],
+     "size_src": "MEASURED"
+    }
+   ]
+  },
+  {
+   "code": "S10t",
+   "name": "Junction T",
+   "section": "12 x 12 junction",
+   "length": 12,
+   "custom_piece": null,
+   "note": "open sides: ESW",
+   "objects": [
+    {
+     "cls": "land_3AS_street_light_double",
+     "x": -5.4,
+     "y": -5.4,
+     "z": 0.0,
+     "dir": 225,
+     "role": "signal mast",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light_double.p3d",
+     "size": [
+      6.71906,
+      0.751308,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": -5.5,
+     "y": -4.0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": -4.0,
+     "y": -5.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": -5.5,
+     "y": 4.0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": 5.5,
+     "y": -4.0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": 4.0,
+     "y": -5.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": 5.5,
+     "y": 4.0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -3.0,
+     "y": 5.6,
+     "z": 0.0,
+     "dir": 90.0,
+     "role": "closed side",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": 0.0,
+     "y": 5.6,
+     "z": 0.0,
+     "dir": 90.0,
+     "role": "closed side",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": 3.0,
+     "y": 5.6,
+     "z": 0.0,
+     "dir": 90.0,
+     "role": "closed side",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Sign_Stand_Octagon",
+     "x": 5.6,
+     "y": 5.6,
+     "z": 0.0,
+     "dir": 90,
+     "role": "stop sign",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props\\Posters\\Models\\Signs\\3as_sign_stand_octagon.p3d",
+     "size": [
+      0.823669,
+      0.152857,
+      2.62938
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Sign_Stand_Octagon",
+     "x": 5.6,
+     "y": -5.6,
+     "z": 0.0,
+     "dir": 180,
+     "role": "stop sign",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props\\Posters\\Models\\Signs\\3as_sign_stand_octagon.p3d",
+     "size": [
+      0.823669,
+      0.152857,
+      2.62938
+     ],
+     "size_src": "MEASURED"
+    }
+   ]
+  },
+  {
+   "code": "S10l",
+   "name": "Junction L",
+   "section": "12 x 12 junction",
+   "length": 12,
+   "custom_piece": null,
+   "note": "open sides: ES",
+   "objects": [
+    {
+     "cls": "land_3AS_street_light_double",
+     "x": -5.4,
+     "y": -5.4,
+     "z": 0.0,
+     "dir": 225,
+     "role": "signal mast",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_structures\\lights\\3AS_street_light_double.p3d",
+     "size": [
+      6.71906,
+      0.751308,
+      12.2294
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": -4.0,
+     "y": -5.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": 5.5,
+     "y": -4.0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": 4.0,
+     "y": -5.5,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "land_3as_Dragonstooth",
+     "x": 5.5,
+     "y": 4.0,
+     "z": 0.0,
+     "dir": 0,
+     "role": "corner bollard",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3as_Structures2\\GenericFOB\\Model\\3as_dragonstooth.p3d",
+     "size": [
+      1.29186,
+      1.29186,
+      1.40043
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -3.0,
+     "y": 5.6,
+     "z": 0.0,
+     "dir": 90.0,
+     "role": "closed side",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": 0.0,
+     "y": 5.6,
+     "z": 0.0,
+     "dir": 90.0,
+     "role": "closed side",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": 3.0,
+     "y": 5.6,
+     "z": 0.0,
+     "dir": 90.0,
+     "role": "closed side",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Sign_Stand_Octagon",
+     "x": 5.6,
+     "y": 5.6,
+     "z": 0.0,
+     "dir": 90,
+     "role": "stop sign",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props\\Posters\\Models\\Signs\\3as_sign_stand_octagon.p3d",
+     "size": [
+      0.823669,
+      0.152857,
+      2.62938
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Sign_Stand_Octagon",
+     "x": 5.6,
+     "y": -5.6,
+     "z": 0.0,
+     "dir": 180,
+     "role": "stop sign",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3AS\\3AS_Props\\Posters\\Models\\Signs\\3as_sign_stand_octagon.p3d",
+     "size": [
+      0.823669,
+      0.152857,
+      2.62938
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -5.6,
+     "y": -3.0,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "closed side",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -5.6,
+     "y": 0.0,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "closed side",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    },
+    {
+     "cls": "3AS_Short_Wall_Long",
+     "x": -5.6,
+     "y": 3.0,
+     "z": 0.0,
+     "dir": 0.0,
+     "role": "closed side",
+     "mod": "@3AS Terrains (Beta)",
+     "model": "3as\\3AS_Structures\\Barricades\\shortwall_long.p3d",
+     "size": [
+      0.280644,
+      3.0,
+      0.709597
+     ],
+     "size_src": "MEASURED"
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "name": "CP South",
+   "x": 2560,
+   "y": 710,
+   "dir": 90,
+   "road": "south freight highway, x = 2560, running north to the South gate (2560, 1310)"
+  },
+  {
+   "name": "CP West",
+   "x": 710,
+   "y": 2560,
+   "dir": 0,
+   "road": "west approach road, y = 2560, running east to the West gate (1310, 2560)"
+  }
+ ]
+}
