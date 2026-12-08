@@ -23,7 +23,7 @@ Overall: about 1,200 x 320 m from the palace gate to the dish; the climb from th
 
 Gate at true scale: the palace arch is 12 m wide and 16 m high, against a 1.8 m trooper and a 9 m Republic truck.
 
-## 2. What a player sees (draft, pending Kernel's review)
+## 2. What a player sees (HUMAN, accepted K4-7)
 
 Direction: summit first (K4-6, HUMAN). Distances are from the palace gate, on the main approach up the resort road from the south-west. Limits from the pack: built objects draw to 2 km, the mountain to 5 km. Angles are MEASURED from the K1 plan heights (illustrative) with a 1.8 m eye; what they show is ASSUMED until a heightmap exists.
 

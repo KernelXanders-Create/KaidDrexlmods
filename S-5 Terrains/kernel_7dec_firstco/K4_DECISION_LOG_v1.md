@@ -23,3 +23,6 @@ Kernel accepted part 1 of page A and `K4_A_OBSERVATORY_MASSING_v1.png` as drafte
 
 ## K4-6: Observatory reveal, summit first (HUMAN, option A)
 Options were A summit first (domes pull, palace is the surprise), B palace first, C one view per approach. Kernel chose A. Part 2 drafted on the resort approach.
+
+## K4-7: Observatory, what a player sees (HUMAN, accepted)
+Kernel accepted part 2 of page A as drafted.
