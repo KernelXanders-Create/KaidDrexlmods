@@ -2,7 +2,7 @@
 
 Choices behind this file: K2-20 (two layouts go to the owner: two terraces across the ice; twin city) and K2-21 (six districts, the same set in both layouts). Both HUMAN.
 
-## (a) District numbers, shared by both layouts (draft, pending Kernel's review)
+## (a) District numbers, shared by both layouts (HUMAN: accepted 8 Dec)
 
 Totals from Part 2 (HUMAN, K2-8): 350 real buildings, 650 with sheds, 57 ha (north terrace 32 ha, south terrace 25 ha, from K1). The split, shares and tallest buildings below are AI drafts; every figure is ASSUMED until a layout is drawn and counted.
 
