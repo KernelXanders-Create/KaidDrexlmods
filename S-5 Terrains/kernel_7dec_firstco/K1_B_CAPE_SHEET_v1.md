@@ -17,7 +17,7 @@ Plan view: `K1_B_CAPE_PLAN_v2.png` (HUMAN: accepted; v2 changes only the title l
 
 ## Districts (HUMAN: accepted 7 Dec)
 
-Centres are design positions (no source objectives for B). Reasons unchanged from the design summary. Distances MEASURED, straight line to the Seat at 13,400 / 7,600.
+Centres are design positions (ASSUMED; no source objectives for B). Reasons unchanged from the design summary. Distances MEASURED, straight line to the Seat at 13,400 / 7,600.
 
 | District | Centre (x / y) | How it sits on landform B | To the Seat |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Centres are design positions (no source objectives for B). Reasons unchanged fro
 | Mines valley | 13,200 / 11,700 | A valley cut into the range, north of the Seat | 4.1 km |
 | The Seat | 13,400 / 7,600 | A spur halfway along the range | - |
 
-Flags: crowded north-east (junction, mine and Seat within about 4 km); the south-east 3.75 km square has only rail (K3); the west-bay town stands outside any district.
+Flags: crowded north-east (junction and mine each 4.1 km from the Seat, MEASURED: straight line); the south-east 3.75 km square has only rail (ASSUMED: read from the plan; for K3); the west-bay town stands outside any district.
 
 ## Numbers (HUMAN: accepted 7 Dec)
 

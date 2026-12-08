@@ -17,7 +17,7 @@ Plan view: `K1_C_LAKES_PLAN_v2.png` (HUMAN: accepted; v2 changes only the title 
 
 ## Districts (HUMAN: accepted)
 
-Centres are design positions. Distances MEASURED, straight line to the Seat at 7,600 / 1,700.
+Centres are design positions (ASSUMED). Distances MEASURED, straight line to the Seat at 7,600 / 1,700.
 
 **Changes to the design summary's districts for the owner (swaps, flagged):** the Rail junction district is folded into the Capital (the two rail lines meet on the Capital's dam; its re-coding works and sealed trains move to the Capital's yard). Its slot goes to a new district, the Ice-Road Lakes. Threads rebalanced: the Capital drops DOOR and takes GUARD; the North shore drops VOICE. Thread count by district (MEASURED): FACE 3, PURSE 3, HOST 3, VOICE 4, GUARD 4, DOOR 4; every district holds 2-4.
 
@@ -33,7 +33,7 @@ Centres are design positions. Distances MEASURED, straight line to the Seat at 7
 | Mines valley | 12,500 / 3,500 | A valley in the south-east range, where the river rises | HOST, GUARD | 5.2 km |
 | The Seat | 7,600 / 1,700 | A shoulder of the south range; the rail pass beside it | GUARD, DOOR | - |
 
-Flags: the south-west 3.75 km square has no district (K3); the rail pass is 1-2 km from the Seat; the Keep hills moved from the draft's middle-east to the north-east.
+Flags: the south-west 3.75 km square has no district (ASSUMED: read from the plan; for K3); the rail is about 1.7 km from the Seat where it passes it (MEASURED: straight line from the Seat to the rail at 9,300 / 1,700 on the plan); the Keep hills moved from the draft's middle-east to the north-east.
 
 ## Numbers (HUMAN: accepted)
 
@@ -50,5 +50,5 @@ Flags: the south-west 3.75 km square has no district (K3); the rail pass is 1-2 
 ## Honest weak points (HUMAN: Kernel chose these three from six candidates)
 
 1. **The river splits the map.** The open river is crossed only at seven bridges or fords. The east-edge start lies on the far side of it from the Seat, so every crossing is a place to hold and routes from the east funnel through them. (ASSUMED: judged from the plan.)
-2. **The starts are closer to the Seat, and the rail is a lane.** C's starts are 10.6-11.1 km from the final (MEASURED, straight line), the nearest of the three landforms. The rail runs from the Port straight up the valley to a pass about 1.6 km from the Seat: the obvious lane. (ASSUMED.)
+2. **The starts are closer to the Seat, and the rail is a lane.** C's starts are 10.6-11.1 km from the final (MEASURED, straight line), the nearest of the three landforms. The rail runs from the Port straight up the valley to a pass, passing about 1.7 km from the Seat (MEASURED on the plan): the obvious lane. (ASSUMED.)
 3. **No beach landing.** The only sea start is an opposed assault into the Port. If Command does not want a city fight first, both other starts are overland, and C has the least coast of the three (15.8 km, MEASURED on the plan). (ASSUMED.)

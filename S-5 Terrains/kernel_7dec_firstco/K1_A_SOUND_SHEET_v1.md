@@ -43,7 +43,7 @@ Centres are the centroids of each district's objectives in `objectives_draft.jso
 | Mines valley | 12,020 / 8,520 | Ring hills on the peak's south side; the dam upstream |
 | The Seat | 13,130 / 12,450 | The lone peak, the resort town at its foot |
 
-Flags: the airfield plateau is the Seat's nearest neighbour (4-5 km); the north-west and west-coast squares have one site each (K3).
+Flags: the airfield plateau is the Seat's nearest neighbour (4.7 km, MEASURED: straight line from its centre to the Seat at 13,300 / 12,700); the north-west and west-coast squares have one site each (from the design summary's coverage check, section 3.2; for K3).
 
 ## Honest weak points (HUMAN: Kernel chose these three from six candidates)
 
