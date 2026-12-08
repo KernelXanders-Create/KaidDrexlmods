@@ -55,3 +55,37 @@ North terrace 28.1 ha, south terrace 29.0 ha, total 57.1 ha (MEASURED on the dra
 - Over the ice: along the ice road or across the Sound onto either ice-front; LB stands where the ice road lands.
 
 **Change to tell the owner:** the terraces are 28 / 29 ha here, against K1's 32 / 25 ha (K2-23).
+
+## (c) Layout 2: twin city (draft, pending Kernel's review)
+
+Plan: `K2_CAPITAL_LAYOUT2_PLAN_v1.png`. Arrangement from K2-20 and K2-25 (HUMAN): each terrace is a half-city with its own centre; old north (Assembly half, old town, north worker blocks, north ice-front), new south (Treasury half, south worker blocks, terminus yard, industry, south ice-front); one avenue joins the two centres over the Two Bridges. Which bridge carries the avenue, and everything else below, is an AI draft. Geometry is ASSUMED; lengths and areas are MEASURED on the drawing. The bridges stand where K1 drew them.
+
+| District | Terrace | Where | Street angle | Area (drawn) | Abutting blocks / standalone |
+|---|---|---|---|---|---|
+| Civic core N (Assembly) | North | Top step, round Assembly Square, at the avenue's north end | 0° (on the avenue) | 4.0 ha | Street walls round Assembly Square; the Assembly Hall spire stands alone |
+| Old town | North | Middle step, west | 25° | 10.0 ha | Street walls round Market Square |
+| Worker blocks N | North | Middle step, east | 115° | 6.0 ha | Abutting housing blocks; the housing tower stands alone |
+| Ice-front N | North | Shore, the two north bridgeheads | 100° | 4.0 ha | Shore-front rows abut; the station and the beacon mast stand alone |
+| Civic core S (Treasury) | South | Round Treasury Square, at the avenue's south end | 0° (on the avenue) | 4.0 ha | Street walls round Treasury Square; the Treasury tower stands alone, lower than the spire |
+| Terminus yard | South | West, on the coast line | 88° | 9.0 ha | Sheds and the dispatch tower stand alone |
+| Worker blocks S | South | Middle, beside the Treasury | 15° | 6.0 ha | Abutting housing blocks; the housing tower stands alone |
+| Industry | South | East, where the rail turns south-east | 120° | 10.0 ha | Halls and the generator stack stand alone |
+| Ice-front S | South | Shore, the two south bridgeheads | 80° | 4.0 ha | As the north ice-front |
+
+North terrace 24.0 ha, south terrace 33.0 ha, total 57.0 ha (MEASURED on the drawing; matches K2-22).
+
+**The Avenue (AI):** one straight street from Assembly Square to Treasury Square, about 1.1 km, over the west bridge (365 m). The east bridge (225 m) carries an ordinary street. The avenue crosses the coast line just north of Treasury Square; an underpass is ASSUMED.
+**Main roads:** the north ring road runs through Assembly Square and leaves north-east up the river; the south ring road runs below the south half and leaves south-east for the rail junction.
+**Rail:** the coast line runs through the south half, through the terminus yard and industry (from K1); as in layout 1, "Terminus Yard" is a name on a through line (UNSURE).
+**Waterfront and bridges:** as layout 1; the ice road lands at the north ice-front.
+**Squares:** Assembly Square, Market Square (old town), Treasury Square.
+
+**Objectives:** CA Assembly Hall in the north centre; CB Treasury Archive in the south centre, about 1.1 km apart on the avenue; CC the Two Bridges; CD Terminus Yard; LB Ice Road Station at the north ice-front.
+
+**Ways in for a platoon (no order implied):**
+- West, north bank: along the north ring road into the old town and Assembly Square.
+- West, south bank: along the south ring road and the coast line into the terminus yard.
+- East: from the junction road and the rail into industry; or down the river road into the north worker blocks.
+- Over the ice: along the ice road or across the Sound onto either ice-front.
+
+**Difference from layout 1 to tell the owner (MEASURED on the two drawings):** CA and CB stand about 1.1 km apart on opposite banks here, against about 150 m apart in one civic core in layout 1; terraces are 24 / 33 ha here, against 28 / 29 ha in layout 1 and K1's 32 / 25 ha.
