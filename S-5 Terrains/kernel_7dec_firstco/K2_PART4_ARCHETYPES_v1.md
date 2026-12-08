@@ -104,7 +104,7 @@ Shape from K2-37 (HUMAN): a street village with the collective at one end, the s
 | Edge | Fields on both sides behind the houses, with tree lines along their edges; a frozen pond west of the village; sheds and a fuel-tank yard round the collective |
 | What happens (from Part 2) | Each farm-belt village hides one find (V1-V7: cash box, ledger page, radio farmer, barn relay, vehicle dump, roadblock, field hospital) |
 
-## 6. Sawmill town (draft, pending Kernel's review)
+## 6. Sawmill town (HUMAN: accepted 8 Dec)
 
 Shape from K2-39 (HUMAN): the mill and log yard on one bank of the stream, the houses on the flat across one bridge; edge of forest all round. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft.
 
