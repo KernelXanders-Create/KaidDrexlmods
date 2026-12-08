@@ -6,3 +6,4 @@ Working pack: KERNEL_HANDOFF_FIRSTCO_20261206_v2 (7 Dec). HUMAN = Kernel chose i
 |---|---|---|---|---|
 | K2-1 | Which Chernarus Part 1 describes | The Arma 2 / CUP Chernarus | HUMAN | DayZ Chernarus+; both |
 | K2-2 | Source for Part 1 after the wiki hosts refused automated reading (403 / blocked) | Kernel supplies the pages (pasted text or map screenshots); facts extracted and tagged ESTIMATE with the source | HUMAN | retry later; write from search summaries only; skip to Part 2 |
+| K2-3 | Part 1 observations from Kernel's whole-map image | Accepted as written in K2_PART1_CHERNARUS_v1.md (all ESTIMATE; version UNSURE; gaps marked not found) | HUMAN | - |
