@@ -23,3 +23,7 @@ Run it in Eden on the VR map (Debug Console, LOCAL EXEC, or `execVM "place_rise_
 ## v2 script: place_rise_block_v2.sqf
 
 v1 showed nothing at all when Kernel ran it. v2 is the same block. It says "Rise block: starting" the moment it runs and counts up every 25 objects, so a run that never starts can be told apart from one that is still building. It also renames two variables I'd called `_x` and `_y`, which clash with Arma's loop variable `_x`. If v2 shows nothing either, check the file is in the scenario folder (`hint str fileExists "place_rise_block_v2.sqf"`), or turn on "Show script errors" in the launcher.
+
+## v3 script: place_rise_block_v3.sqf
+
+v2 ran, but the decks had gaps of about 1 m between the catwalks. The catwalk measures 4.97 x 12.95 m, but its walkway plate is the 4 x 12 m in its name; the rest is trim. v3 lays the catwalks at 4 x 12 m, so the decks are now exactly 48, 36, 24 and 12 m square, on the 12 m grid. Check and plan: `rise_block_v3_check.py`, `RISE_BLOCK_v3_plan.png`. If the trim now overlaps and flickers where tiles meet, the plate size is the number to tune (`_deckPitch`).
