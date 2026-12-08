@@ -81,3 +81,31 @@ Doors onto the terrace: four into the war room (north, east, south, west), one i
 - **Light lines:** a red light strip runs in the floor from every terrace door to the war room, and a white one from the war room to the control room along the link corridor (the corridor's light strips also run toward the dish).
 - **Signs:** each door carries the room's name in Aurebesh with a plain symbol (dish, table, vault, bunk). The dish itself is the landmark outside: the control room is under it.
 - **One level apart:** everything is on the terrace level except the vault, which is one ramp down. No room is more than two doors from the open terrace.
+
+## 5. What it does while players are far away (draft, pending Kernel's review)
+
+Direction: six rings of light, one per thread (K4-12, HUMAN). Everything here runs from mission start and is aimed up or away from the approaches, never at a player. The effects of each thread are the design summary's; this part only says where they show. Not built and not tested (as the design summary says of the effects): it needs the mission-kit parts pattern and an engine test.
+
+**What it does all the time**
+- **The dish turns.** A slow sweep across the north-east sky and back, about one sweep a minute (ASSUMED), its face always turned away from the resort road. It stops only when the link core is pulled (part 4).
+- **Searchlights.** Four on the summit terrace corners sweep straight up and out to the north-east, cones in the sky, not along the ground.
+- **The cable line runs.** Cabins move up and down between the resort, the palace and the summit while the Seat is lit.
+- **The gallery glows.** Its roof lights make a thin lit line up the ridge at night.
+- **The six rings pulse.** Slow red signal lights, all pulsing together once every few seconds (ASSUMED).
+
+**The six rings, top to bottom**
+
+| Ring | On | Height above the terrace | Goes dark when this thread is done | Effect at the Seat (design summary) |
+|---|---|---|---|---|
+| 1 | The dish's rim | up to 58 m | VOICE | The searchlights stop sweeping |
+| 2 | The main dome's lantern | 48 m | FACE | His quarters are named and marked in the task text; the banner over the palace arch is lit |
+| 3 | The main dome's base | 14 m | DOOR | His shuttle pad is revealed in the task text and its shield is down |
+| 4 | The dish turret's top | 30 m | PURSE | The hired armour drops by a third |
+| 5 | The south-east side dome (the guard hall) | 26 m | GUARD | The commandos are halved; the palace arch stands open |
+| 6 | The south-west side dome (the gallery hall) | 26 m | HOST | The reserve racks stay dark; the infantry drops by 60 |
+
+**How it reads**
+- **Within 2 km**, where built objects draw: Command can count the rings left lit. Six lit means nothing done; one lit, five threads done.
+- **Beyond 2 km**: only if lights draw past object distance (UNSURE, the engine test of light draw settles it). If they do not, the count is a within-2 km read only.
+- **Nothing is unlocked.** A dark ring weakens the Seat; every way in is open with all six lit (house rule 8).
+- **The DOOR pad:** the shuttle pad is in the north service yard, under a shield dome (ASSUMED position, AI).

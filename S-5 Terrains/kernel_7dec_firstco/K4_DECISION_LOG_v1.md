@@ -38,3 +38,6 @@ Options were A down the dome, B the planetarium, C the dish's chain (control roo
 
 ## K4-11: Observatory interior (HUMAN, accepted)
 Kernel accepted part 4 of page A as drafted.
+
+## K4-12: Observatory thread tells, six rings of light (HUMAN, option A)
+Options were A six rings of light, B six different things, C both. Kernel chose A. Part 5 drafted.
