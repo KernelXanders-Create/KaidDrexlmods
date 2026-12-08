@@ -6,7 +6,7 @@ Sheets: `K2_ARCHETYPES_SHEET1_v1.png` (coast and industry: fishing, cannery, rai
 
 House rules checked for every archetype (section F): a job, a centre landmark, a road through and something that happens (rule 25); at least 60 % sci-fi by volume and no ordinary building tallest (rule 26); at least 35 % of buildings in abutting blocks in a town (rule 28); ramps of 8 % or less (rule 27).
 
-## 1. Fishing town (draft, pending Kernel's review)
+## 1. Fishing town (HUMAN: accepted 8 Dec)
 
 Shape from K2-29 (HUMAN): round a slipway square, houses climbing to the relay mast on the terrace, edge of boat yards and net sheds on the ice. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft.
 
