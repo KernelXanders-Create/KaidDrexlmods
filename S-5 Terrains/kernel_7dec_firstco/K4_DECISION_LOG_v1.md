@@ -20,3 +20,6 @@ Options were A1 summit crown, A2 stepped terraces, A3 shoulder palace with summi
 
 ## K4-5: Observatory massing (HUMAN, accepted)
 Kernel accepted part 1 of page A and `K4_A_OBSERVATORY_MASSING_v1.png` as drafted (sizes ASSUMED, drafted by AI).
+
+## K4-6: Observatory reveal, summit first (HUMAN, option A)
+Options were A summit first (domes pull, palace is the surprise), B palace first, C one view per approach. Kernel chose A. Part 2 drafted on the resort approach.
