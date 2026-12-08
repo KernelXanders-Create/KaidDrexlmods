@@ -46,3 +46,9 @@ Flags: the south-west 3.75 km square has no district (K3); the rail pass is 1-2 
 | Start to the Seat | Port landing 10.7 km; west edge 11.1 km; east edge 10.6 km | MEASURED: straight line to the Seat at 7,600 / 1,700 |
 | Port city bench | 45 ha, on the river's delta | ASSUMED: inside K2's 40-50 ha target |
 | Capital bench | 57 ha, on the rockfall dam | ASSUMED: inside K2's 50-60 ha target; the dam's top must hold it (decision C3) |
+
+## Honest weak points (HUMAN: Kernel chose these three from six candidates)
+
+1. **The river splits the map.** The open river is crossed only at seven bridges or fords. The east-edge start lies on the far side of it from the Seat, so every crossing is a place to hold and routes from the east funnel through them. (ASSUMED: judged from the plan.)
+2. **The starts are closer to the Seat, and the rail is a lane.** C's starts are 10.6-11.1 km from the final (MEASURED, straight line), the nearest of the three landforms. The rail runs from the Port straight up the valley to a pass about 1.6 km from the Seat: the obvious lane. (ASSUMED.)
+3. **No beach landing.** The only sea start is an opposed assault into the Port. If Command does not want a city fight first, both other starts are overland, and C has the least coast of the three (15.8 km, MEASURED on the plan). (ASSUMED.)
