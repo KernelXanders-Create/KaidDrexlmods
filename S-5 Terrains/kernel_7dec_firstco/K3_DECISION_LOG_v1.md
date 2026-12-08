@@ -42,3 +42,6 @@ Options were A even, B lean squad, C lean two-squad. Kernel chose A. Grade table
 | **All** | **16** | **16** | **13** | **45** |
 
 With the stations, every district has at least one squad, two-squad and platoon site (MEASURED).
+
+## K3-10: draft all 45 in one go (HUMAN, option C)
+Options were A district by district, B thread by thread, C all 45 in one draft. Kernel chose C. Draft is `K3_SITES_v1.md` section (b), pending review.
