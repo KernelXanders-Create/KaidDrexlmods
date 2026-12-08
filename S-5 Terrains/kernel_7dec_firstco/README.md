@@ -1,6 +1,6 @@
 # FIRSTCO_KERNEL_RETURN_K1: the three landforms as plan views
 
-Return for `JOB_K1_LANDFORMS.md`, worked from pack `KERNEL_HANDOFF_FIRSTCO_20261206_v2` (7 Dec). Status of this README: **DRAFT, AI until Kernel accepts it.**
+Return for `JOB_K1_LANDFORMS.md`, worked from pack `KERNEL_HANDOFF_FIRSTCO_20261206_v2` (7 Dec). Status of this README: HUMAN (Kernel read and accepted it).
 
 Every design choice in this return was made by Kernel one item at a time from two or three options. The assistant drew and wrote to those choices, and Kernel read and accepted each piece, so everything below is HUMAN unless marked AI. Every number carries MEASURED, ASSUMED or UNSURE. A, B and C are presented without ranking.
 
@@ -9,11 +9,11 @@ Every design choice in this return was made by Kernel one item at a time from tw
 | File | What |
 |---|---|
 | `K1_A_SOUND_SHEET_v1.md` | Landform A: story, numbers, districts, three weak points |
-| `K1_A_SOUND_PLAN_v2.png` | Landform A plan view (v1 also included: v2 only enlarges the peak and moves one label) |
+| `K1_A_SOUND_PLAN_v2.png` | Landform A plan view |
 | `K1_B_CAPE_SHEET_v1.md` | Landform B: the same five items |
-| `K1_B_CAPE_PLAN_v2.png` | Landform B plan view (v1 also included: v2 only removes "draft" from the title) |
+| `K1_B_CAPE_PLAN_v2.png` | Landform B plan view |
 | `K1_C_LAKES_SHEET_v1.md` | Landform C: the same five items |
-| `K1_C_LAKES_PLAN_v2.png` | Landform C plan view (v1 also included: v2 only removes "draft" from the title) |
+| `K1_C_LAKES_PLAN_v2.png` | Landform C plan view |
 | `K1_DECISION_LOG_v1.md` | Every choice in order: what Kernel picked, the options not picked, and weak-point candidates not chosen |
 
 ## How the numbers were made
@@ -64,7 +64,6 @@ Every design choice in this return was made by Kernel one item at a time from tw
 
 **K3 (sites and routes)**
 - Squares that need a site or a written reason: A's north-west and west-coast squares (one site each, from the design summary); B's south-east square (rail only); C's south-west square (no district).
-- Crowded corners, from weak-point candidates Kernel did not choose: A's north-east (the airfield plateau is 4.7 km from the Seat, and the mine, reservoir and resort town are all near the peak) and B's north-east (the junction and mine are each 4.1 km from the Seat).
 - Approaches to the final: B's Seat has the map edge behind it; C's river is crossed only at seven bridges or fords; A's Keep hills still need their second way north (from the design summary).
 
 **K4 (centrepiece)**
