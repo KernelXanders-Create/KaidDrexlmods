@@ -51,3 +51,6 @@ Kernel accepted `K3_SITES_v1.md` section (b) as drafted. All 65 new sites are no
 
 ## K3-12: images in the return (HUMAN, option C)
 Options were A no image, B one site map, C the site map plus a coverage image. Kernel chose C. Made: `K3_SITES_MAP_v1.png` (all 107 sites, letter ids, shape = grade, colour = objective / new line station / new ordinary site; starts and the final; no routes, arrows, order or suggested areas) and `K3_COVERAGE_v1.png` (sites per 3.75 km square, before and after). Also written: `K3_NEW_SITES_v1.json`, the 65 new rows in the objectives_draft shape plus main_comp, member_comps, annex_kit, line, source and accepted.
+
+## K3-13: README (HUMAN)
+Options were A same layout as K1 and K2, B job checklist first, C check table first. Kernel chose A, then read and accepted `K3_README_v1.md`. Packed as `returns/FIRSTCO_KERNEL_RETURN_K3.zip` with the README on top as `README.md`.

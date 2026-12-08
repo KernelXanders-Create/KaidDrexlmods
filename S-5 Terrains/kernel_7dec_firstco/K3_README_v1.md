@@ -1,8 +1,8 @@
 # FIRSTCO_KERNEL_RETURN_K3: the small sites on landform A
 
-Return for `JOB_K3_SITE_SCATTER.md`, worked from pack `KERNEL_HANDOFF_FIRSTCO_20261206_v2` (7 Dec). Status of this README: draft, pending Kernel's review.
+Return for `JOB_K3_SITE_SCATTER.md`, worked from pack `KERNEL_HANDOFF_FIRSTCO_20261206_v2` (7 Dec). Status of this README: HUMAN (Kernel read and accepted it).
 
-Every design choice in this return was made by Kernel one item at a time from two or three options. The assistant drafted the detail (names, positions, threads, comps, the "why here" and "what players do" text); Kernel read and accepted it in two sections, the 20 line stations (K3-7) and the 45 ordinary sites (K3-11). So every row is drafted by AI and accepted by HUMAN, and each row says so. Every number carries MEASURED, ASSUMED or UNSURE. Nothing is assigned to an op or a week, and no site is numbered. The full trail is in `K3_DECISION_LOG_v1.md` (K3-1 to K3-12).
+Every design choice in this return was made by Kernel one item at a time from two or three options. The assistant drafted the detail (names, positions, threads, comps, the "why here" and "what players do" text); Kernel read and accepted it in two sections, the 20 line stations (K3-7) and the 45 ordinary sites (K3-11). So every row is drafted by AI and accepted by HUMAN, and each row says so. Every number carries MEASURED, ASSUMED or UNSURE. Nothing is assigned to an op or a week, and no site is numbered. The full trail is in `K3_DECISION_LOG_v1.md` (K3-1 to K3-13).
 
 ## What is in it
 
