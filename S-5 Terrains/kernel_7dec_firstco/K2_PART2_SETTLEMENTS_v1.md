@@ -27,3 +27,30 @@ Working names, landmarks and the "what happens" lines are AI drafts for Kernel t
 Totals (MEASURED from the table): cities 650 real (1,205 with sheds), towns 640 real (1,180 with sheds).
 
 Flag for section (b): under K2-7 the farm belt has 2 threads, so its seven villages come out at about 20 real each, the small end of the 15-40 range.
+
+## (b) Villages (draft, pending Kernel's review)
+
+Counts from K2-6 and sizes from K2-7 (HUMAN): 4-thread district 40 real, 3-thread 35, 2-thread 20. "With sheds" = real x 1.85; footprint at about 15 buildings per ha (ASSUMED). Each village differs by what players find there (K2-9, HUMAN). Names and finds are AI drafts. Where a find touches a district thread, the thread is named; threads per district are from `objectives_draft.json` (MEASURED).
+
+These are things inside villages, not sites or objectives. K3 places sites and may move or drop any of them.
+
+| # | Working name (AI) | District (threads) | Real | With sheds | Footprint | What players find (AI) | Thread |
+|---|---|---|---|---|---|---|---|
+| V1 | Cache village | Farm belt (PURSE, VOICE) | 20 | 37 | 2.5 ha | A buried cash box under a barn floor | PURSE |
+| V2 | Co-op village | Farm belt | 20 | 37 | 2.5 ha | A tithe ledger page in the co-op office | PURSE |
+| V3 | Radio village | Farm belt | 20 | 37 | 2.5 ha | A farmer who hid a radio and will talk | VOICE |
+| V4 | Barn-relay village | Farm belt | 20 | 37 | 2.5 ha | A relay antenna rigged inside a hay barn | VOICE |
+| V5 | Machine-shed village | Farm belt | 20 | 37 | 2.5 ha | A fuel and vehicle dump in the machine sheds | none |
+| V6 | Roadblock village | Farm belt | 20 | 37 | 2.5 ha | A militia roadblock at the village bridge | none |
+| V7 | School village | Farm belt | 20 | 37 | 2.5 ha | A field hospital in the school | none |
+| V8 | Boatshed village | North shore (DOOR, FACE, VOICE) | 35 | 65 | 4.3 ha | A hidden sled in a boatshed, for crossing the ice | DOOR |
+| V9 | Watched village | North shore | 35 | 65 | 4.3 ha | The harbour master's family, under guard | FACE |
+| V10 | Belfry village | North shore | 35 | 65 | 4.3 ha | A listening post in the church loft | VOICE |
+| V11 | Hunter's village | Keep hills (VOICE, FACE) | 20 | 37 | 2.5 ha | A hunter who knows a way north past the Keep | none |
+| V12 | Woodpile village | Keep hills | 20 | 37 | 2.5 ha | A weapons cache under the woodpiles | none |
+| V13 | Forger's village | Capital outskirts (FACE, PURSE, HOST, DOOR) | 40 | 74 | 4.9 ha | A workshop forging travel passes | DOOR |
+| V14 | Pilots' village | Airfield (DOOR, GUARD, VOICE) | 35 | 65 | 4.3 ha | An off-duty pilot's lodgings with the flight roster | DOOR |
+| V15 | Signal-box village | Rail junction (HOST, GUARD) | 20 | 37 | 2.5 ha | A signal box with the sealed-train timetable | HOST |
+| V16 | Powder village | Mines valley (HOST, GUARD) | 20 | 37 | 2.5 ha | An explosives store for the mine | GUARD |
+
+Totals (MEASURED from the table): 400 real, 740 with sheds.
