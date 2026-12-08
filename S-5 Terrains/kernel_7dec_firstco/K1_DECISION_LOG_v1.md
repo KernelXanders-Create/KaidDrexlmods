@@ -51,3 +51,4 @@ Each row: HUMAN = Kernel chose it; AI = suggestion not chosen or not reviewed.
 | # | Item | Choice | Mark | Options not chosen |
 |---|---|---|---|---|
 | C1 | The frozen water | Lakes walkable (snow-covered flat land, same method as A); the river runs open and fast, crossed only at bridges and fords. Lakes are open ground, the river a barrier. | HUMAN | lakes and river both walkable; no walkable ice in C |
+| C2 | What made the Lakes | A staircase of dammed lakes: old rockfalls blocked a river valley in several places; each lake sits behind a rock barrier; the river spills over in a rapid from one lake to the next (why the river stays open while the lakes freeze); lakes step down toward the north sea; every rapid is a natural crossing. | HUMAN | a rift valley; limestone country |
