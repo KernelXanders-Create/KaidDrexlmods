@@ -44,3 +44,9 @@ Flags: crowded north-east (junction, mine and Seat within about 4 km); the south
 | Start to the Seat | west north of the bay 11.8 km; west south of the bay 11.6 km; south coast 11.2 km | MEASURED: straight line to the Seat at 13,400 / 7,600 |
 | Port city bench | 45 ha | ASSUMED: inside K2's 40-50 ha target |
 | Capital bench | 57 ha, on the flat between two lakes | ASSUMED: inside K2's 50-60 ha target; a flat site, unlike A's terraces |
+
+## Honest weak points (HUMAN: Kernel chose these three from six candidates)
+
+1. **The ice is unproven, along a long edge.** The north coast carries 15.8 km² of pack ice built as snow-covered flat land (no ice texture in the modset). No start uses it, so a failure in the engine costs only the north-coast ice play, but that is the landform's signature feature. UNSURE: settled by the same engine test as A's ice (looks, AI and vehicles on it).
+2. **Ridges and hollows.** The main roads run beside the wooded ridges and every crossing is at a gap; on the plan the forest still reads as blotches. This risks the long parallel bands the house rules forbid and the same gap fight on every route. (ASSUMED: judged from the plan.)
+3. **The Seat has its back to the map edge.** The range and the map edge are behind it, so it can only be approached from the west, north and south, and the rail along the range foot is the obvious lane. Keeping two independent approaches to the final will need care at K3. (ASSUMED.)
