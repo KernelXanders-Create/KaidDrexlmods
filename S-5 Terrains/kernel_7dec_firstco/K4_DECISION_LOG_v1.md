@@ -11,3 +11,6 @@ Options were A the three only, B the three plus one D, C the three plus two Ds. 
 
 ## K4-2: candidate D is the Spire (HUMAN, option D1)
 Options were D1 the Spire, D2 the Frozen Falls, D3 the Embassy (all three AI drafts). Kernel chose D1: one colossal transmitter needle on the summit, the master mast of his private net, held by a ring of cable anchors; base hall and an archive vault in the rock; the six threads as tiers of lights up the needle.
+
+## K4-3: page by page (HUMAN, option A)
+Options were A page by page (A, B, C, D, each accepted before the next), B part by part across all four, C all four in one draft. Kernel chose A. Work starts on page A, the Observatory.
