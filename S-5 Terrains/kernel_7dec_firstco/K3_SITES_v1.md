@@ -51,7 +51,7 @@ Built from more than one library comp: 3 of 20 (the ice stations).
 | South edge | 1 | 2 |
 | The Old Keep | 1 | 2 |
 
-## (b) The 45 ordinary sites (draft, pending Kernel's review)
+## (b) The 45 ordinary sites (HUMAN, accepted K3-11)
 
 From K3-8 and K3-9 (HUMAN): 13 platoon (Capital 3, Airfield 3, every other district 1), 16 squad, 16 two-squad. Kernel chose to see all 45 in one draft (K3-10, HUMAN). Names, positions, threads, comps and the why/do text are AI drafts. Ids carry the district letter, as the 42 objectives do, and nothing else.
 

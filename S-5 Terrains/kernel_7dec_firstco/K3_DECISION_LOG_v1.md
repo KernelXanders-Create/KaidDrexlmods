@@ -45,3 +45,6 @@ With the stations, every district has at least one squad, two-squad and platoon 
 
 ## K3-10: draft all 45 in one go (HUMAN, option C)
 Options were A district by district, B thread by thread, C all 45 in one draft. Kernel chose C. Draft is `K3_SITES_v1.md` section (b), pending review.
+
+## K3-11: the 45 ordinary sites (HUMAN, accepted)
+Kernel accepted `K3_SITES_v1.md` section (b) as drafted. All 65 new sites are now accepted. On all 107: 2 or more independent ways from every start (3 / 5 / 4 / 3, the Old Keep 5), 32 of 65 new sites built from more than one comp, every 3.75 km square holds 2 or more sites (all MEASURED).
