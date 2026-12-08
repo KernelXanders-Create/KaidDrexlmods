@@ -6,3 +6,4 @@ Every K3 choice in order. HUMAN = Kernel picked it from the options offered; AI 
 |---|---|---|---|---|
 | K3-1 | How many new sites | 65 new (about 107 in all with the 41 objectives and the final), the line and area objectives included | HUMAN | 55 (the floor); 75 (the top) |
 | K3-2 | How the 65 are spread | By intel threads, as in K2: districts holding more threads get more sites; the route-gap fixes come out of each district's share | HUMAN | even across the districts; gaps and thin squares first |
+| K3-3 | New sites per district | Capital 12, North shore 9, Airfield plateau 9, Farm belt 6, Port 6, Mines valley 6, Rail junction 6, Keep hills 6, the Seat 5 (65). The Seat takes the one cut (AI default, accepted). Line and area objectives count in the district holding most of their stations | HUMAN | change; reject |
