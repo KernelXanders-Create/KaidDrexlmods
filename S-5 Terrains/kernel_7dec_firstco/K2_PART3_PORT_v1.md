@@ -49,7 +49,7 @@ All six districts total 45.0 ha (MEASURED on the drawing, matches K2-15).
 - North: across the Sound ice onto the industry shore at PD.
 - West: from the sea onto the quay, by boat only (open water).
 
-## (c) Layout 2: two basins (draft, pending Kernel's review)
+## (c) Layout 2: two basins (HUMAN: accepted 8 Dec)
 
 Plan: `K2_PORT_LAYOUT2_PLAN_v1.png`. Arrangement from K2-18 (HUMAN): old quarter on the neck at the sill; docks and civic core on the outer (sea) basin; industry along the far shore of the frozen inner basin, facing the Sound; worker blocks and rail yard inland. Everything else below is an AI draft. Geometry is ASSUMED; lengths and areas are MEASURED on the drawing.
 
