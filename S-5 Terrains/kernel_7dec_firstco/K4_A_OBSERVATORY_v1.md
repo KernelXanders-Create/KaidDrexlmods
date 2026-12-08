@@ -2,7 +2,7 @@
 
 The old governors' winter palace and observatory: the palace on a shoulder bench, the three domes and the great dish on the summit (direction A3, K4-4, HUMAN). Story fact: the Warlord is not here; the Seat is his organisation's seat on this world, and inside it is the proof of where he is. All sizes are ASSUMED design unless marked; ground heights are from the K1 landform A plan, which is illustrative, not a heightmap.
 
-## 1. Massing (draft, pending Kernel's review)
+## 1. Massing (HUMAN, accepted K4-5)
 
 Sketch: `K4_A_OBSERVATORY_MASSING_v1.png` (plan in map coordinates, one side view at true scale, the palace gate with a trooper and a truck).
 

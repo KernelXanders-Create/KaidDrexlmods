@@ -17,3 +17,6 @@ Options were A page by page (A, B, C, D, each accepted before the next), B part 
 
 ## K4-4: Observatory massing direction (HUMAN, option A3)
 Options were A1 summit crown, A2 stepped terraces, A3 shoulder palace with summit domes. Kernel chose A3: the palace on a bench at about 700 m, the three domes and the dish on the summit, joined by a covered gallery and the cable line.
+
+## K4-5: Observatory massing (HUMAN, accepted)
+Kernel accepted part 1 of page A and `K4_A_OBSERVATORY_MASSING_v1.png` as drafted (sizes ASSUMED, drafted by AI).
