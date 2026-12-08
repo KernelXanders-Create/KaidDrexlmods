@@ -123,3 +123,23 @@ Shape from K2-39 (HUMAN): the mill and log yard on one bank of the stream, the h
 | What happens (from Part 2) | KB Sawmill Town (clear the mill, on the west bank); KC The Lodge lies outside the town |
 
 Note for the fight: the bridge is the only road link between the mill and the town, but the stream is drawn frozen, so infantry can cross anywhere on the ice (UNSURE whether streams freeze on the real map; on landform A the river is ice).
+
+## 7. Garrison town (draft, pending Kernel's review)
+
+Shape from K2-41 (HUMAN): a regular street grid of barracks blocks, officers' houses on the outer edge, the control spire at the airfield edge; edge of open plateau and windbreak tree lines. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft.
+
+| Item | Garrison town |
+|---|---|
+| Real buildings | 120 (MEASURED on the drawing; K2-8 target 120) |
+| With sheds | about 220 (K2-8) |
+| Footprint | 14.6 ha (MEASURED; K2-8 target 15 ha) |
+| In abutting rows | 48 of 120 = 40 % (rule: 35 %): married quarters in the west blocks |
+| Sci-fi share of volume | 65 % (rule: 60 %), on ASSUMED heights: control spire 45 m, eight barracks blocks 16 m, HQ 20 m, depot 12 m, mess hall 8 m |
+| Centre landmark | The control spire at the airfield edge, at the head of the road through (sci-fi; the tallest structure) |
+| Centre | The parade ground beside the HQ, in the grid's east blocks |
+| Road through | One road runs straight north through the grid to the airfield gate and apron; the grid streets run every 60 m both ways |
+| Street angle | 0° and 90° throughout: the one town drawn on a strict grid |
+| Edge | North: the airfield fence, the apron and the runway. East, west and south: officers' houses round the grid, then open plateau inside windbreak tree lines |
+| What happens (from Part 2) | AB Barracks Town (the barracks blocks and the HQ, where the roster is); AA Airbase through the gate; AD North Road Fort lies outside the town |
+
+Note for the fight (MEASURED on the drawing): the windbreaks stand about 100 m outside the town, and the plateau between is open ground.
