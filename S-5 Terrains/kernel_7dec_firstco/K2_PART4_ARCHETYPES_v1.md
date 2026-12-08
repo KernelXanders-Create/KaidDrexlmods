@@ -143,3 +143,23 @@ Shape from K2-41 (HUMAN): a regular street grid of barracks blocks, officers' ho
 | What happens (from Part 2) | AB Barracks Town (the barracks blocks and the HQ, where the roster is); AA Airbase through the gate; AD North Road Fort lies outside the town |
 
 Note for the fight (MEASURED on the drawing): the windbreaks stand about 100 m outside the town, and the plateau between is open ground.
+
+## 8. Resort town under the mountain (draft, pending Kernel's review)
+
+Shape from K2-43 (HUMAN): chalets scattered round a small frozen lake, the lift station on the shore; edge of forest and the lake. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft.
+
+| Item | Resort town |
+|---|---|
+| Real buildings | 70 (MEASURED on the drawing; K2-8 target 70) |
+| With sheds | about 130 (K2-8) |
+| Footprint | 9.5 ha on land (MEASURED, less the lake; K2-8 target 9 ha) |
+| In abutting rows | 25 of 70 = 36 % (rule: 35 %): promenade rows of joined chalets along the south shore |
+| Sci-fi share of volume | 64 % (rule: 60 %), on ASSUMED heights: lift station 14 m, two hotels 22 m, spa hall 10 m, first pylon 25 m |
+| Centre landmark | The lift pylon line, climbing north from the lift station toward the Seat (sci-fi; the first pylon is the tallest structure in town) |
+| Centre | The frozen lake, about 260 x 180 m (3.7 ha, MEASURED), ringed by a shore lane; the lift station on the north shore |
+| Road through | The valley road comes up from the south, runs round the east side of the lake past the lift-station lane, and leaves north-east toward the Seat |
+| Street angle | Rows stand tangent to the shore lane, so each faces the lake; chalets beyond turn freely |
+| Edge | Forest all round the clearing; a ski run and the lift line cut north up the mountain |
+| What happens (from Part 2) | SA Lower Station (the lift station, where the pass list is) |
+
+Note for the fight (MEASURED on the drawing): the lake is about 260 m of open ice in the middle of town, and the road toward the Seat leaves past the lift station.
