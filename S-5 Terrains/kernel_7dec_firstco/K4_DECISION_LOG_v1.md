@@ -8,3 +8,6 @@ Carried from K3: SD (Seat AA Crown, 14300/13900) and SG (Back Road Checkpoint, 1
 
 ## K4-1: candidates (HUMAN, option B)
 Options were A the three only, B the three plus one D, C the three plus two Ds. Kernel chose B: pages for A the Observatory, B the Viaduct and the Black Train, C the Ice Dock, and one candidate D, to be chosen next.
+
+## K4-2: candidate D is the Spire (HUMAN, option D1)
+Options were D1 the Spire, D2 the Frozen Falls, D3 the Embassy (all three AI drafts). Kernel chose D1: one colossal transmitter needle on the summit, the master mast of his private net, held by a ring of cable anchors; base hall and an archive vault in the rock; the six threads as tiers of lights up the needle.
