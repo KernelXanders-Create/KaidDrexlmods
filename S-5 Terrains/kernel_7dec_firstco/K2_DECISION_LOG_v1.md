@@ -1,0 +1,8 @@
+# K2 decision log, v1
+
+Working pack: KERNEL_HANDOFF_FIRSTCO_20261206_v2 (7 Dec). HUMAN = Kernel chose it; AI = suggestion not chosen or not reviewed.
+
+| # | Item | Choice | Mark | Options not chosen |
+|---|---|---|---|---|
+| K2-1 | Which Chernarus Part 1 describes | The Arma 2 / CUP Chernarus | HUMAN | DayZ Chernarus+; both |
+| K2-2 | Source for Part 1 after the wiki hosts refused automated reading (403 / blocked) | Kernel supplies the pages (pasted text or map screenshots); facts extracted and tagged ESTIMATE with the source | HUMAN | retry later; write from search summaries only; skip to Part 2 |
