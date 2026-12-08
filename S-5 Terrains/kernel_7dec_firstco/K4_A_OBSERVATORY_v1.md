@@ -128,4 +128,4 @@ Direction: one row per past build, then the nearest overlap (K4-14, HUMAN). What
 **The nearest overlap: Tantiss.** Both are on a mountain. What keeps them apart, as far as the one-line description allows:
 - Tantiss is a hangar base: its life is aircraft and the inside of the mountain. The Observatory has no hangar; its one air link is an open landing on the summit terrace, and its rooms are under domes on top, not in the rock.
 - Tantiss is a base; the Observatory is a palace and a scientific station that his organisation took. Its look is terraces, a clock tower and domes, not blast doors in a rock face.
-- The risk that remains: "a big build on a mountain at the far end" will be the first thing anyone says. The domes and the palace are the answer; if the owner sees Tantiss in it anyway, that is a reason to weigh the other three candidates more.
+- The risk that remains: "a big build on a mountain at the far end" will be the first thing anyone says. The domes and the palace are the answer; whether that is enough is for the owner to judge.
