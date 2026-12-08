@@ -85,3 +85,21 @@ Shape from K2-35 (HUMAN): the houses ring the mine yard, the company post and st
 | What happens (from Part 2) | MD Company Town Post (the post on the yard); MA Rudnek Mine at the headframe; MC Ore Railhead down the spur |
 
 Note for the fight (MEASURED on the drawing): every street leads to the yard, and the yard is open ground about 170 m across, so the post and the headframe are seen from the whole ring.
+
+## 5. Farm village round a collective (draft, pending Kernel's review)
+
+Shape from K2-37 (HUMAN): a street village with the collective at one end, the silo tower seen down the street. Size from K2-7 and K2-10 (HUMAN: farm-belt villages about 20 real, 37 with sheds, 2.5 ha). The landmark (a sci-fi grain silo tower) is an AI default noted in K2-37. Everything else is an AI draft. This is the pattern for the seven farm-belt villages V1-V7; each keeps its own find from Part 2.
+
+| Item | Farm village |
+|---|---|
+| Real buildings | 20 (MEASURED on the drawing; Part 2 target about 20) |
+| With sheds | about 37 (Part 2) |
+| Footprint | 2.7 ha (MEASURED; Part 2 target 2.5 ha) |
+| In abutting rows | 4 of 20 = 20 %: one short row of cottages. The house rules set no abutting share for villages (35 % is for towns) |
+| Sci-fi share of volume | 66 % (rule: 60 %, set for towns; met here too), on ASSUMED heights: silo tower 30 m, machine hall 10 m, grain store 12 m |
+| Centre landmark | The silo tower at the collective (sci-fi; the tallest), closing the view east down the street |
+| Centre | The street itself, with the short cottage row at its middle where a field track turns off north |
+| Road through | The road is the village street, about 240 m of houses, bending round the collective at the east end |
+| Street angle | Houses stand square to the street (about 0°) |
+| Edge | Fields on both sides behind the houses, with tree lines along their edges; a frozen pond west of the village; sheds and a fuel-tank yard round the collective |
+| What happens (from Part 2) | Each farm-belt village hides one find (V1-V7: cash box, ledger page, radio farmer, barn relay, vehicle dump, roadblock, field hospital) |
