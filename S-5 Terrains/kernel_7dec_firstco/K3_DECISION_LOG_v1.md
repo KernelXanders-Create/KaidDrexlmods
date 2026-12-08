@@ -16,3 +16,8 @@ Sites are nodes; any two sites within 2.5 km straight line are linked (terrain n
 
 Baseline on the 42 (before K3), at 2.5 km links: north beach 1 (every path passes NA); south beach 2; south coast 1 (every path passes FC); south edge 1 (every path passes JC); from the Old Keep (KA) 1 (every path passes JC). At 3.0 km links the result is the same.
 | K3-6 | How the route gaps are closed | Mixed: line stations where a line naturally passes a gap, new ordinary sites for the rest. Four chokepoints to break (NA for the north beach, FC for the south coast, JC for the south edge and for the Old Keep) | HUMAN | a second chain of ordinary sites only; line stations only |
+
+## K3-7: the 20 line stations (HUMAN, accepted)
+Kernel accepted `K3_SITES_v1.md` section (a) as drafted: 20 stations, 12 squad and 8 two-squad, 3 built from more than one comp. With them, the straight-line count gives 2 independent ways from all 4 starts and from the Old Keep (MEASURED). Names, positions, comps and text were AI drafts; acceptance is HUMAN.
+
+Ordinary sites left per district (K3-3 total less stations): Capital 11, Airfield 8, North shore 5, the Seat 5, Port 4, Rail junction 4, Mines 3, Keep 3, Farm belt 2 = 45.

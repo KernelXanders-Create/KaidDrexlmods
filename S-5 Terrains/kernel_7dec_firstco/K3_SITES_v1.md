@@ -4,7 +4,7 @@ Choices behind this file: K3-1 to K3-6 (HUMAN). Ids are neutral letters, never n
 
 Grades (house rule 18): squad 49 GP or 69 objects; two-squad 116 GP or 165 objects; platoon 159 GP or 312 objects. A site's grade is worked from its library comps only; the annex kit adds nothing to the count (ASSUMED, until it is built and measured).
 
-## (a) The 20 line stations (draft, pending Kernel's review)
+## (a) The 20 line stations (HUMAN, accepted K3-7)
 
 Lines and station counts from K3-4 and K3-5 (HUMAN). Each station sits where its line already runs on the K1 plan (rail, ice road) or where it also breaks a route chokepoint (K3-6). Names, positions, comps and the why/do text are AI drafts.
 
