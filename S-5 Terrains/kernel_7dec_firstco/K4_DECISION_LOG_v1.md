@@ -14,3 +14,6 @@ Options were D1 the Spire, D2 the Frozen Falls, D3 the Embassy (all three AI dra
 
 ## K4-3: page by page (HUMAN, option A)
 Options were A page by page (A, B, C, D, each accepted before the next), B part by part across all four, C all four in one draft. Kernel chose A. Work starts on page A, the Observatory.
+
+## K4-4: Observatory massing direction (HUMAN, option A3)
+Options were A1 summit crown, A2 stepped terraces, A3 shoulder palace with summit domes. Kernel chose A3: the palace on a bench at about 700 m, the three domes and the dish on the summit, joined by a covered gallery and the cable line.
