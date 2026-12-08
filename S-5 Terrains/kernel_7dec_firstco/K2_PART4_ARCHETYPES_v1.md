@@ -14,7 +14,7 @@ Shape from K2-29 (HUMAN): round a slipway square, houses climbing to the relay m
 |---|---|
 | Real buildings | 120 (MEASURED on the drawing; K2-8 target 120) |
 | With sheds | about 220 (K2-8; sheds and yards are not drawn one by one) |
-| Footprint | 15.4 ha (MEASURED, convex hull of the drawn buildings; K2-8 target 15 ha) |
+| Footprint | 15.4 ha (MEASURED, convex hull of the drawn buildings less ice and water; K2-8 target 15 ha) |
 | In abutting rows | 52 of 120 = 43 % (rule: 35 %) |
 | Sci-fi share of volume | 61 % (rule: 60 %), on ASSUMED heights: fish hall 14 m, cold store 20 m, two housing blocks 18 m, harbour office tower 30 m, mast hut 4 m |
 | Centre landmark | The relay mast at the terrace edge, over the ramp's top (sci-fi; the tallest structure). The harbour office tower (30 m) is the tallest building and is also sci-fi |
@@ -23,3 +23,24 @@ Shape from K2-29 (HUMAN): round a slipway square, houses climbing to the relay m
 | Street angle | Rows round the square at 0°, the first ramp leg at 125°, the upper rows at about 28° |
 | Edge | South: boat yards, net sheds and drying racks out on the ice, with boats frozen in. North: forest above the terrace. East and west: forest on the slope ends |
 | What happens (from Part 2) | ND North Shore Relay (the mast); LC Coast Road Post on the coast road |
+
+## 2. Cannery town (draft, pending Kernel's review)
+
+Shape from K2-31 (HUMAN): the works stands out on a long pier into the frozen cove, the town lines the shore facing it; edge of the pier and the ice. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft. The cove is drawn frozen with open sea beyond the headland (ASSUMED).
+
+| Item | Cannery town |
+|---|---|
+| Real buildings | 120 (MEASURED on the drawing; K2-8 target 120) |
+| With sheds | about 220 (K2-8) |
+| Footprint | 14.7 ha on land (MEASURED, convex hull less ice and water; K2-8 target 15 ha), plus the works on the pier |
+| In abutting rows | 44 of 120 = 37 % (rule: 35 %) |
+| Sci-fi share of volume | 64 % (rule: 60 %), on ASSUMED heights: cannery hall 16 m, packing hall 12 m, cold-store stack 35 m, billets block 12 m, pier office 15 m |
+| Centre landmark | The cold-store stack at the pier's end (sci-fi; the tallest building), seen across the ice from the whole shore |
+| Centre | The pier-head square on the shore, where the pier, the shore street and the lane to the coast road meet; the billets block and the pier office stand on it |
+| Road through | The coast road runs north-south behind the town and on north-west over the headland as the lighthouse road; a lane runs from it to the pier-head square |
+| Pier | 265 m over the ice from the square to the works (MEASURED on the drawing) |
+| Street angle | The shore street follows the cove's curve; rows stand square to it, so their angle changes round the arc |
+| Edge | West: the pier and the frozen cove, with ice huts and boats frozen in. North-west: the headland rocks. East: forest behind the coast road |
+| What happens (from Part 2) | NC Cannery Billets (the billets block on the pier-head square, and the works on the pier); NA Lighthouse Head up the lighthouse road; NB Grounded Runner out on the ice |
+
+Note for the fight (MEASURED on the drawing): the works is reached only along the 265 m pier or across open ice, both without cover.
