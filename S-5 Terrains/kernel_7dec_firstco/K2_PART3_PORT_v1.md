@@ -48,3 +48,34 @@ All six districts total 45.0 ha (MEASURED on the drawing, matches K2-15).
 - East: along the shore road and the rail past LA into the rail yard; or by the secondary road from the south-east into the worker blocks.
 - North: across the Sound ice onto the industry shore at PD.
 - West: from the sea onto the quay, by boat only (open water).
+
+## (c) Layout 2: two basins (draft, pending Kernel's review)
+
+Plan: `K2_PORT_LAYOUT2_PLAN_v1.png`. Arrangement from K2-18 (HUMAN): old quarter on the neck at the sill; docks and civic core on the outer (sea) basin; industry along the far shore of the frozen inner basin, facing the Sound; worker blocks and rail yard inland. Everything else below is an AI draft. Geometry is ASSUMED; lengths and areas are MEASURED on the drawing.
+
+| District | Where | Street angle | Area (drawn) | Abutting blocks / standalone |
+|---|---|---|---|---|
+| Docks | L-shape on the east and south sides of the outer basin | 0° | 9.0 ha | Warehouses abut in rows behind the quays; cranes and sheds stand alone |
+| Industry | East shore of the inner basin, facing the Sound | 80° | 8.0 ha | Tanks and halls stand alone |
+| Old quarter | The neck at the sill, between the two basins | 30° | 7.0 ha | Street walls round Harbour Square, facing the frozen inner basin |
+| Civic core | South shore of the inner basin, beside the docks | 45° | 5.0 ha | Street walls round Customs Square; the Customs House tower stands alone |
+| Worker blocks | Inland, south of the civic core | 12° | 9.0 ha | Abutting housing blocks; the housing tower stands alone |
+| Rail yard | Inland, east | 62° (along the rail) | 7.0 ha | Sheds and the signal gantry stand alone |
+
+All six districts total 45.0 ha (MEASURED on the drawing, matches K2-15).
+
+**Main road:** the coast road comes in from the south between the docks and the worker blocks, through Customs Square, then runs east along the industry district's south edge as the shore road.
+**Rail:** as in layout 1, the two K1 lines meet in the rail yard (ASSUMED change); the spur runs to the outer basin's south quay.
+**Waterfront:** outer basin quays 575 m; breakwater 385 m, with the battery at its tip; frozen inner basin 9.2 ha, ringed by the old quarter (west), the civic core (south) and industry (east) (MEASURED on the drawing).
+**Bridges:** none; no river crosses this window.
+**Squares:** Customs Square (civic core) and Harbour Square (old quarter).
+
+**Objectives:** PA Customs House on Customs Square; PB Container Quay on the outer basin's east quay; PC Breakwater Battery at the mole's tip; PD Tank Farm in the industry district; LA Shore Town Toll on the shore road at the east edge.
+
+**Ways in for a platoon (no order implied):**
+- South: along the coast road between the docks and the worker blocks.
+- East: along the shore road and the rail past LA into the industry district and the rail yard; or by the secondary road from the south-east.
+- North: across the Sound ice and over the frozen inner basin, straight into the old quarter, the civic core or industry. The inner basin brings the ice into the middle of the city.
+- West: from the sea into the outer basin, by boat only (open water).
+
+**Difference from layout 1 to tell the owner (MEASURED on the two drawings):** quay length 575 m against 1,000 m; the frozen inner basin opens the city's middle to an approach over the ice, where layout 1 meets the ice only at the industry shore.
