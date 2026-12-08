@@ -2734,20 +2734,16 @@
  "checkpoints": [
   {
    "name": "CP South",
-   "comp": "3AS_CIS_Checpoint",
-   "cat": "3AS_CIS_Comps",
    "x": 2560,
    "y": 710,
-   "dir": 180,
+   "dir": 90,
    "road": "south freight highway, x = 2560, running north to the South gate (2560, 1310)"
   },
   {
    "name": "CP West",
-   "comp": "3AS_CIS_Checpoint",
-   "cat": "3AS_CIS_Comps",
    "x": 710,
    "y": 2560,
-   "dir": 270,
+   "dir": 0,
    "road": "west approach road, y = 2560, running east to the West gate (1310, 2560)"
   }
  ]

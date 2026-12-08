@@ -15,11 +15,23 @@ v3 keeps the v2 design (`streets_v2/STREET_LAYOUTS_v2.md`). The only change is f
 
 S4, S8 and the S10 junctions only changed their lamps.
 
-## CIS checkpoint: one more export needed
+## CIS checkpoint (D10b)
 
-The measure run listed no objects inside `3AS_CIS_Checpoint` or `3AS_CIS_FOB`: 3AS keeps them in a different structure. So the checkpoint copy has been taken out of the test strip, and `streets_v2/place_cis_checkpoints_v2.sqf` would place nothing. Don't use it yet. Run `dump_cis_comps_v1.sqf` (Eden, Debug Console, LOCAL EXEC). Save the result as `cis_comps_v1.txt` and attach or commit it. With that, I'll fix the checkpoint script.
+Kernel's composition dump (`cis_comps_v1.txt`) shows how 3AS stores it: category `3AS_CIS_Comps` > `3AS_CIS_Checpoint` > composition **`3AS_CIS_Checkpoint_1` "CIS Checkpoint (Small)"**, 30 objects. It is two walled compounds, about 53 m along the road and 63 m across, with a **25 m open lane between them** for the road. CIS wall doors and a wall bunker on each side face the lane, and ramps inside each compound let defenders climb onto the walls.
+
+`place_cis_checkpoints_v3.sqf` replaces the v2 script, which would have placed nothing. It centres the lane on each approach road and turns it to run along the road:
+
+| Checkpoint | Lane centre (m) | Road | Compounds |
+|---|---|---|---|
+| CP South | 2560, 710 | north-south | either side of x = 2560 (inner walls at x 2547 and 2573) |
+| CP West | 710, 2560 | east-west | either side of y = 2560 |
+
+The objects go into the mission as editable objects, so Zeus can move or wreck them. Positions are ASSUMED until the roads are drawn. It also works on the VR map for a first look (the positions exist there).
+
+The same dump shows two bigger 3AS CIS compositions, a **Repair Depot** (83 objects, hangars and wrecks) and a **FOB Large** (73 objects). Either could suit the west approach's scrap yards later.
 
 ## Scripts
 
 - `place_streets_v3.sqf`: the VR test strip, now with the measured layouts (our own models are still skipped).
-- `dump_cis_comps_v1.sqf`: the composition dump above.
+- `place_cis_checkpoints_v3.sqf`: the two CIS checkpoints as mission objects.
+- `dump_cis_comps_v1.sqf` and its output `cis_comps_v1.txt`: the composition dump.
