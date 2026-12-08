@@ -1,0 +1,90 @@
+[
+ {
+  "model": "STR_DRAIN48",
+  "size": [
+   3.5,
+   48.0,
+   1.6
+  ],
+  "z_range": [
+   -1.6,
+   0.0
+  ],
+  "radius": 24.1,
+  "tris": 228,
+  "geo_components": 11,
+  "roadway_faces": 11,
+  "path_nodes": 11,
+  "pos": 7,
+  "entries": 2,
+  "off_roadway": 0,
+  "steepest": 22.5,
+  "checks": "ok"
+ },
+ {
+  "model": "STR_STAIR48",
+  "size": [
+   13.2,
+   48.0,
+   17.6
+  ],
+  "z_range": [
+   -16.5,
+   1.1
+  ],
+  "radius": 26.4,
+  "tris": 1032,
+  "geo_components": 15,
+  "roadway_faces": 7,
+  "path_nodes": 10,
+  "pos": 6,
+  "entries": 4,
+  "off_roadway": 0,
+  "steepest": 19.8,
+  "checks": "ok"
+ },
+ {
+  "model": "STR_BAYS48",
+  "size": [
+   4.2,
+   48.0,
+   5.75
+  ],
+  "z_range": [
+   0.0,
+   5.75
+  ],
+  "radius": 24.3,
+  "tris": 264,
+  "geo_components": 22,
+  "roadway_faces": 0,
+  "path_nodes": 0,
+  "pos": 0,
+  "entries": 0,
+  "off_roadway": 0,
+  "steepest": 0.0,
+  "checks": "ok"
+ },
+ {
+  "model": "STR_AWNING6",
+  "size": [
+   6.0,
+   3.0,
+   3.3
+  ],
+  "z_range": [
+   0.0,
+   3.3
+  ],
+  "radius": 3.7,
+  "tris": 96,
+  "geo_components": 5,
+  "roadway_faces": 0,
+  "path_nodes": 0,
+  "pos": 0,
+  "entries": 0,
+  "off_roadway": 0,
+  "steepest": 0.0,
+  "checks": "ok"
+ }
+]
