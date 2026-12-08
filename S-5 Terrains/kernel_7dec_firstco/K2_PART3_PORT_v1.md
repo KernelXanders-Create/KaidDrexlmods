@@ -20,7 +20,7 @@ How the two rule checks were worked (ASSUMED inputs, arithmetic MEASURED from th
 - Abutting: 45 x 0.40 + 35 x 0.70 + 70 x 0.85 + 80 x 0.80 + 25 x 0.20 + 45 x 0.30 = 184.5 of 300 = 62 %.
 - Sci-fi volume: district shares weighted by area as a stand-in for volume = 69 %. A real check needs model volumes from `LIBRARY_MEASURED_SIZES.csv` once buildings are picked (UNSURE until then).
 
-## (b) Layout 1: one long quay (draft, pending Kernel's review)
+## (b) Layout 1: one long quay (HUMAN: accepted 8 Dec)
 
 Plan: `K2_PORT_LAYOUT1_PLAN_v1.png`. Arrangement from K2-16 (HUMAN): quay along the west coast, tank farm and industry at the north end by the breakwater and the Sound mouth, old quarter at the south end. Everything else below (shapes, angles, streets, squares, ways in) is an AI draft. Geometry is ASSUMED; lengths and areas are MEASURED on the drawing.
 
