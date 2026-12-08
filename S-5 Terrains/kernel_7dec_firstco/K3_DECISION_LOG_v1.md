@@ -9,3 +9,9 @@ Every K3 choice in order. HUMAN = Kernel picked it from the options offered; AI 
 | K3-3 | New sites per district | Capital 12, North shore 9, Airfield plateau 9, Farm belt 6, Port 6, Mines valley 6, Rail junction 6, Keep hills 6, the Seat 5 (65). The Seat takes the one cut (AI default, accepted). Line and area objectives count in the district holding most of their stations | HUMAN | change; reject |
 | K3-4 | Line and area objectives | Five: the rail line (open the sealed wagons at any halt; HOST), the ice road (take the route log at any station; DOOR), the mast net (pull a code cylinder from any mast; VOICE), the power line (cut the feed at any substation), and the coast watch (any shore post holds the patrol rota; GUARD). Their stations count inside the 65 | HUMAN | the pack's four only; six, one per thread |
 | K3-5 | Stations per line | Sized to each line's length, 20 in all: rail line 5, mast net 5, coast watch 4, ice road 3, power line 3. That leaves 45 ordinary sites | HUMAN | 3 per line (15); 4 per line (20) |
+
+## Route count method (MEASURED; the count script is not part of the return)
+
+Sites are nodes; any two sites within 2.5 km straight line are linked (terrain not checked), as in the design summary's 3.4. A start links to every site within 2.5 km of it. "Independent ways" = the largest number of start-to-final paths that share no site (node connectivity). On the 41 objectives and the final this reproduces the design summary's 1 / 2 / 1 for the three coast starts.
+
+Baseline on the 42 (before K3), at 2.5 km links: north beach 1 (every path passes NA); south beach 2; south coast 1 (every path passes FC); south edge 1 (every path passes JC); from the Old Keep (KA) 1 (every path passes JC). At 3.0 km links the result is the same.
