@@ -35,7 +35,7 @@ Direction: summit first (K4-6, HUMAN). Distances are from the palace gate, on th
 
 **The other approaches (short).** From the north col (SB) and the east road (SC) the summit is closer than the palace: the domes and the dish appear first at 2 km and stay in view, and the palace is below and behind the summit, seen only from the summit terrace's south-west edge (ASSUMED).
 
-## 3. Ways in (draft, pending Kernel's review)
+## 3. Ways in (HUMAN, accepted K4-9)
 
 Direction: three on the ground plus air (K4-8, HUMAN). Every way is open from mission start (house rule 8); nothing unlocks another. Heights and distances are MEASURED on the K1 plan (illustrative); the routes themselves are ASSUMED design.
 

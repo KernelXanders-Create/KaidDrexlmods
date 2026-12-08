@@ -29,3 +29,6 @@ Kernel accepted part 2 of page A as drafted.
 
 ## K4-8: Observatory ways in, three on the ground plus air (HUMAN, option B)
 Options were A five ground ways, B three ground ways plus air onto the summit terrace, C three per level. Kernel chose B. Part 3 drafted.
+
+## K4-9: Observatory ways in (HUMAN, accepted)
+Kernel accepted part 3 of page A as drafted, including the added east service road from SC (not on the massing sketch) and the dish-turret guns (AI detail).
