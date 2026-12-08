@@ -68,7 +68,7 @@ Direction: the dish's chain (K4-10, HUMAN). One clean, working CIS facility unde
 | Link corridor | Between the war room and the control room | 40 m long, 6 m wide, glazed roof | Cable trays and light strips running toward the dish |
 | Vault | Under the war room, 12 m down a wide straight ramp | 24 x 16 m (about 380 m²) behind a round blast door | The transmission record: the store of every message the dish has sent |
 
-Doors onto the terrace: four into the war room (north, east, south, west), one into each side dome, one into the control room. The north service yard (way 3) opens on the war room's north door; the gallery (way 1, from below) arrives in the gallery hall; air lands on the open terrace in front of all of them.
+Doors onto the terrace: four into the war room (north, east, south, west), one into each side dome, one into the control room. The north service yard (way 3) opens on the war room's north door; the gallery from the palace arrives in the gallery hall; air lands on the open terrace in front of all of them.
 
 **The two tasks (either can be done first)**
 1. **Cut the dish's link.** In the control room, pull the link core from its cradle. The dish stops turning and its rim lights go dark: players outside see it happen. VOICE on its own does part of this from far away (one ring of signal lights goes dark), but only the core stops the dish.
