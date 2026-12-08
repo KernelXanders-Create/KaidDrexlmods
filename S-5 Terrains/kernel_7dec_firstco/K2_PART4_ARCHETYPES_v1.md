@@ -64,3 +64,24 @@ Shape from K2-33 (HUMAN): the houses fill the wedge between the two lines where 
 | What happens (from Part 2) | JA Marshalling Yard on the sidings; JC Droid Works at the fork; JB Rail Bridge Fort lies outside the town |
 
 Note for the fight (MEASURED on the drawing): every way in crosses track except from the east, where the branches are about 500 m apart at the panel's edge.
+
+## 4. Mine company town (draft, pending Kernel's review)
+
+Shape from K2-35 (HUMAN): the houses ring the mine yard, the company post and store stand on the yard; edge of spoil heaps and the works fence. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft.
+
+| Item | Mine company town |
+|---|---|
+| Real buildings | 70 (MEASURED on the drawing; K2-8 target 70) |
+| With sheds | about 130 (K2-8) |
+| Footprint | 10.6 ha (MEASURED; K2-8 target 9 ha). Over target: a ring round an open yard of about 2.3 ha cannot close up tighter without crowding the yard |
+| In abutting rows | 30 of 70 = 43 % (rule: 35 %) |
+| Sci-fi share of volume | 61 % (rule: 60 %), on ASSUMED heights: headframe 40 m, winding house 14 m, washery 22 m, company post 12 m, housing block 15 m |
+| Centre landmark | The Rudnek headframe in the middle of the mine yard (sci-fi; the tallest structure) |
+| Centre | The open mine yard (about 85 m across the radius), with the headframe, the winding house, the washery, the company post and the company store (ordinary) standing on it |
+| Road through | The valley road runs east-west straight through the yard; a ring street circles the yard about 110 m out, with lanes north and south |
+| Rail | A spur runs in from the south-east to the yard edge, toward the Ore Railhead |
+| Street angle | Rows stand tangent to the ring street, so each faces the yard |
+| Edge | The works fence round the whole town (about 205 m from the headframe), spoil heaps outside it, forest on the valley walls north and south |
+| What happens (from Part 2) | MD Company Town Post (the post on the yard); MA Rudnek Mine at the headframe; MC Ore Railhead down the spur |
+
+Note for the fight (MEASURED on the drawing): every street leads to the yard, and the yard is open ground about 170 m across, so the post and the headframe are seen from the whole ring.
