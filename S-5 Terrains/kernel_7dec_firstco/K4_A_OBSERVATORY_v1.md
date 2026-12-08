@@ -52,3 +52,32 @@ How they relate:
 - **The cable line is not counted** as a way in. Whether troops can ride cabins in the engine is UNSURE; as drafted the cabins are set pieces that run while the Seat is lit.
 - **Change to the massing:** way 3 adds an east service road from SC to the summit yard. It is not drawn on `K4_A_OBSERVATORY_MASSING_v1.png` (AI addition for this part).
 - **Gates:** GUARD's effect from the design summary ("the lower gate stands open") falls on the palace arch: shut, the arch is closed, but the open mouth of the court is still a way in.
+
+## 4. The capstone interior (draft, pending Kernel's review)
+
+Direction: the dish's chain (K4-10, HUMAN). One clean, working CIS facility under the summit terrace: lit, railed, nothing wrecked, no hidden order. Sizes are ASSUMED design; floor areas are worked from them.
+
+**Rooms, largest first**
+
+| Room | Where | Size | What is in it |
+|---|---|---|---|
+| War room | Under the main dome, at terrace level | Round, 56 m across inside (about 2,460 m²), dome 40 m overhead; a ring gallery with railings at +8 m | The great holo table (12 m) in the centre, showing the province and the dish's beam; command desks round it; the vault ramp's head on the north-east side |
+| Gallery hall | The south-west side dome, at the gallery's top | Round, 28 m across (about 620 m²) | The funicular's top platform and stair head; a guard post |
+| Guard hall | The south-east side dome | Round, 28 m across (about 620 m²) | Racks and bunks for the Seat's commandos (the GUARD thread's room) |
+| Dish control room | The base of the dish turret, north-east edge of the terrace | 30 x 20 m on two levels (about 600 m² of floor), a long window onto the dish | The aiming consoles, the big screen showing where the dish points, the link core |
+| Link corridor | Between the war room and the control room | 40 m long, 6 m wide, glazed roof | Cable trays and light strips running toward the dish |
+| Vault | Under the war room, 12 m down a wide straight ramp | 24 x 16 m (about 380 m²) behind a round blast door | The transmission record: the store of every message the dish has sent |
+
+Doors onto the terrace: four into the war room (north, east, south, west), one into each side dome, one into the control room. The north service yard (way 3) opens on the war room's north door; the gallery (way 1, from below) arrives in the gallery hall; air lands on the open terrace in front of all of them.
+
+**The two tasks (either can be done first)**
+1. **Cut the dish's link.** In the control room, pull the link core from its cradle. The dish stops turning and its rim lights go dark: players outside see it happen. VOICE on its own does part of this from far away (one ring of signal lights goes dark), but only the core stops the dish.
+2. **Open the vault and carry out the transmission record.** The blast door is opened from the vault ramp's control post at the head of the ramp in the war room, held by the room's guards. Inside, the record is one marked case on a lit plinth.
+
+**Where the proof is.** In the vault. The transmission record shows that every message the dish sent went to one place, and the control room's big screen shows the dish aimed at that same point in the sky: the two together are the proof of where he is. The record is what the task asks players to carry out; the screen is what lets them see it.
+
+**How a lost player finds the way**
+- **Sightlines:** from every war room door the holo table is the bright centre of the room; the vault ramp is lit white and opens off the war room floor, so it is seen from the ring gallery.
+- **Light lines:** a red light strip runs in the floor from every terrace door to the war room, and a white one from the war room to the control room along the link corridor (the corridor's light strips also run toward the dish).
+- **Signs:** each door carries the room's name in Aurebesh with a plain symbol (dish, table, vault, bunk). The dish itself is the landmark outside: the control room is under it.
+- **One level apart:** everything is on the terrace level except the vault, which is one ramp down. No room is more than two doors from the open terrace.

@@ -32,3 +32,6 @@ Options were A five ground ways, B three ground ways plus air onto the summit te
 
 ## K4-9: Observatory ways in (HUMAN, accepted)
 Kernel accepted part 3 of page A as drafted, including the added east service road from SC (not on the massing sketch) and the dish-turret guns (AI detail).
+
+## K4-10: Observatory interior, the dish's chain (HUMAN, option C)
+Options were A down the dome, B the planetarium, C the dish's chain (control room, war room, vault). Kernel chose C. Part 4 drafted.
