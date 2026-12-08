@@ -22,7 +22,7 @@ How the two rule checks were worked (ASSUMED inputs, arithmetic MEASURED from th
 
 Carried from K1 (weak point, unproven): both terraces must hold their districts with ramps of 8 % or less and no terrace-wall grids.
 
-## (b) Layout 1: two terraces across the ice (HUMAN: accepted 8 Dec)
+## (b) Layout A: two terraces across the ice (HUMAN: accepted 8 Dec)
 
 Plan: `K2_CAPITAL_LAYOUT1_PLAN_v1.png`. Arrangement from K2-20 and K2-23 (HUMAN): north terrace holds the civic core (Assembly Hall on the top step), old town, half the worker blocks and half the ice-front; south terrace holds the terminus yard, industry, the other halves; the Two Bridges span the Sound head. Everything else below is an AI draft. Geometry is ASSUMED; lengths and areas are MEASURED on the drawing. The bridges stand where K1 drew them (x 7,850 and x 8,250).
 
@@ -56,7 +56,7 @@ North terrace 28.1 ha, south terrace 29.0 ha, total 57.1 ha (MEASURED on the dra
 
 **Change to tell the owner:** the terraces are 28 / 29 ha here, against K1's 32 / 25 ha (K2-23).
 
-## (c) Layout 2: twin city (HUMAN: accepted 8 Dec)
+## (c) Layout B: twin city (HUMAN: accepted 8 Dec)
 
 Plan: `K2_CAPITAL_LAYOUT2_PLAN_v1.png`. Arrangement from K2-20 and K2-25 (HUMAN): each terrace is a half-city with its own centre; old north (Assembly half, old town, north worker blocks, north ice-front), new south (Treasury half, south worker blocks, terminus yard, industry, south ice-front); one avenue joins the two centres over the Two Bridges. Which bridge carries the avenue, and everything else below, is an AI draft. Geometry is ASSUMED; lengths and areas are MEASURED on the drawing. The bridges stand where K1 drew them.
 
@@ -76,8 +76,8 @@ North terrace 24.0 ha, south terrace 33.0 ha, total 57.0 ha (MEASURED on the dra
 
 **The Avenue (AI):** one straight street from Assembly Square to Treasury Square, 930 m, over the west bridge (365 m). The east bridge (225 m) carries an ordinary street. The avenue crosses the coast line just north of Treasury Square; an underpass is ASSUMED.
 **Main roads:** the north ring road runs through Assembly Square and leaves north-east up the river; the south ring road runs below the south half and leaves south-east for the rail junction.
-**Rail:** the coast line runs through the south half, through the terminus yard and industry (from K1); as in layout 1, "Terminus Yard" is a name on a through line (UNSURE).
-**Waterfront and bridges:** as layout 1; the ice road lands at the north ice-front.
+**Rail:** the coast line runs through the south half, through the terminus yard and industry (from K1); as in layout A, "Terminus Yard" is a name on a through line (UNSURE).
+**Waterfront and bridges:** as layout A; the ice road lands at the north ice-front.
 **Squares:** Assembly Square, Market Square (old town), Treasury Square.
 
 **Objectives:** CA Assembly Hall in the north centre; CB Treasury Archive in the south centre, 1.26 km apart; CC the Two Bridges; CD Terminus Yard; LB Ice Road Station at the north ice-front.
@@ -88,4 +88,4 @@ North terrace 24.0 ha, south terrace 33.0 ha, total 57.0 ha (MEASURED on the dra
 - East: from the junction road and the rail into industry; or down the river road into the north worker blocks.
 - Over the ice: along the ice road or across the Sound onto either ice-front.
 
-**Difference from layout 1 to tell the owner (MEASURED on the two drawings):** CA and CB stand 1.26 km apart on opposite banks here, against 210 m apart in one civic core in layout 1; terraces are 24 / 33 ha here, against 28 / 29 ha in layout 1 and K1's 32 / 25 ha.
+**Difference from layout A to tell the owner (MEASURED on the two drawings):** CA and CB stand 1.26 km apart on opposite banks here, against 210 m apart in one civic core in layout A; terraces are 24 / 33 ha here, against 28 / 29 ha in layout A and K1's 32 / 25 ha.

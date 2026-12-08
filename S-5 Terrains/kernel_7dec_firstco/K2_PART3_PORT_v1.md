@@ -20,7 +20,7 @@ How the two rule checks were worked (ASSUMED inputs, arithmetic MEASURED from th
 - Abutting: 45 x 0.40 + 35 x 0.70 + 70 x 0.85 + 80 x 0.80 + 25 x 0.20 + 45 x 0.30 = 184.5 of 300 = 62 %.
 - Sci-fi volume: district shares weighted by area as a stand-in for volume = 69 %. A real check needs model volumes from `LIBRARY_MEASURED_SIZES.csv` once buildings are picked (UNSURE until then).
 
-## (b) Layout 1: one long quay (HUMAN: accepted 8 Dec)
+## (b) Layout A: one long quay (HUMAN: accepted 8 Dec)
 
 Plan: `K2_PORT_LAYOUT1_PLAN_v1.png`. Arrangement from K2-16 (HUMAN): quay along the west coast, tank farm and industry at the north end by the breakwater and the Sound mouth, old quarter at the south end. Everything else below (shapes, angles, streets, squares, ways in) is an AI draft. Geometry is ASSUMED; lengths and areas are MEASURED on the drawing.
 
@@ -49,7 +49,7 @@ All six districts total 45.0 ha (MEASURED on the drawing, matches K2-15).
 - North: across the Sound ice onto the industry shore at PD.
 - West: from the sea onto the quay, by boat only (open water).
 
-## (c) Layout 2: two basins (HUMAN: accepted 8 Dec)
+## (c) Layout B: two basins (HUMAN: accepted 8 Dec)
 
 Plan: `K2_PORT_LAYOUT2_PLAN_v1.png`. Arrangement from K2-18 (HUMAN): old quarter on the neck at the sill; docks and civic core on the outer (sea) basin; industry along the far shore of the frozen inner basin, facing the Sound; worker blocks and rail yard inland. Everything else below is an AI draft. Geometry is ASSUMED; lengths and areas are MEASURED on the drawing.
 
@@ -65,7 +65,7 @@ Plan: `K2_PORT_LAYOUT2_PLAN_v1.png`. Arrangement from K2-18 (HUMAN): old quarter
 All six districts total 45.0 ha (MEASURED on the drawing, matches K2-15).
 
 **Main road:** the coast road comes in from the south between the docks and the worker blocks, through Customs Square, then runs east along the industry district's south edge as the shore road.
-**Rail:** as in layout 1, the two K1 lines meet in the rail yard (ASSUMED change); the spur runs to the outer basin's south quay.
+**Rail:** as in layout A, the two K1 lines meet in the rail yard (ASSUMED change); the spur runs to the outer basin's south quay.
 **Waterfront:** outer basin quays 575 m; breakwater 385 m, with the battery at its tip; frozen inner basin 9.2 ha, ringed by the old quarter (west), the civic core (south) and industry (east) (MEASURED on the drawing).
 **Bridges:** none; no river crosses this window.
 **Squares:** Customs Square (civic core) and Harbour Square (old quarter).
@@ -78,4 +78,4 @@ All six districts total 45.0 ha (MEASURED on the drawing, matches K2-15).
 - North: across the Sound ice and over the frozen inner basin, straight into the old quarter, the civic core or industry. The inner basin brings the ice into the middle of the city.
 - West: from the sea into the outer basin, by boat only (open water).
 
-**Difference from layout 1 to tell the owner (MEASURED on the two drawings):** quay length 575 m against 1,000 m; the frozen inner basin opens the city's middle to an approach over the ice, where layout 1 meets the ice only at the industry shore.
+**Difference from layout A to tell the owner (MEASURED on the two drawings):** quay length 575 m against 1,000 m; the frozen inner basin opens the city's middle to an approach over the ice, where layout A meets the ice only at the industry shore.
