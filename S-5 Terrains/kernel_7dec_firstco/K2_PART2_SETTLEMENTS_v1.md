@@ -28,7 +28,7 @@ Totals (MEASURED from the table): cities 650 real (1,205 with sheds), towns 640 
 
 Flag for section (b): under K2-7 the farm belt has 2 threads, so its seven villages come out at about 20 real each, the small end of the 15-40 range.
 
-## (b) Villages (draft, pending Kernel's review)
+## (b) Villages (HUMAN: accepted 8 Dec)
 
 Counts from K2-6 and sizes from K2-7 (HUMAN): 4-thread district 40 real, 3-thread 35, 2-thread 20. "With sheds" = real x 1.85; footprint at about 15 buildings per ha (ASSUMED). Each village differs by what players find there (K2-9, HUMAN). Names and finds are AI drafts. Where a find touches a district thread, the thread is named; threads per district are from `objectives_draft.json` (MEASURED).
 
