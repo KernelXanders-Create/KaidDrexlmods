@@ -68,14 +68,13 @@ ASSUMED = {
     "Land_Track_01_10m_F": (2.5, 10.0, 0.3),
 }
 
-# Our own models (street_kit_greybox_v1). Class names use a placeholder TC_ tag until the
-# map name (D1) gives the mod its tag. Sizes are the greybox sizes (MEASURED in Blender);
+# Our own models (street_kit_greybox_v1). Class names carry the Kernel_Streets tag (D18). Sizes are the greybox sizes (MEASURED in Blender);
 # "off" = footprint centre relative to the model origin, in model axes.
 CUSTOM = {
-    "TC_STR_DRAIN48": dict(size=(3.5, 48.0, 1.6), off=(0, 0), model="tiercity\\streets\\str_drain48.p3d"),
-    "TC_STR_STAIR48": dict(size=(13.2, 48.0, 17.6), off=(0, 0), model="tiercity\\streets\\str_stair48.p3d"),
-    "TC_STR_BAYS48": dict(size=(4.2, 48.0, 5.75), off=(0, 0), model="tiercity\\streets\\str_bays48.p3d"),
-    "TC_STR_AWNING6": dict(size=(6.0, 3.0, 3.3), off=(0, -1.5), model="tiercity\\streets\\str_awning6.p3d"),
+    "Kernel_Streets_Drain48": dict(size=(3.5, 48.0, 1.6), off=(0, 0), model="kernel_streets\\data\\str_drain48.p3d"),
+    "Kernel_Streets_Stair48": dict(size=(13.2, 48.0, 17.6), off=(0, 0), model="kernel_streets\\data\\str_stair48.p3d"),
+    "Kernel_Streets_Bays48": dict(size=(4.2, 48.0, 5.75), off=(0, 0), model="kernel_streets\\data\\str_bays48.p3d"),
+    "Kernel_Streets_Awning6": dict(size=(6.0, 3.0, 3.3), off=(0, -1.5), model="kernel_streets\\data\\str_awning6.p3d"),
 }
 
 def load_sizes():
@@ -161,7 +160,7 @@ s = street("S2", "Market street", "3 stalls / 6 road / 3 stalls",
 for i, y in enumerate((-18, -6, 6, 18)):
     for side in (-1, 1):
         # metal awning (ours, D15c): back edge on the block face, hangs 3 m over the stall band
-        s.at("TC_STR_AWNING6", 6.0 * side, y, 90 if side > 0 else 270, role="stall roof (metal awning)")
+        s.at("Kernel_Streets_Awning6", 6.0 * side, y, 90 if side > 0 else 270, role="stall roof (metal awning)")
         # counter: two 3 m low walls (0.7 m high) behind the awning posts
         s.run("3AS_Short_Wall_Long", (3.45 * side, y - 3), (3.45 * side, y + 3), role="stall counter")
         s.at("3AS_Small_Box_6_Civilian_Prop", 5.4 * side, y + 1.5, 0, role="stall stock")
@@ -184,8 +183,8 @@ s.at("land_3AS_Sullust_Steam_Vent_1_Small", 5.5, 14, 0, role="steam vent")
 # S4 Drain street: 2 walk | 3.5 road | 1 drain | 3.5 road | 2 walk
 s = street("S4", "Drain street", "2 walk / 3.5 road / 1 drain / 3.5 road / 2 walk",
            bands=((-6, -4, "walk"), (-4, -0.5, "road"), (-0.5, 0.5, "drain"), (0.5, 4, "road"), (4, 6, "walk")),
-           custom="TC_STR_DRAIN48 (ours): drain lining in a terrain trough, grates and end step-downs built in.")
-s.at("TC_STR_DRAIN48", 0, 0, 0, role="drain lining (ours)")
+           custom="Kernel_Streets_Drain48 (ours): drain lining in a terrain trough, grates and end step-downs built in.")
+s.at("Kernel_Streets_Drain48", 0, 0, 0, role="drain lining (ours)")
 for y in (-18, 6):
     s.at("land_3AS_Sullust_Steam_Vent_1_Small", 0, y, 0, role="steam through a grate")
 lamps(s, (-12, 12), (-12, 12))
@@ -207,8 +206,8 @@ s.at("land_3as_Sullust_Factory_Light_Red_Blinking", 5.9, 0, 270, z=3, role="warn
 # S6 Loading bays: 4 bays | 6 road | 2 walk
 s = street("S6", "Loading bays", "4 bays / 6 road / 2 walk",
            bands=((-6, -4, "walk"), (-4, 2, "road"), (2, 6, "bays")),
-           custom="TC_STR_BAYS48 (ours): bay frame with canopy over bays 1, 3 and 4.")
-s.at("TC_STR_BAYS48", 4.0, 0, 0, role="bay frame (ours)")
+           custom="Kernel_Streets_Bays48 (ours): bay frame with canopy over bays 1, 3 and 4.")
+s.at("Kernel_Streets_Bays48", 4.0, 0, 0, role="bay frame (ours)")
 # 3AS crane (40 m) and long cart (16 m) are far too big (MEASURED): bays 2 and 3 are left
 # empty for vehicles to park in
 s.at("Land_3AS_Crate_Container_S_Blue", 4.0, -18, 90, role="container in bay 1")
@@ -236,8 +235,8 @@ s.at("land_3AS_light_s_small", 5.4, 0, 270, role="platform light")
 # S8 Stair street: 12 m of steps and landings, foot only
 s = street("S8", "Stair street", "12 m of steps and landings, 1:2.5",
            bands=((-6, 6, "stairs"),),
-           custom="TC_STR_STAIR48 (ours): 4 flights down 16 m to the Sump, retaining walls and parapets built in.")
-s.at("TC_STR_STAIR48", 0, 0, 0, role="stair street (ours)")
+           custom="Kernel_Streets_Stair48 (ours): 4 flights down 16 m to the Sump, retaining walls and parapets built in.")
+s.at("Kernel_Streets_Stair48", 0, 0, 0, role="stair street (ours)")
 # lights on the retaining walls, 2.5 m above the landing below them (heights relative to T0)
 for y, z in ((12.7, -1.5), (0.0, -5.5), (-12.7, -9.5)):
     s.at("land_3AS_Sullust_Factory_Light_Yellow", -5.9, y, 90, z=z, role="stair light")

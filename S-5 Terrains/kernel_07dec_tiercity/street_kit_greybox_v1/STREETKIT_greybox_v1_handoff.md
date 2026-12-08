@@ -11,14 +11,17 @@ Four new street models (D15b, D15c), built by `STREETKIT_greybox_v1_build.py` wi
 
 ## Terrain the drain needs (test T8, UNSURE)
 
-Arma terrain can't have holes, so the drain lining sits in a V-trough in the heightmap. The trough's centre vertex is at -2.5 m and its neighbours 1.25 m either side are at 0, so the flanges hide its sides. This needs heightmap cells of **1.25 m or smaller** along drain streets (5120 m at 4096 px), with the street centre line on a vertex line. Test T8: drive over the flanges and grates, crawl the channel, and look for terrain poking through the lining.
+Arma terrain can't have holes, so the drain lining sits in a V-trough in the heightmap. The trough's centre vertex is at -2.5 m and its neighbours 1.25 m either side are at 0, so the flanges hide its sides. D17 sets the heightmap to **1.25 m cells** (5120 m at 4096 px), which this needs. Drain streets' centre lines must also run along a vertex line. Test T8: drive over the flanges and grates, crawl the channel, and look for terrain poking through the lining.
 
 ## Assumptions to confirm
 
-- Sump depth 16 m (one tier step) for STR_STAIR48. CONCEPT_v1 said 10-20 m. See D16.
 - STR_STAIR48 sits in a cut in the terrain, and the heightmap ramp under it must stay below the plinth.
 - Open stretches of the drain are a 1 m gap in the road. Vehicles drive along it, not across it, except over the grates.
 
+## Names (D16, D18)
+
+The Sump depth of 16 m is confirmed (D16). Config class names (D18): `Kernel_Streets_Drain48`, `Kernel_Streets_Stair48`, `Kernel_Streets_Bays48` and `Kernel_Streets_Awning6`, in a mod folder `kernel_streets`, with models at `kernel_streets\data\str_*.p3d`. The model files keep their STR_ names.
+
 ## Next steps (after review)
 
-Export the four to P3D with A3OB, then test them in-engine alongside T2-T4: T8 for the drain, and AI walking the stair Paths for STR_STAIR48. After that, art passes, configs (CfgVehicles with the D1 tag) and a lamp config for the bay-frame light points.
+Export the four to P3D with A3OB, then test them in-engine alongside T2-T4: T8 for the drain, and AI walking the stair Paths for STR_STAIR48. After that, art passes, configs (CfgVehicles with the Kernel_Streets tag) and a lamp config for the bay-frame light points.
