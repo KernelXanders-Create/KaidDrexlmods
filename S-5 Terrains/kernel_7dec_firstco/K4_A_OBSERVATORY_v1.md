@@ -53,7 +53,7 @@ How they relate:
 - **Change to the massing:** way 3 adds an east service road from SC to the summit yard. It is not drawn on `K4_A_OBSERVATORY_MASSING_v1.png` (AI addition for this part).
 - **Gates:** GUARD's effect from the design summary ("the lower gate stands open") falls on the palace arch: shut, the arch is closed, but the open mouth of the court is still a way in.
 
-## 4. The capstone interior (draft, pending Kernel's review)
+## 4. The capstone interior (HUMAN, accepted K4-11)
 
 Direction: the dish's chain (K4-10, HUMAN). One clean, working CIS facility under the summit terrace: lit, railed, nothing wrecked, no hidden order. Sizes are ASSUMED design; floor areas are worked from them.
 

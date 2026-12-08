@@ -35,3 +35,6 @@ Kernel accepted part 3 of page A as drafted, including the added east service ro
 
 ## K4-10: Observatory interior, the dish's chain (HUMAN, option C)
 Options were A down the dome, B the planetarium, C the dish's chain (control room, war room, vault). Kernel chose C. Part 4 drafted.
+
+## K4-11: Observatory interior (HUMAN, accepted)
+Kernel accepted part 4 of page A as drafted.
