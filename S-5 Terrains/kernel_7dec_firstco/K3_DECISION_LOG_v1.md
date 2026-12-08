@@ -24,3 +24,21 @@ Ordinary sites left per district (K3-3 total less stations): Capital 11, Airfiel
 
 ## K3-8: platoon sites weighted by size (HUMAN, option B)
 Options were A minimum (1 platoon per district), B weighted by size, C fixed ratio. Kernel chose B. Platoon sites: Capital 3, Airfield 3, every other district 1 = 13 (the 3/3 within the offered "2-3" is AI, pending). The other 32 ordinary sites are squad or two-squad, filling what each district lacks first: Farm belt and Airfield lack a two-squad, the Capital lacks a squad, the Seat lacks both (MEASURED from the station grades).
+
+## K3-9: squad and two-squad even (HUMAN, option A)
+Options were A even, B lean squad, C lean two-squad. Kernel chose A. Grade table for the 45 ordinary sites (split per district is AI, pending):
+
+| District | Squad | Two-squad | Platoon | Total |
+|---|---|---|---|---|
+| Capital | 4 | 4 | 3 | 11 |
+| Airfield | 3 | 2 | 3 | 8 |
+| North shore | 2 | 2 | 1 | 5 |
+| The Seat | 2 | 2 | 1 | 5 |
+| Port | 2 | 1 | 1 | 4 |
+| Rail junction | 1 | 2 | 1 | 4 |
+| Mines | 1 | 1 | 1 | 3 |
+| Keep | 1 | 1 | 1 | 3 |
+| Farm belt | 0 | 1 | 1 | 2 |
+| **All** | **16** | **16** | **13** | **45** |
+
+With the stations, every district has at least one squad, two-squad and platoon site (MEASURED).
