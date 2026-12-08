@@ -1,6 +1,6 @@
 # K1, landform B: THE CAPE (sheet v1)
 
-Plan view: `K1_B_CAPE_PLAN_v1.png` (HUMAN: accepted 7 Dec). Choices behind it: `K1_DECISION_LOG_v1.md`, rows B1-B11.
+Plan view: `K1_B_CAPE_PLAN_v2.png` (HUMAN: accepted; v2 changes only the title line, removing "draft"; v1 kept for the record). Choices behind it: `K1_DECISION_LOG_v1.md`, rows B1-B11.
 
 ## Landform story (HUMAN: drafted by the assistant in Kernel's chosen direction, the settlers' account; read and approved by Kernel; every line ASSUMED as design)
 

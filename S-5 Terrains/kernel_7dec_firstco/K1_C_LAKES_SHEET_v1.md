@@ -1,6 +1,6 @@
 # K1, landform C: THE LAKES (sheet v1)
 
-Plan view: `K1_C_LAKES_PLAN_v1.png` (HUMAN: accepted). Choices behind it: `K1_DECISION_LOG_v1.md`, rows C1-C12.
+Plan view: `K1_C_LAKES_PLAN_v2.png` (HUMAN: accepted; v2 changes only the title line, removing "draft"; v1 kept for the record). Choices behind it: `K1_DECISION_LOG_v1.md`, rows C1-C12.
 
 ## Landform story (HUMAN: drafted by the assistant in Kernel's chosen direction, the geologist's account; read and approved by Kernel; every line ASSUMED as design)
 
