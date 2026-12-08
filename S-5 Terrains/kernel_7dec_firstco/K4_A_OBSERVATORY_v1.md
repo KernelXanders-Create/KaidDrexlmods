@@ -1,5 +1,7 @@
 # K4 candidate A: the Observatory
 
+Status: page complete, all seven parts HUMAN (accepted K4-5, K4-7, K4-9, K4-11, K4-13, K4-15, K4-17). Detail drafted by AI.
+
 The old governors' winter palace and observatory: the palace on a shoulder bench, the three domes and the great dish on the summit (direction A3, K4-4, HUMAN). Story fact: the Warlord is not here; the Seat is his organisation's seat on this world, and inside it is the proof of where he is. All sizes are ASSUMED design unless marked; ground heights are from the K1 landform A plan, which is illustrative, not a heightmap.
 
 ## 1. Massing (HUMAN, accepted K4-5)
@@ -130,7 +132,7 @@ Direction: one row per past build, then the nearest overlap (K4-14, HUMAN). What
 - Tantiss is a base; the Observatory is a palace and a scientific station that his organisation took. Its look is terraces, a clock tower and domes, not blast doors in a rock face.
 - The risk that remains: "a big build on a mountain at the far end" will be the first thing anyone says. The domes and the palace are the answer; whether that is enough is for the owner to judge.
 
-## 7. Honest risks (draft, pending Kernel's review)
+## 7. Honest risks (HUMAN, accepted K4-17)
 
 Direction: the job's four risks plus this build's own, sorted by what settles each (K4-16, HUMAN). The job's four are marked (job).
 

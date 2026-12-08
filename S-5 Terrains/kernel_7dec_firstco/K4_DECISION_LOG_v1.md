@@ -53,3 +53,6 @@ Kernel accepted part 6 of page A as drafted.
 
 ## K4-16: Observatory risks, sorted by what settles them (HUMAN, option C)
 Options were A the four named risks only, B the four plus this build's own, C the same as B sorted by what settles each. Kernel chose C. Part 7 drafted.
+
+## K4-17: Observatory risks (HUMAN, accepted); page A complete
+Kernel accepted part 7 of page A. Page A, the Observatory, is complete. Work moves to page B, the Viaduct and the Black Train.
