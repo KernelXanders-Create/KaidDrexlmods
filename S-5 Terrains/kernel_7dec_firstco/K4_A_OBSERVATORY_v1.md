@@ -110,7 +110,7 @@ Direction: six rings of light, one per thread (K4-12, HUMAN). Everything here ru
 - **Nothing is unlocked.** A dark ring weakens the Seat; every way in is open with all six lit (house rule 8).
 - **The DOOR pad:** the shuttle pad is in the north service yard, under a shield dome (ASSUMED position, AI).
 
-## 6. How it differs from what we have built (draft, pending Kernel's review)
+## 6. How it differs from what we have built (HUMAN, accepted K4-15)
 
 Direction: one row per past build, then the nearest overlap (K4-14, HUMAN). What the past builds were is taken only from the job's one-line descriptions and the design summary; nothing else about them is known here.
 

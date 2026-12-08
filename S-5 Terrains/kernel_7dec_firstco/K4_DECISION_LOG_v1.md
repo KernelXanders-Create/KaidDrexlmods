@@ -47,3 +47,6 @@ Kernel accepted part 5 of page A as drafted.
 
 ## K4-14: Observatory, how it differs (HUMAN, option C)
 Options were A one row per past build, B what is new in a few lines, C both plus the nearest overlap. Kernel chose C. Part 6 drafted.
+
+## K4-15: Observatory, how it differs (HUMAN, accepted)
+Kernel accepted part 6 of page A as drafted.
