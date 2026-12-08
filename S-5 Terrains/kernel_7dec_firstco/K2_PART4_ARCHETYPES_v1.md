@@ -86,7 +86,7 @@ Shape from K2-35 (HUMAN): the houses ring the mine yard, the company post and st
 
 Note for the fight (MEASURED on the drawing): every street leads to the yard, and the yard is open ground about 170 m across, so the post and the headframe are seen from the whole ring.
 
-## 5. Farm village round a collective (draft, pending Kernel's review)
+## 5. Farm village round a collective (HUMAN: accepted 8 Dec)
 
 Shape from K2-37 (HUMAN): a street village with the collective at one end, the silo tower seen down the street. Size from K2-7 and K2-10 (HUMAN: farm-belt villages about 20 real, 37 with sheds, 2.5 ha). The landmark (a sci-fi grain silo tower) is an AI default noted in K2-37. Everything else is an AI draft. This is the pattern for the seven farm-belt villages V1-V7; each keeps its own find from Part 2.
 
