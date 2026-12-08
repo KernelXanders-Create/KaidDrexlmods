@@ -23,3 +23,7 @@ In game, v4's checkpoints came out broken and misaligned. v4 rebuilt the 3AS com
 ## Checkpoint towers: place_cis_checkpoints_v6.sqf
 
 Kernel confirmed v5 places the checkpoint correctly. v6 is v5 plus a CIS wall tower (`land_3AS_CIS_Wall_Tower_v2`) in the middle of each compound's far wall, facing into the compound. That is how the 3AS FOB compositions use it: walls dock about 7 m either side, so it is roughly 14 m wide. The tower takes the place of the two short wall pieces in the middle of that wall. The hint reports the tower's measured size for fine-tuning. The FOB also links its towers to the wall walkways with small bridge pieces at 5.45 m. v6 doesn't add those yet.
+
+## Checkpoint v7: place_cis_checkpoints_v7.sqf
+
+In v6 the towers landed at the ends of the road gap, not on the far walls. The game turns the composition 90 degrees from how its config lists it when it places it. v7 measures that turn from a placed medium wall, works out each piece's position in the composition's own frame, then places the checkpoint at its heading. The towers go in the middle of each compound's far wall (the long wall away from the road). This also corrects the checkpoint's orientation: at heading 90 (CP South) the road through it now runs north-south, as intended, where v5 and v6 ran it east-west.
