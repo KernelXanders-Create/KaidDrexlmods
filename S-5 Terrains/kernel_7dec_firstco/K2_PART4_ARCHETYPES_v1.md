@@ -124,7 +124,7 @@ Shape from K2-39 (HUMAN): the mill and log yard on one bank of the stream, the h
 
 Note for the fight: the bridge is the only road link between the mill and the town, but the stream is drawn frozen, so infantry can cross anywhere on the ice (UNSURE whether streams freeze on the real map; on landform A the river is ice).
 
-## 7. Garrison town (draft, pending Kernel's review)
+## 7. Garrison town (HUMAN: accepted 8 Dec)
 
 Shape from K2-41 (HUMAN): a regular street grid of barracks blocks, officers' houses on the outer edge, the control spire at the airfield edge; edge of open plateau and windbreak tree lines. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft.
 
