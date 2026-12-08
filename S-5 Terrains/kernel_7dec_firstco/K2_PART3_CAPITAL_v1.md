@@ -74,13 +74,13 @@ Plan: `K2_CAPITAL_LAYOUT2_PLAN_v1.png`. Arrangement from K2-20 and K2-25 (HUMAN)
 
 North terrace 24.0 ha, south terrace 33.0 ha, total 57.0 ha (MEASURED on the drawing; matches K2-22).
 
-**The Avenue (AI):** one straight street from Assembly Square to Treasury Square, about 1.1 km, over the west bridge (365 m). The east bridge (225 m) carries an ordinary street. The avenue crosses the coast line just north of Treasury Square; an underpass is ASSUMED.
+**The Avenue (AI):** one straight street from Assembly Square to Treasury Square, 930 m, over the west bridge (365 m). The east bridge (225 m) carries an ordinary street. The avenue crosses the coast line just north of Treasury Square; an underpass is ASSUMED.
 **Main roads:** the north ring road runs through Assembly Square and leaves north-east up the river; the south ring road runs below the south half and leaves south-east for the rail junction.
 **Rail:** the coast line runs through the south half, through the terminus yard and industry (from K1); as in layout 1, "Terminus Yard" is a name on a through line (UNSURE).
 **Waterfront and bridges:** as layout 1; the ice road lands at the north ice-front.
 **Squares:** Assembly Square, Market Square (old town), Treasury Square.
 
-**Objectives:** CA Assembly Hall in the north centre; CB Treasury Archive in the south centre, about 1.1 km apart on the avenue; CC the Two Bridges; CD Terminus Yard; LB Ice Road Station at the north ice-front.
+**Objectives:** CA Assembly Hall in the north centre; CB Treasury Archive in the south centre, 1.26 km apart; CC the Two Bridges; CD Terminus Yard; LB Ice Road Station at the north ice-front.
 
 **Ways in for a platoon (no order implied):**
 - West, north bank: along the north ring road into the old town and Assembly Square.
@@ -88,4 +88,4 @@ North terrace 24.0 ha, south terrace 33.0 ha, total 57.0 ha (MEASURED on the dra
 - East: from the junction road and the rail into industry; or down the river road into the north worker blocks.
 - Over the ice: along the ice road or across the Sound onto either ice-front.
 
-**Difference from layout 1 to tell the owner (MEASURED on the two drawings):** CA and CB stand about 1.1 km apart on opposite banks here, against about 150 m apart in one civic core in layout 1; terraces are 24 / 33 ha here, against 28 / 29 ha in layout 1 and K1's 32 / 25 ha.
+**Difference from layout 1 to tell the owner (MEASURED on the two drawings):** CA and CB stand 1.26 km apart on opposite banks here, against 210 m apart in one civic core in layout 1; terraces are 24 / 33 ha here, against 28 / 29 ha in layout 1 and K1's 32 / 25 ha.
