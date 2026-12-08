@@ -44,3 +44,23 @@ Shape from K2-31 (HUMAN): the works stands out on a long pier into the frozen co
 | What happens (from Part 2) | NC Cannery Billets (the billets block on the pier-head square, and the works on the pier); NA Lighthouse Head up the lighthouse road; NB Grounded Runner out on the ice |
 
 Note for the fight (MEASURED on the drawing): the works is reached only along the 265 m pier or across open ice, both without cover.
+
+## 3. Rail-yard town (draft, pending Kernel's review)
+
+Shape from K2-33 (HUMAN): the houses fill the wedge between the two lines where they split, the Droid Works at the fork point; edge of yard sidings on both sides. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft. The archetype shows one line splitting in two; on landform A more lines meet at the junction, and K3 places the real town.
+
+| Item | Rail-yard town |
+|---|---|
+| Real buildings | 70 (MEASURED on the drawing; K2-8 target 70) |
+| With sheds | about 130 (K2-8) |
+| Footprint | 8.4 ha (MEASURED; K2-8 target 9 ha) |
+| In abutting rows | 29 of 70 = 41 % (rule: 35 %) |
+| Sci-fi share of volume | 79 % (rule: 60 %), on ASSUMED heights: Droid Works hall 22 m, engine shed 12 m, signal tower 25 m, dispatch office 12 m, two housing blocks 15 m |
+| Centre landmark | The Droid Works assembly hall at the fork point (sci-fi; the largest building). The signal tower (25 m) beside it is the tallest, also sci-fi |
+| Centre | A small square on the main road in the wedge, framed by abutting rows, the dispatch office and two housing blocks |
+| Road through | The main road runs north-south across the wedge, over both branches and their sidings on level crossings |
+| Street angle | Rows at 0° round the square and at 88° along the main road; the yard follows each branch (about 26° and -27°) |
+| Edge | North and south: the sidings, with wagons standing on them. East: open land where the branches spread apart. West: the Droid Works and the fork point |
+| What happens (from Part 2) | JA Marshalling Yard on the sidings; JC Droid Works at the fork; JB Rail Bridge Fort lies outside the town |
+
+Note for the fight (MEASURED on the drawing): every way in crosses track except from the east, where the branches are about 500 m apart at the panel's edge.
