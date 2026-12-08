@@ -19,3 +19,7 @@ v4 is v3 (`streets_v3/STREET_LAYOUTS_v3.md`) with Kernel's fixes from the first 
 ## Checkpoint fix: place_cis_checkpoints_v5.sqf
 
 In game, v4's checkpoints came out broken and misaligned. v4 rebuilt the 3AS composition piece by piece from its config. `place_cis_checkpoints_v5.sqf` (hand-written, not generated) lets the game place the composition itself with `create3DENComposition`, then turns the whole thing to its heading around the road lane. If v5 still looks broken, the 3AS composition itself is built that way. To confirm, drag the official one in from Eden: Groups (F2), Empty, CIS Checkpoint (Small). Once v5 is confirmed, fold it into the generator in the next layouts version.
+
+## Checkpoint towers: place_cis_checkpoints_v6.sqf
+
+Kernel confirmed v5 places the checkpoint correctly. v6 is v5 plus a CIS wall tower (`land_3AS_CIS_Wall_Tower_v2`) in the middle of each compound's far wall, facing into the compound. That is how the 3AS FOB compositions use it: walls dock about 7 m either side, so it is roughly 14 m wide. The tower takes the place of the two short wall pieces in the middle of that wall. The hint reports the tower's measured size for fine-tuning. The FOB also links its towers to the wall walkways with small bridge pieces at 5.45 m. v6 doesn't add those yet.
