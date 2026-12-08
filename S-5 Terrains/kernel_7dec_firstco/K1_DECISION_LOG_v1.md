@@ -45,3 +45,9 @@ Each row: HUMAN = Kernel chose it; AI = suggestion not chosen or not reviewed.
 | B14 | Weak points, landform B | The ice is unproven along a long edge; ridges and hollows; the Seat has its back to the map edge. In the sheet. | HUMAN | not chosen (kept here only): a crowded north-east; less land (134 km²); every start in the south-west half |
 
 **Landform B: all five K1 items done (plan view, story, numbers, districts, weak points).**
+
+## Landform C (the Lakes)
+
+| # | Item | Choice | Mark | Options not chosen |
+|---|---|---|---|---|
+| C1 | The frozen water | Lakes walkable (snow-covered flat land, same method as A); the river runs open and fast, crossed only at bridges and fords. Lakes are open ground, the river a barrier. | HUMAN | lakes and river both walkable; no walkable ice in C |
