@@ -1,0 +1,52 @@
+# BLK48 H sump_frame: first block into Arma (export v1)
+
+The first of the ten greybox blocks to go into the game, for a real test on a map. Picked as the easiest to get working:
+- fewest triangles of the ten (4,956)
+- one broad T1 deck over the whole block: the simplest surface to walk and drive on
+- a ramp to T1, so it tests vehicles and AI
+- no open scaffold stairs, only two bridge stubs
+- tallest part is the core at 56.5 m (E and F go to 72.5 m)
+
+Layout: `../greybox_v2/BLK48_greybox_v2_handoff.md` (variant H). Grey art only. Nothing in this folder has been run in Arma or in the A3OB add-on yet: every in-game claim is UNSURE.
+
+## What's here
+
+| File | What it is |
+|---|---|
+| `BLK48_H_sump_frame_export_v1.blend` | Export-ready model. Made by `prepare_blk48_export_v1.py` from the greybox v2 file: preview objects removed, each LOD one object, Geometry mass 100 t (vertex mass `a3ob_mass`), AI path links rebuilt as thin triangles because P3D stores faces, not bare lines |
+| `a3ob_setup_and_export_v1.py` | Run inside your Blender with A3OB: sets LOD types, building properties and grey colours, exports `kernel_streets/data/blk48_h.p3d` |
+| `kernel_streets/config.cpp` | The mod's config: class `Kernel_Streets_BLK48_H` (D18 tag), in Eden under **Kernel Streets** |
+| `test_blk48_h_v1.sqf` | Places the block on VR in Eden and reports its size and building-position count |
+
+LODs in the model: Resolution 0 (2,478 faces), Geometry (127 convex parts, 100 t), Fire and View Geometry, Roadway (54 faces), Paths (79 links; entries `in1..in3`, building positions `pos1..pos17`), Shadow Volume 0, Memory (17 lamp points). Geometry named properties: `class=house`, `map=building`, `damage=no`, `autocenter=0`.
+
+## Steps tonight
+
+1. **Blender (4.2 or later) with A3OB.** Install Arma 3 Object Builder (Edit > Preferences > Get Extensions, search "Arma 3 Object Builder"; or the zip from its GitHub releases, then Install from Disk) and enable it.
+2. **Export the P3D.** Open `BLK48_H_sump_frame_export_v1.blend`. Scripting tab > Open `a3ob_setup_and_export_v1.py` > Run Script. It writes `kernel_streets/data/blk48_h.p3d`. Look at the add-on's log (Window > Toggle System Console) for warnings.
+3. **Pack the mod.** Arma 3 Tools > Addon Builder:
+   - Source directory: this folder's `kernel_streets`
+   - Destination: a new folder `@kernel_streets\addons`
+   - Options > Addon prefix: `kernel_streets`
+   - Binarize: on
+
+   If binarizing fails, turn Binarize off and add `*.p3d` to the files to copy, then pack again. Arma can load an unbinarized model for a test.
+4. **Load it.** Launcher > Mods > Local mod > the `@kernel_streets` folder, alongside your usual mods.
+5. **Place and check.** Eden, VR map, scenario loaded: paste `test_blk48_h_v1.sqf` into the Debug Console, LOCAL EXEC. It places the block at (2600, 2300) and shows a hint like "Size 48 x 48 x 56 m. Building positions: 17". The same text goes to your clipboard.
+6. **Tests (from the concept doc):**
+   - **T3 players:** walk, run and go prone on the deck, the ramp, the core stair and the door thresholds; drive a vehicle up the ramp onto T1. Pass: no falling through, no jitter at seams.
+   - **T2 AI:** put a squad on the ground and order it to building positions on T1, T2 and T3 (by the ramp and the core stair). Pass: they reach each tier without walking off or stopping below.
+   - **T4 shade:** set noon and look at the street under T1.
+
+## What to send back
+
+The test hint, a screenshot or two, the RPT lines for `blk48_h` if anything errors, and how T2 and T3 went. "Building positions: 0" means the path network didn't come through, which is the most likely thing to need a second pass.
+
+## UNSURE until it runs
+
+- That the add-on picks up every setting from the script, especially LOD types and named properties.
+- Whether the Paths LOD works as built (links as thin triangles, `in`/`pos` names).
+- Whether 100 t, `damage=no` and `autocenter=0` are the right building values.
+- Whether `House_F` is the right parent class.
+- Roadway faces have no surface material, so they use the default sound and friction.
+- No lower LODs and no textures.
