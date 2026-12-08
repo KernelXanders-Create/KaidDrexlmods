@@ -144,7 +144,7 @@ Shape from K2-41 (HUMAN): a regular street grid of barracks blocks, officers' ho
 
 Note for the fight (MEASURED on the drawing): the windbreaks stand about 100 m outside the town, and the plateau between is open ground.
 
-## 8. Resort town under the mountain (draft, pending Kernel's review)
+## 8. Resort town under the mountain (HUMAN: accepted 8 Dec)
 
 Shape from K2-43 (HUMAN): chalets scattered round a small frozen lake, the lift station on the shore; edge of forest and the lake. Size and landmark from K2-8 (HUMAN). Everything else is an AI draft.
 
