@@ -34,3 +34,15 @@ Centres are design positions. Distances MEASURED, straight line to the Seat at 7
 | The Seat | 7,600 / 1,700 | A shoulder of the south range; the rail pass beside it | GUARD, DOOR | - |
 
 Flags: the south-west 3.75 km square has no district (K3); the rail pass is 1-2 km from the Seat; the Keep hills moved from the draft's middle-east to the north-east.
+
+## Numbers (HUMAN: accepted)
+
+| Measure | Landform C | Tag |
+|---|---|---|
+| Land area | 182 km² (plus 4.7 km² of walkable lake ice; sea 37.5 km²; open river 18.4 km) | MEASURED: cells counted on the concept plan at 15 m; river length along its drawn line |
+| Coast length | 15.8 km | MEASURED: length of the drawn shoreline at plan scale; a real shoreline will be longer |
+| Land under 10° | 84 % | ASSUMED: slope of illustrative heights, not a heightmap; house-rule floor is 75 % |
+| Forest share | 43.9 % of land | MEASURED on the plan; matches Chernarus's 44 % (decision C7) |
+| Start to the Seat | Port landing 10.7 km; west edge 11.1 km; east edge 10.6 km | MEASURED: straight line to the Seat at 7,600 / 1,700 |
+| Port city bench | 45 ha, on the river's delta | ASSUMED: inside K2's 40-50 ha target |
+| Capital bench | 57 ha, on the rockfall dam | ASSUMED: inside K2's 50-60 ha target; the dam's top must hold it (decision C3) |
