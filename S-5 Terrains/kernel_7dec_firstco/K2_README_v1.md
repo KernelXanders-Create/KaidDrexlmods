@@ -1,8 +1,8 @@
 # FIRSTCO_KERNEL_RETURN_K2: cities, towns and villages on landform A
 
-Return for `JOB_K2_CITIES.md`, worked from pack `KERNEL_HANDOFF_FIRSTCO_20261206_v2` (7 Dec). Status of this README: draft, pending Kernel's review.
+Return for `JOB_K2_CITIES.md`, worked from pack `KERNEL_HANDOFF_FIRSTCO_20261206_v2` (7 Dec). Status of this README: HUMAN (Kernel read and accepted it).
 
-Every design choice in this return was made by Kernel one item at a time from two or three options. Where the assistant drafted the detail (names, landmarks, building positions, heights, street angles, ways in), Kernel read and accepted each piece, so everything is HUMAN unless marked AI. Every number carries MEASURED, ASSUMED or UNSURE. City layouts are offered as A / B with no recommendation. The full trail is in `K2_DECISION_LOG_v1.md` (K2-1 to K2-45).
+Every design choice in this return was made by Kernel one item at a time from two or three options. Where the assistant drafted the detail (names, landmarks, building positions, heights, street angles, ways in), Kernel read and accepted each piece, so everything is HUMAN unless marked AI. Every number carries MEASURED, ASSUMED or UNSURE. City layouts are offered as A / B with no recommendation. The full trail is in `K2_DECISION_LOG_v1.md` (K2-1 to K2-46).
 
 ## What is in it
 
