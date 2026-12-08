@@ -41,3 +41,6 @@ Kernel accepted part 4 of page A as drafted.
 
 ## K4-12: Observatory thread tells, six rings of light (HUMAN, option A)
 Options were A six rings of light, B six different things, C both. Kernel chose A. Part 5 drafted.
+
+## K4-13: Observatory far-off behaviour and rings (HUMAN, accepted)
+Kernel accepted part 5 of page A as drafted.

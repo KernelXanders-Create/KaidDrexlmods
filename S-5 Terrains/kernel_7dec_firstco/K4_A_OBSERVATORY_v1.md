@@ -82,7 +82,7 @@ Doors onto the terrace: four into the war room (north, east, south, west), one i
 - **Signs:** each door carries the room's name in Aurebesh with a plain symbol (dish, table, vault, bunk). The dish itself is the landmark outside: the control room is under it.
 - **One level apart:** everything is on the terrace level except the vault, which is one ramp down. No room is more than two doors from the open terrace.
 
-## 5. What it does while players are far away (draft, pending Kernel's review)
+## 5. What it does while players are far away (HUMAN, accepted K4-13)
 
 Direction: six rings of light, one per thread (K4-12, HUMAN). Everything here runs from mission start and is aimed up or away from the approaches, never at a player. The effects of each thread are the design summary's; this part only says where they show. Not built and not tested (as the design summary says of the effects): it needs the mission-kit parts pattern and an engine test.
 
