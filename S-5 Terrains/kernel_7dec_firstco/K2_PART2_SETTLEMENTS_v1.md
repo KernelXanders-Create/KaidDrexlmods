@@ -84,4 +84,4 @@ Pattern (HUMAN, K2-11): even scatter like Chernarus, about every 1-1.5 km along 
 
 Totals (MEASURED from the table): 44 groups.
 
-Open question: house rule 15 (60 % sci-fi by volume) names towns. Whether it applies to hamlets too is UNSURE; as drafted, only the utility posts are sci-fi.
+Open question: the house rule on 60 % sci-fi by volume names towns. Whether it applies to hamlets too is UNSURE; as drafted, only the utility posts are sci-fi.
