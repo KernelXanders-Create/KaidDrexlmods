@@ -55,7 +55,7 @@ These are things inside villages, not sites or objectives. K3 places sites and m
 
 Totals (MEASURED from the table): 400 real, 740 with sheds.
 
-## (c) Farm and hamlet groups (draft, pending Kernel's review)
+## (c) Farm and hamlet groups (HUMAN: accepted 8 Dec)
 
 Pattern (HUMAN, K2-11): even scatter like Chernarus, about every 1-1.5 km along roads across all open land. Kinds and shares are AI drafts. K3 places the actual groups.
 
@@ -84,4 +84,4 @@ Pattern (HUMAN, K2-11): even scatter like Chernarus, about every 1-1.5 km along 
 
 Totals (MEASURED from the table): 44 groups.
 
-Open question: the house rule on 60 % sci-fi by volume names towns. Whether it applies to hamlets too is UNSURE; as drafted, only the utility posts are sci-fi.
+Open question for the owner: the house rule on 60 % sci-fi by volume names towns. Whether it applies to hamlets too is UNSURE; as drafted, only the utility posts are sci-fi. Kernel left this open.
