@@ -44,3 +44,6 @@ Options were A six rings of light, B six different things, C both. Kernel chose 
 
 ## K4-13: Observatory far-off behaviour and rings (HUMAN, accepted)
 Kernel accepted part 5 of page A as drafted.
+
+## K4-14: Observatory, how it differs (HUMAN, option C)
+Options were A one row per past build, B what is new in a few lines, C both plus the nearest overlap. Kernel chose C. Part 6 drafted.

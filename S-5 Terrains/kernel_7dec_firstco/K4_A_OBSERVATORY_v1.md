@@ -109,3 +109,23 @@ Direction: six rings of light, one per thread (K4-12, HUMAN). Everything here ru
 - **Beyond 2 km**: only if lights draw past object distance (UNSURE, the engine test of light draw settles it). If they do not, the count is a within-2 km read only.
 - **Nothing is unlocked.** A dark ring weakens the Seat; every way in is open with all six lit (house rule 8).
 - **The DOOR pad:** the shuttle pad is in the north service yard, under a shield dome (ASSUMED position, AI).
+
+## 6. How it differs from what we have built (draft, pending Kernel's review)
+
+Direction: one row per past build, then the nearest overlap (K4-14, HUMAN). What the past builds were is taken only from the job's one-line descriptions and the design summary; nothing else about them is known here.
+
+| Past build | What it was (job / design summary) | How the Observatory differs |
+|---|---|---|
+| Caldera Yard | A shipyard in a volcanic crater with a foundry inside; "confusing and laggy on its first night" | Not industry and not in a hollow: it stands on top of a peak, open to the sky. No ship, no foundry. Its interior is six named rooms on one level plus one ramp, not a works |
+| Tantiss | A mountain hangar base | See the overlap below |
+| Planetary Cannon gorge | A circular gorge spanned by cannon bridges | No gorge and no bridges: the fight is on a slope and a summit. No single crossing (part 3) |
+| Cauldron Refinery | A stilt refinery in a flooded crater | Dry, high and civilian; nothing on stilts, no water |
+| Moraine Citadel | A citadel dug into a moraine | Built on the ground, not dug in: domes and a palace in the open, the only underground room is the vault |
+| The Crown (named in the design summary only) | Not described in the pack | UNSURE: the pack gives no description, so the difference cannot be checked here. The owner can settle it in one line |
+
+**What none of them had.** A civilian palace taken over, not a military build; domes and a dish as the landmark instead of guns or hulls; two places a kilometre apart, the palace and the summit, joined by a gallery and a cable line; and a thread count readable on the building itself (part 5).
+
+**The nearest overlap: Tantiss.** Both are on a mountain. What keeps them apart, as far as the one-line description allows:
+- Tantiss is a hangar base: its life is aircraft and the inside of the mountain. The Observatory has no hangar; its one air link is an open landing on the summit terrace, and its rooms are under domes on top, not in the rock.
+- Tantiss is a base; the Observatory is a palace and a scientific station that his organisation took. Its look is terraces, a clock tower and domes, not blast doors in a rock face.
+- The risk that remains: "a big build on a mountain at the far end" will be the first thing anyone says. The domes and the palace are the answer; if the owner sees Tantiss in it anyway, that is a reason to weigh the other three candidates more.
