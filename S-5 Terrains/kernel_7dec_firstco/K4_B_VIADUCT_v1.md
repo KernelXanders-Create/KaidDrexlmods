@@ -60,7 +60,7 @@ Direction: walk the train (K4-24, HUMAN). One clean, working CIS facility: the r
 | Room | Where | Size | What is in it |
 |---|---|---|---|
 | The rock hall | Behind the portal | 300 x 60 m, 40 m high (about 18,000 m²) | Two tracks: the black train on the west track, the east track empty; platforms 8 m wide along both sides of the train; crane rails in the roof; the three vent shafts land on a roof gallery |
-| The control gallery | Along the hall's west wall, 20 m up | 200 x 8 m (about 1,600 m²), railed, glazed toward the train | Dock consoles, the clamp controls, a long view down onto the train's roof; stairs down to the platform at both ends and the middle; the service tunnel (way 3) arrives at its south end |
+| The control gallery | Along the hall's west wall, 20 m up | 200 x 8 m (about 1,600 m²), railed, glazed toward the train | Dock consoles, the clamp controls, a long view down onto the train's roof; stairs down to the platform at both ends and the middle; the service tunnel (way 3) arrives on the west platform below its south end |
 | The train, six cars | Docked on the west track, front car toward the portal | Each car 40 m long, about 4.5 m wide inside (about 180 m² each) | See below |
 | Casemates | In the fortress's base, by the lower doors (way 2) | Three rooms about 20 x 12 m | Guard posts; stairs up to the portal floor |
 
