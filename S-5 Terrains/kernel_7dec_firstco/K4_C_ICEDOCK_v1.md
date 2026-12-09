@@ -115,7 +115,7 @@ Direction: six lamps on the roof ribs (K4-40, HUMAN). Everything here runs from 
 - **Beyond 2 km** only if lights draw past object distance (UNSURE, the engine test of light draw settles it).
 - **Nothing is unlocked.** A dark lamp weakens the Seat; every way in is open with all six lit.
 
-## 6. How it differs from what we have built (draft, pending Kernel's review)
+## 6. How it differs from what we have built (HUMAN, accepted K4-43)
 
 Direction: one row per past build, then the nearest overlap (K4-42, HUMAN). What the past builds were is taken only from the job's one-line descriptions and the design summary; nothing else about them is known here.
 

@@ -131,3 +131,6 @@ Kernel accepted part 5 of page C as drafted, including the shuttle pad on the ap
 
 ## K4-42: Ice Dock, how it differs (HUMAN, option C)
 Options were A one row per past build, B what is new in a few lines, C both plus the nearest overlap (the Caldera Yard). Kernel chose C. Part 6 drafted.
+
+## K4-43: Ice Dock, how it differs (HUMAN, accepted)
+Kernel accepted part 6 of page C as drafted.
