@@ -179,3 +179,6 @@ Kernel accepted "How it differs" as drafted, including the note on the Observato
 
 ## K4-58: Spire risks, the job's four only (HUMAN, option A)
 Options were A the job's four risks, B the four plus this build's own, C B sorted by what settles each. Kernel chose A. Part 7 drafted.
+
+## K4-59: Spire part 7 accepted; page D complete (HUMAN)
+Kernel accepted "Honest risks" as drafted. All four candidate pages are now complete.

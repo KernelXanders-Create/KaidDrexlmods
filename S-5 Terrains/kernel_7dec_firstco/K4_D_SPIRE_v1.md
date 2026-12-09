@@ -1,5 +1,7 @@
 # K4 candidate D: the Spire
 
+Status: page complete, all seven parts HUMAN (accepted K4-47, K4-49, K4-51, K4-53, K4-55, K4-57, K4-59). Detail drafted by AI.
+
 Added by Kernel's choice (K4-1, K4-2, HUMAN): one colossal transmitter needle on the summit, the master mast of his private net, held by a ring of cable anchors; a hall at its base and an archive vault in the rock; the six threads as tiers of lights up the needle. Direction D3, the needle with a crown ring (K4-46, HUMAN). Story fact: the Warlord is not here; the Seat is his organisation's seat on this world, and inside it is the proof of where he is. All sizes are ASSUMED design unless marked; ground heights are from the K1 landform A plan, which is illustrative, not a heightmap.
 
 ## 1. Massing (HUMAN, accepted K4-47)
@@ -147,7 +149,7 @@ Direction: one row per past build, then the nearest overlap (K4-56, HUMAN). What
 - **What keeps them apart:** the Observatory is spread out, a palace and three domes in two places a kilometre apart, fought across slopes and terraces; the Spire is one object in one place, fought round a single drum, with its height as the whole idea. The Observatory reads as a palace taken over; the Spire reads as a machine.
 - **What remains:** both end with "a signal record proves where he is". If the owner wants the four candidates to tell four different stories, these two are the closest pair; that is for the owner to weigh, and no page can change it.
 
-## 7. Honest risks (draft, pending Kernel's review)
+## 7. Honest risks (HUMAN, accepted K4-59)
 
 Direction: the job's four risks only (K4-58, HUMAN), each with what causes it here and what the design already does about it.
 
