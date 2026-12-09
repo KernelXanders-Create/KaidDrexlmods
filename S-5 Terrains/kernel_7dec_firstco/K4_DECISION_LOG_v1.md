@@ -149,3 +149,6 @@ Kernel accepted part 1 of page D and `K4_D_SPIRE_MASSING_v1.png` as drafted.
 
 ## K4-48: Spire views, from below and from the crown (HUMAN, option C)
 Options were A the needle from everywhere, B lights first, C two views (from below, and from the crown ring). Kernel chose C. Part 2 drafted.
+
+## K4-49: Spire part 2 accepted (HUMAN)
+Kernel accepted "What a player sees" (from below and from the crown) as drafted.

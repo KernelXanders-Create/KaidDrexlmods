@@ -22,7 +22,7 @@ At true scale: the base hall's door is 18 m wide and 8 m high, against a 9 m tru
 
 A note on the anchors: on the K1 heights the ring sits only 42-51 m below the summit (MEASURED), on the rounded top of the mountain; a real heightmap may put them on steeper ground.
 
-## 2. What a player sees (draft, pending Kernel's review)
+## 2. What a player sees (HUMAN, accepted K4-49)
 
 Direction: two views, from below and from the crown ring (K4-48, HUMAN). Limits from the pack: built objects draw to 2 km, the mountain (ground) to 5 km. Angles and distances are MEASURED from the K1 plan heights (illustrative) with a 1.8 m eye, against the needle top (1,224 m), the crown (1,094 m) and the summit (944 m); what they show is ASSUMED until a heightmap exists.
 
