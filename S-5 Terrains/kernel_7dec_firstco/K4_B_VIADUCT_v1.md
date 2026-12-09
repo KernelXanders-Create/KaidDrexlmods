@@ -142,3 +142,17 @@ Direction: one row per past build, then the nearest overlaps (K4-28, HUMAN). Wha
 - Those trains were wrecks. This one is whole, clean and working (house rule 17), docked in a lit hall, his travelling headquarters, not cover in a field.
 - It is one train, and it is the capstone: its command car holds the proof.
 - What remains: "hover trains again, so soon after Suddra" is the honest risk. If the owner feels it is too close, that is a reason against this candidate, not something a page can fix.
+
+## 7. Honest risks (draft, pending Kernel's review)
+
+Direction: the job's four risks only (K4-30, HUMAN), each with what causes it here and what the design already does about it. The rail-grade flag in part 1 stands; it is not repeated here.
+
+**Frame rate.** The hall is one big room with a six-car train in it, every car with a full interior, plus cranes, lit windows and the train's lamps; the viaduct's 12 two-tier arches are large objects but few. Object counts are UNSURE until pieces are picked. What the design does: the train's interior is the only fine-detailed space; the hall around it is plain rock with platforms. Settled by a prototype of the hall with the train in it, measured on a full server.
+
+**Players getting lost.** Low inside: the hall is one straight room and every car is a straight corridor with numbered doors (part 4). The real risk is outside, between the four ways in: the casemate paths, the tunnel and the shafts are far apart, and a squad that comes down a shaft lands on a roof gallery 40 m up. What the design does: every way in is signed from the platform, and the train is in view from all of them.
+
+**A lane by nature.** This is the candidate's main risk, twice over:
+- The viaduct is a 610 m straight deck with drops on both sides. What the design does: nobody has to cross it; the casemate paths, the tunnel and the shafts reach the fortress and the hall without it (part 3).
+- The train is a line of six corridors. What the design does: boarding at both ends, breachable side doors on every car and roof hatches on three cars, so the command car is never more than three cars from a way in (part 4). It is still a close, linear fight; that is what was chosen.
+
+**Pieces we may not have.** None is checked against the modset: an armoured hover train of six cars with full interiors (the biggest unknown), two-tier stone arches at 150 m, a fortress face for a rock wall, a see-through shield, roof cranes, clean CIS interior pieces with railings. Suddra's Sun-2 used hover trains, so some train pieces may exist, but as wrecks (UNSURE whether whole cars and their interiors are in the modset). Any missing piece becomes new build work on top of the centrepiece.
