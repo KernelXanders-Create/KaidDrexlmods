@@ -125,3 +125,6 @@ Kernel accepted part 4 of page C as drafted. With it, one line of part 3 was cor
 
 ## K4-40: Ice Dock thread tells, six lamps on the roof ribs (HUMAN, option B)
 Options were A six welding stations along the hull, B six lamps on the roof ribs, C the ship's own lights. Kernel chose B. Part 5 drafted.
+
+## K4-41: Ice Dock far-off behaviour and lamps (HUMAN, accepted)
+Kernel accepted part 5 of page C as drafted, including the shuttle pad on the apron under a shield dome (AI position).

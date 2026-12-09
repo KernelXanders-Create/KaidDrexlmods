@@ -87,7 +87,7 @@ Direction: gallery, then bridge (K4-38, HUMAN). One clean, working CIS facility:
 - **Signs.** The yard office, the parts store and the stairs are named in Aurebesh with plain symbols (log, crate, stair) on the lower deck.
 - **Two levels only** besides the bridge: the lower deck and the hull's back (the upper walk is the same level as the hull's back). Nothing is underground.
 
-## 5. What it does while players are far away (draft, pending Kernel's review)
+## 5. What it does while players are far away (HUMAN, accepted K4-41)
 
 Direction: six lamps on the roof ribs (K4-40, HUMAN). Everything here runs from mission start and is aimed down into the dock or up, never out at a player. The effects of each thread are the design summary's; this part only says where they show. Not built and not tested: it needs the mission-kit parts pattern and an engine test.
 
