@@ -21,7 +21,7 @@ At true scale: the keel is 10 m above the ice, a boarding ramp comes down to the
 
 A note on size: the pack calls the ship a capital ship. At 375 m it is a frigate-to-cruiser size, chosen to fit the short bowl (AI); a full capital ship would need a far longer dock.
 
-## 2. What a player sees (draft, pending Kernel's review)
+## 2. What a player sees (HUMAN, accepted K4-35)
 
 Direction: both the east approach and the view from the rim (K4-34, HUMAN). Limits from the pack: built objects draw to 2 km, the mountain to 5 km. Angles are MEASURED from the K1 plan heights (illustrative) with a 1.8 m eye, against the designed ice (700 m), hull top (770 m) and roof crown (810 m); what they show is ASSUMED until a heightmap exists.
 

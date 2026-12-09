@@ -107,3 +107,6 @@ Kernel accepted part 1 of page C and `K4_C_ICEDOCK_MASSING_v1.png` as drafted, i
 
 ## K4-34: Ice Dock views, east approach and the rim (HUMAN, option C)
 Options were A east approach first, B hidden until the rim, C both. Kernel chose C. Part 2 drafted. Measured while drafting: the mouth faces east and the map edge is only 550 m beyond it, so no view inside the map looks straight into the mouth from further than about 0.8 km.
+
+## K4-35: Ice Dock, what a player sees (HUMAN, accepted)
+Kernel accepted part 2 of page C as drafted.
