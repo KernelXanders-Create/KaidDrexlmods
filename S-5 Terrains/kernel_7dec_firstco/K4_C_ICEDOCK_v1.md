@@ -135,3 +135,17 @@ Direction: one row per past build, then the nearest overlap (K4-42, HUMAN). What
 - **One ship in one room.** Its interior is two rooms (the yard office and the bridge) joined by three numbered gantries in plain view (part 4), written to answer "confusing". Its lag risk is part 7's.
 - **The link is on purpose.** The build log names the Caldera Yard: this is where those hulls went. The overlap becomes the story, not a repeat.
 - **What remains:** "another shipyard" will be the first thing said, and the pack itself names this risk. Whether ice, one ship and the Thirra link are enough is for the owner to judge.
+
+## 7. Honest risks (draft, pending Kernel's review)
+
+Direction: the job's four risks only (K4-44, HUMAN), each with what causes it here and what the design already does about it.
+
+**Frame rate.** The pack's own warning: the Caldera Yard was "laggy on its first night". Here a 375 m hull, a roof of 13 ribs spanning 300 m, cranes, welding flares, steam and six great lamps share one bowl, all inside one 2 km draw circle with the summit. Object counts are UNSURE until pieces are picked. What the design does: one ship and one roof, not a yard of many; the interior is two rooms and a gallery, not a works. Settled by a prototype of the dock with its lights and effects on, measured on a full server before anything else is built.
+
+**Players getting lost.** Low: the dock is one volume seen across from anywhere, the bridge tower is the landmark inside, and the gantries are numbered (part 4). The remaining risk is the two gallery levels: a squad that lands on the lower deck must find a stair tower to reach the gantries. What the design does: three lit stair towers along the deck, signed, and the gantries visible overhead.
+
+**A lane by nature.** Two places:
+- **The gantries.** Each is a 155 m level walkway from the wall to the hull: three lanes. What the design does: there are three, and the ice and the boarding ramps between the cradle blocks are a second way onto the ship (part 3), so nobody has to cross a gantry.
+- **The open ice of the mouth.** A 500 m wide front under the hull and the gallery: open, not narrow. What the design does: the two wall ramps reach the dock without crossing it (part 3).
+
+**Pieces we may not have.** None is checked against the modset: a 375 m hull in good order with a bridge tower (the biggest unknown: the library lists crashed-ship comps, Providence and Munificent wrecks, which are wrecks, not a clean hull in a cradle), a ribbed roof of 300 m span, cradle blocks, gantries, cranes, a shield dome, a clean CIS bridge interior with railings. The house rule on crashed-ship comps ("a main draw only with a written story reason") is for wrecks; whether a whole hull can be built from them, or must be new, is UNSURE. Any missing piece becomes new build work on top of the centrepiece.

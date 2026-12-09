@@ -134,3 +134,6 @@ Options were A one row per past build, B what is new in a few lines, C both plus
 
 ## K4-43: Ice Dock, how it differs (HUMAN, accepted)
 Kernel accepted part 6 of page C as drafted.
+
+## K4-44: Ice Dock risks, the job's four only (HUMAN, option A)
+Options were A the four named risks only, B the four plus this build's own, C as B sorted by what settles each. Kernel chose A. Part 7 drafted.
