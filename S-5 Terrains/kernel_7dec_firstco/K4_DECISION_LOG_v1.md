@@ -110,3 +110,6 @@ Options were A east approach first, B hidden until the rim, C both. Kernel chose
 
 ## K4-35: Ice Dock, what a player sees (HUMAN, accepted)
 Kernel accepted part 2 of page C as drafted.
+
+## K4-36: Ice Dock ways in, mouth, walls and air (HUMAN, option B)
+Options were A mouth, walls and rim (with back-wall towers and a tunnel), B mouth, walls and air, C onto the roof. Kernel chose B. Part 3 drafted.

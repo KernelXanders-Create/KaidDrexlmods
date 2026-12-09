@@ -40,3 +40,21 @@ Direction: both the east approach and the view from the rim (K4-34, HUMAN). Limi
 **From the north and the summit side** (SB, the north col, and the summit). The cirque is cut into the slope below the old ground, so the dock does not show at all until the edge: from SB (2.1 km) the roof crown is only 3.8° up and behind the shoulder (MEASURED), and from the summit the back wall's top hides it. What shows is the glow and the steam rising over the cirque's west and north edges.
 
 **At the rim** (the back wall's top, 883 m, 480 m east of the summit). The ground stops at a cut wall 183 m high. Below, the roof crown is 73 m down and 7° below the eye (MEASURED); between its ribs the hull lies lengthwise, bow away toward the mouth and the open country beyond, with the gallery along the left (north) wall. From the Seat AA Crown (SD, 1.2 km) the same view is from the north-east, the roof's ribs seen side-on 7.5° up.
+
+## 3. Ways in (draft, pending Kernel's review)
+
+Direction: mouth, walls and air (K4-36, HUMAN). Every way is open from mission start (house rule 8); nothing unlocks another. Heights and distances are MEASURED on the K1 plan (illustrative) or the sketch; the routes are ASSUMED design.
+
+| Way | From | To | Length and climb | Who | Why it is not a single choke |
+|---|---|---|---|---|---|
+| 1. The apron road and the mouth | The east road near SC | The cirque's mouth, then the open ice in front of the bow | Apron road about 800 m (massing); the mouth is 500 m wide | Foot, trucks, armour | A 500 m wide open front, not a gate: a force can come in anywhere across it, along either wall or straight at the bow |
+| 2. The north wall ramp | The north slope, reached from SD and the north col side | The dock gallery on the north wall (720 m) | Cut along the wall from the lip at about 751 m: 31 m down, about 310 m at 10 % | Foot, light vehicles | Lands on the gallery, above the ice and level with the gantries to the hull; reached without passing the mouth |
+| 3. The south wall ramp | The south slope, reached from SC (650 m away) | The ice beside the cradle (700 m) | Cut along the wall from the lip at about 749 m: 49 m down, about 490 m at 10 % | Foot, trucks | Lands on the ice at the hull's south side, opposite the gallery; reached without passing the mouth |
+| 4. Air | Anywhere | The open ice inside the mouth, east of the bow, and the apron outside it | About 140 x 500 m of ice inside the mouth, plus the apron | Gunships | Always a landing zone; the Seat AA Crown (SD), 1.2 km north, makes it costly, not shut. The roof covers the rest of the ice, so there is no landing over the hull |
+
+How they relate:
+- **Three sides.** The mouth faces east; the ramps come in from the north and the south; air comes in front of the bow. A force from the west or the summit goes round to a ramp; it never has to cross the open ice of the mouth.
+- **The open ice is the risk, not a choke.** Way 1 and way 4 cross open ice under the hull's guns and the gallery. Ways 2 and 3 do not.
+- **Onto the ship.** From the gallery the three gantries reach across to the hull (part 4 says where they land); from the ice, the boarding ramps come down between the cradle blocks.
+- **Gates.** GUARD's effect from the design summary ("the lower gate stands open") falls on a gate across the south wall ramp's foot: shut, a squad needs a breaching charge; with GUARD done it stands open. Way 3 is usable either way.
+- **Change to the massing:** the two wall ramps are not drawn on `K4_C_ICEDOCK_MASSING_v1.png` (AI additions for this part).
