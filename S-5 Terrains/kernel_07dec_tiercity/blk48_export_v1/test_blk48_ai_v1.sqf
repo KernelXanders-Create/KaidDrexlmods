@@ -9,7 +9,8 @@
   The soldiers are deleted at the end. Watch them from Zeus or the camera if you like.
 */
 [] spawn {
-    private _b = (nearestObjects [player, ["Kernel_Streets_BLK48_Base"], 300]) param [0, objNull];
+    // match by class name, so it works with the first pack (H only, no base class) and the ten-block one
+    private _b = ((nearestObjects [player, ["House_F"], 300]) select { (toLower typeOf _x) find "kernel_streets_blk48" == 0 }) param [0, objNull];
     if (isNull _b) exitWith { hint "AI test: no BLK48 block within 300 m of you"; };
     private _all = _b buildingPos -1;
     if (_all isEqualTo []) exitWith { hint format ["AI test: %1 has no building positions", typeOf _b]; };
