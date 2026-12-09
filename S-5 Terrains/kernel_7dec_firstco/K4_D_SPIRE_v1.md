@@ -126,3 +126,23 @@ Direction: the six light tiers, plainly (K4-54, HUMAN). The detail is AI; nothin
 - From the crown deck, tiers 1 and 2 are below the player and 3 to 6 above.
 - Whether the tiers show beyond 2 km is UNSURE: the engine test settles it, together with whether the needle itself draws that far.
 - A dark tier weakens the Seat and never unlocks anything; all four ways in are open with six tiers lit.
+
+## 6. How it differs from what we have built (draft, pending Kernel's review)
+
+Direction: one row per past build, then the nearest overlap (K4-56, HUMAN). What the past builds were is taken only from the job's one-line descriptions and the design summary; nothing else about them is known here.
+
+| Past build | What it was (job / design summary) | How the Spire differs |
+|---|---|---|
+| Caldera Yard | A shipyard in a volcanic crater with a foundry inside; "confusing and laggy on its first night" | Not a hollow and not a works: one needle on an open summit. Its interior is three ring rooms round one axis |
+| Tantiss | A mountain hangar base | It stands on top of the mountain, not inside it; no hangar, nothing flies from it. Only the vault is in the rock |
+| Planetary Cannon gorge | A circular gorge spanned by cannon bridges | No gorge, no bridges, no guns as the landmark; its cables cross the sky, not a gap players must cross |
+| Cauldron Refinery | A stilt refinery in a flooded crater | Dry and high; one shaft held by cables, not a platform on legs |
+| Moraine Citadel | A citadel dug into a moraine | Built upward, not dug in |
+| The Crown (named in the design summary only) | Not described in the pack | UNSURE: the pack gives no description, so the difference cannot be checked here. The owner can settle it in one line |
+
+**What none of them had.** A single tower as the centrepiece, the tallest thing on any of our maps; a second fight level 150 m in the air (the crown, never required); and the end of the map's mast net (the VOICE line) made into the final build.
+
+**The nearest overlap is a sibling, not a past build: page A, the Observatory.** The owner will see the four pages side by side, so this is said plainly.
+- **What they share:** the same summit; a thread count as rings of light; a signal story (the dish's transmission record on page A, the relay archive here); and the same three roads plus air (part 3 was chosen to match).
+- **What keeps them apart:** the Observatory is spread out, a palace and three domes in two places a kilometre apart, fought across slopes and terraces; the Spire is one object in one place, fought round a single drum, with its height as the whole idea. The Observatory reads as a palace taken over; the Spire reads as a machine.
+- **What remains:** both end with "a signal record proves where he is". If the owner wants the four candidates to tell four different stories, these two are the closest pair; that is for the owner to weigh, and no page can change it.

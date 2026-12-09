@@ -170,3 +170,6 @@ Options were A the six tiers plainly, B tiers ordered by likely finish (rejected
 
 ## K4-55: Spire part 5 accepted (HUMAN)
 Kernel accepted part 5 as drafted, with the two additions (his quarters off the hall's west side; the shuttle pad on the east road bench).
+
+## K4-56: Spire, how it differs (HUMAN, option C)
+Options were A one row per past build, B what is new, C both plus the nearest overlap (the Observatory, page A). Kernel chose C. Part 6 drafted.
