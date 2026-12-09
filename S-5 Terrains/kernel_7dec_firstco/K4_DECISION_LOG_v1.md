@@ -182,3 +182,6 @@ Options were A the job's four risks, B the four plus this build's own, C B sorte
 
 ## K4-59: Spire part 7 accepted; page D complete (HUMAN)
 Kernel accepted "Honest risks" as drafted. All four candidate pages are now complete.
+
+## K4-60: README accepted (HUMAN)
+Kernel accepted `K4_README_v1.md` as drafted (layout A, same as K1-K3). The return zip is built from it.

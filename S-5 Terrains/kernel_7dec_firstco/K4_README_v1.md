@@ -1,8 +1,8 @@
 # FIRSTCO_KERNEL_RETURN_K4: centrepiece candidates for the Seat
 
-Return for `JOB_K4_CENTREPIECES.md`, worked from pack `KERNEL_HANDOFF_FIRSTCO_20261206_v2` (7 Dec). Status of this README: draft, pending Kernel's review.
+Return for `JOB_K4_CENTREPIECES.md`, worked from pack `KERNEL_HANDOFF_FIRSTCO_20261206_v2` (7 Dec). Status of this README: HUMAN (Kernel read and accepted it, K4-60).
 
-Four candidate pages, given to the owner **unranked**, in the order A to D only because that is the order the pack named them (D was added in K4). Every design choice was made by Kernel one item at a time from two or three options; the assistant drafted the detail and Kernel accepted each page part by part, seven parts per page. So every page is drafted by AI and accepted by HUMAN, and each page says so. Every number carries MEASURED, ASSUMED or UNSURE. The full trail is in `K4_DECISION_LOG_v1.md` (K4-1 to K4-59).
+Four candidate pages, given to the owner **unranked**, in the order A to D only because that is the order the pack named them (D was added in K4). Every design choice was made by Kernel one item at a time from two or three options; the assistant drafted the detail and Kernel accepted each page part by part, seven parts per page. So every page is drafted by AI and accepted by HUMAN, and each page says so. Every number carries MEASURED, ASSUMED or UNSURE. The full trail is in `K4_DECISION_LOG_v1.md` (K4-1 to K4-60).
 
 Binding story fact on all four: the Warlord is not on this world; the Seat is his organisation's seat here, and inside it is the proof of where he is.
 
