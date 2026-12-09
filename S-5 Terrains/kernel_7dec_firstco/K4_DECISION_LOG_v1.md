@@ -62,3 +62,6 @@ Options were B1 south approach on the K1 spur, B2 a horseshoe round the west, B3
 
 ## K4-19: Viaduct massing (HUMAN, accepted)
 Kernel approved part 1 of page B and `K4_B_VIADUCT_MASSING_v1.png` as drafted, including the designed gorge (sizes ASSUMED, drafted by AI).
+
+## K4-20: Viaduct reveal, viaduct first (HUMAN, option A)
+Options were A viaduct first, B the gorge hides it, C one view per approach. Kernel chose A. Part 2 drafted.

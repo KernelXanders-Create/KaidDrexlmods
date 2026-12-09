@@ -20,3 +20,15 @@ Overall: about 1,000 m end to end from the south rim to the back of the hall. Th
 Gate at true scale: each portal mouth is 24 m wide and 26 m high, against a 6 m train car, a 1.8 m trooper and a 9 m truck.
 
 Flag carried to part 7: on the K1 heights the line still climbs about 60 m in its last 900 m to the rim (about 7 %, MEASURED), and the K1 spur as a whole is about 12 %. Rail needs far less; the heightmap must give it a rail grade.
+
+## 2. What a player sees (draft, pending Kernel's review)
+
+Direction: viaduct first (K4-20, HUMAN). Distances are from the portal unless said. Limits from the pack: built objects draw to 2 km, the mountain to 5 km. Angles are MEASURED from the K1 plan heights (illustrative) with a 1.8 m eye, against the designed deck (480 m), gorge floor (330 m) and tower tops (570 m); what they show is ASSUMED until a heightmap exists.
+
+**From 3 km** (up the mines valley by the Rudnek Mine, 217 m). Nothing built is drawn: the viaduct's middle is 2.7 km off (MEASURED). The mountain stands 8.6° up at 4.8 km, dark forest ring and grey cone, with the valley leading straight at it. If lights draw past object distance, the portal's two tower lamps show as a pair of white points low on the mountain's flank, below the forest line (UNSURE: the engine test of light draw settles it).
+
+**From about 2 km: side-on** (the river road at the west end of the Dam, 325 m). The viaduct's middle is 1.72 km away, inside the object limit, and it is seen side-on across the frozen reservoir and up the gorge's mouth (MEASURED). The whole height shows: the stream at eye level (0.1°), the two tiers of 12 arches, the deck 5.1° up, and at its right-hand end the portal's towers 7.4° up against the dark north wall. The mountain is 10.1° up behind it. This is the picture of the candidate: arches across a gorge, ending in a lit fortress in the rock.
+
+**From 1 km: head-on** (on the line itself, coming north to the south rim, 451 m). The viaduct runs straight away from the player: the deck is a level road 450 m long ahead, 3.4° up, with the gorge floor dropping out of sight 15° below on either side (MEASURED). At its end the two portal mouths are lit, 8.6° up to the tower tops, and the running lamps of the black train show inside the west mouth. From the mines road (1.15 km, 423 m) the same view is half side-on.
+
+**At the gate** (the north end of the deck). The fortress fills the view: 160 m wide and 70 m high, cut into the dark rock wall, the two 90 m towers framing it and the rock rising another 120 m above to the rim. The two mouths are 24 m wide and 26 m high; through the west one the train's armoured front car stands lit in the hall, through the east one the empty track runs on into the dark. His banner hangs between the towers; the annex kit's black mast and red light stand on the east tower.
