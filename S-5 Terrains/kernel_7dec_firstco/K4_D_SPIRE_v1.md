@@ -97,7 +97,7 @@ Direction: hall and vault, with the crown as a bonus (K4-52, HUMAN). Sizes are A
 - The vault is one flight-and-landing down a single descent, one room, no side passages.
 - The lift doors say "crown" plainly, so nobody rides up by mistake.
 
-## 5. What it does while players are far away (draft, pending Kernel's review)
+## 5. What it does while players are far away (HUMAN, accepted K4-55)
 
 Direction: the six light tiers, plainly (K4-54, HUMAN). The detail is AI; nothing here is built or tested. The thread effects are the design summary's reward ledger, unchanged.
 
