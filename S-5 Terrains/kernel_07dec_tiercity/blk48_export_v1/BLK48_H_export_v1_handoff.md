@@ -71,3 +71,36 @@ What it took:
 - **Not yet tried:** binarized packing with the right prefix.
 
 Tests T2 (AI), T3 (players and vehicles) and T4 (shade): to run.
+
+## Kernel's tests on H, 9 Dec
+
+- T3 players: deck and ramp walk fine.
+- Vehicles: every vehicle Kernel tried was too big to get up the ramp (6 m wide, two 24 m flights at 1:3, a landing halfway at +8 m). They drive fine on the deck when placed there. OPEN: should the ramps take vehicles? If yes: wider, a straight run, gentler, or a vehicle lift; to decide.
+- T2 AI and T4 shade: not reported yet.
+
+## All ten blocks (9 Dec)
+
+The other nine blocks are prepared the same way as H. They're exported by one generic script.
+
+| File | What it is |
+|---|---|
+| `BLK48_<letter>_<name>_export_v1.blend` (x10) | export-ready models, from `prepare_blk48_export_v1.py <variant>` |
+| `a3ob_setup_and_export_v3.py` | replaces v2: works on any of the ten (names the P3D from the file name) and from the command line |
+| `export_all_blk48_v1.bat` | exports all ten in one go: Blender 4.5 in the background, log in `export_log_v1.txt` |
+| `kernel_streets/config.cpp` | now ten classes, `Kernel_Streets_BLK48_A` to `_J`, sharing a hidden base class |
+| `test_blk48_all_v1.sqf` | places all ten in a row on VR (from 2600, 2500, 90 m apart) and reports each block's height and building positions against the expected count |
+
+Expected building positions:
+
+| Block | A | B | C | D | E | F | G | H | I | J |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Positions | 23 | 37 | 21 | 16 | 36 | 12 | 20 | 17 | 22 | 24 |
+
+Steps:
+1. **Export.** Double-click `export_all_blk48_v1.bat`. It looks for Blender at `C:\Program Files\Blender Foundation\Blender 4.5\blender.exe`; edit the file if yours is elsewhere. Check that it prints ten "A3OB export" lines and that `kernel_streets\data` holds `blk48_a.p3d` to `blk48_j.p3d`. If the batch has trouble, open each `.blend` in Blender 4.5 and run `a3ob_setup_and_export_v3.py` from the Scripting tab instead.
+2. **Pack.** Same Addon Builder settings as before:
+   - prefix `kernel_streets`
+   - Binarize off
+   - copy list plus `;*.p3d;*.cpp`
+   - pack into the cleared `@kernel_streets\addons`
+3. **Check.** Restart Arma and paste `test_blk48_all_v1.sqf` into the Debug Console on VR.
