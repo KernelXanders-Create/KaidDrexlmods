@@ -104,3 +104,6 @@ Options were C1 north face (bow north-west toward the north col), C2 east cirque
 
 ## K4-33: Ice Dock massing (HUMAN, accepted)
 Kernel accepted part 1 of page C and `K4_C_ICEDOCK_MASSING_v1.png` as drafted, including the 375 m hull (smaller than a true capital ship, AI choice to fit the bowl).
+
+## K4-34: Ice Dock views, east approach and the rim (HUMAN, option C)
+Options were A east approach first, B hidden until the rim, C both. Kernel chose C. Part 2 drafted. Measured while drafting: the mouth faces east and the map edge is only 550 m beyond it, so no view inside the map looks straight into the mouth from further than about 0.8 km.

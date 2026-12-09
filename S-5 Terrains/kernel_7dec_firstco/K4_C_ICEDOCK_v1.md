@@ -20,3 +20,23 @@ Overall: about 650 x 500 m. The roof stands only about 110 m above the ice and t
 At true scale: the keel is 10 m above the ice, a boarding ramp comes down to the ice between the cradle blocks, against a 1.8 m trooper and a 9 m truck.
 
 A note on size: the pack calls the ship a capital ship. At 375 m it is a frigate-to-cruiser size, chosen to fit the short bowl (AI); a full capital ship would need a far longer dock.
+
+## 2. What a player sees (draft, pending Kernel's review)
+
+Direction: both the east approach and the view from the rim (K4-34, HUMAN). Limits from the pack: built objects draw to 2 km, the mountain to 5 km. Angles are MEASURED from the K1 plan heights (illustrative) with a 1.8 m eye, against the designed ice (700 m), hull top (770 m) and roof crown (810 m); what they show is ASSUMED until a heightmap exists.
+
+**An honest limit first.** The mouth faces east, and the map edge is only 550 m beyond it (MEASURED). No point inside the map looks straight into the dock from further than about 0.8 km; every longer view is from the side or from above. The full picture of the hull in its mouth is therefore a close view.
+
+### From the east road (the picture)
+
+**From 3 km** (the mines valley by the Upper Adit, 443 m). Nothing built is drawn: the roof is 3.0 km off. The mountain stands 8.9° up at 3.2 km. If lights draw past object distance, welding flashes and a warm glow show low on the mountain's east shoulder (UNSURE: the engine test of light draw settles it).
+
+**From 1 km** (the East Road Gate, SC, 664 m). The dock is 0.9 km off, inside the object limit, seen from the south-east, not through the mouth. The roof ribs rise over the cirque's south lip, the crown 8.9° up against the mountain (MEASURED); the lip, at 697-750 m, hides the ice and the cradle and shows the hull's back only in part (ASSUMED). Steam from the vents along the hull rises through the ribs. The apron road climbs ahead toward the mouth.
+
+**At the gate** (on the apron, 100 m out from the mouth, 675 m). The dock opens straight ahead: the bow 240 m away pointing at the player, the 70 m beam and 60 m side filling the mouth, the roof ribs 38° up overhead (MEASURED), the dock gallery and its three gantries along the right-hand (north) wall, welding light flickering along the hull, and at the far end the cut back wall rising to 880 m. His banner hangs from the bridge tower; the annex kit's black mast and red light stand on the north wall above the gallery.
+
+### From over the mountain (the rim)
+
+**From the north and the summit side** (SB, the north col, and the summit). The cirque is cut into the slope below the old ground, so the dock does not show at all until the edge: from SB (2.1 km) the roof crown is only 3.8° up and behind the shoulder (MEASURED), and from the summit the back wall's top hides it. What shows is the glow and the steam rising over the cirque's west and north edges.
+
+**At the rim** (the back wall's top, 883 m, 480 m east of the summit). The ground stops at a cut wall 183 m high. Below, the roof crown is 73 m down and 7° below the eye (MEASURED); between its ribs the hull lies lengthwise, bow away toward the mouth and the open country beyond, with the gallery along the left (north) wall. From the Seat AA Crown (SD, 1.2 km) the same view is from the north-east, the roof's ribs seen side-on 7.5° up.
