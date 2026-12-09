@@ -164,3 +164,6 @@ Options were A hall and vault, B the vault only, C hall and vault with a crown r
 
 ## K4-53: Spire part 4 accepted (HUMAN)
 Kernel accepted "The capstone interior" as drafted.
+
+## K4-54: Spire thread tells, the six tiers plainly (HUMAN, option A)
+Options were A the six tiers plainly, B tiers ordered by likely finish (rejected risk: hints at a sequence), C tiers plus one ground change each. Kernel chose A. Part 5 drafted; the tier-to-thread order is AI and arbitrary.

@@ -96,3 +96,33 @@ Direction: hall and vault, with the crown as a bonus (K4-52, HUMAN). Sizes are A
 - Red light strips run in the floor from each door to the master console; white strips run from the console to the vault descent.
 - The vault is one flight-and-landing down a single descent, one room, no side passages.
 - The lift doors say "crown" plainly, so nobody rides up by mistake.
+
+## 5. What it does while players are far away (draft, pending Kernel's review)
+
+Direction: the six light tiers, plainly (K4-54, HUMAN). The detail is AI; nothing here is built or tested. The thread effects are the design summary's reward ledger, unchanged.
+
+**What it does all the time** (everything aimed up, never at the approaches):
+- The six red tiers pulse slowly together round the needle.
+- Four searchlights on the crown's outer deck sweep the sky, never the ground.
+- The lifts run up and down the core; their cars show as moving lights in slots up the shaft (ASSUMED that a lit lift can be seen from outside).
+
+**The six tiers, bottom to top.** When a thread is done, its tier goes dark and the reward ledger's effect applies. The order is arbitrary (AI): any thread can be done first, and no tier waits for another.
+
+| Tier | Height | Thread | The ledger's effect, as it falls on the Spire |
+|---|---|---|---|
+| 1 | 60 m | GUARD | Commandos halved; the terrace gate on the resort road stands open (part 3) |
+| 2 | 100 m | HOST | The reserve racks stay dark; infantry down by 60 |
+| 3 | 190 m | VOICE | The searchlights on the crown stop sweeping |
+| 4 | 220 m | FACE | His quarters are named in the task text; his banner over the south door is lit |
+| 5 | 250 m | DOOR | His shuttle pad is revealed in the task text and its shield is down |
+| 6 | 270 m | PURSE | The hired armour is gone; vehicles down by a third |
+
+**Two places the ledger needs that the accepted parts do not have yet (additions, AI):**
+- **His quarters (FACE):** a small suite off the transmitter hall's west side, one door, signed. Not needed for the proof.
+- **The shuttle pad (DOOR):** on a bench beside the east road about 200 m below the terrace, under a shield dome, as on pages A and C. The summit terrace is too tight under the cables for a pad.
+
+**How it reads:**
+- Within 2 km, from any side, Command counts the tiers still lit; the needle has no front, so every approach sees all six.
+- From the crown deck, tiers 1 and 2 are below the player and 3 to 6 above.
+- Whether the tiers show beyond 2 km is UNSURE: the engine test settles it, together with whether the needle itself draws that far.
+- A dark tier weakens the Seat and never unlocks anything; all four ways in are open with six tiers lit.
