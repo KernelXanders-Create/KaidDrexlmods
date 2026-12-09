@@ -104,8 +104,8 @@ Direction: six lamps on the roof ribs (K4-40, HUMAN). Everything here runs from 
 | 1, over the bow | DOOR | His shuttle pad is revealed in the task text and its shield is down |
 | 2 | VOICE | One ring of signal lights goes dark; the searchlights stop (here: the mouth's floodlights stop and stay fixed) |
 | 3 | GUARD | The commandos are halved; the lower gate stands open (the gate at the south ramp's foot, part 3) |
-| 4, over the bridge tower | FACE | His quarters are named and marked in the task text; his banner on the bridge tower is lit |
-| 5 | HOST | The reserve racks stay dark; the infantry drops by 60 |
+| 4 | HOST | The reserve racks stay dark; the infantry drops by 60 |
+| 5, over the bridge tower | FACE | His quarters are named and marked in the task text; his banner on the bridge tower is lit |
 | 6, over the stern | PURSE | The hired armour drops by a third |
 
 **The shuttle pad (DOOR).** The design summary's DOOR effect names a shuttle pad. On this candidate it is on the apron outside the mouth, under a shield dome (ASSUMED position, AI), like the pad placed in the north yard on page A.
