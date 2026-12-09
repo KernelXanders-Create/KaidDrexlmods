@@ -65,7 +65,7 @@ Direction: three roads plus air, the same skeleton as the Observatory's ways in 
 
 **Additions to the accepted massing:** the four hall doors (the sketch shows one) and the terrace gate on the resort road.
 
-## 4. The capstone interior (draft, pending Kernel's review)
+## 4. The capstone interior (HUMAN, accepted K4-53)
 
 Direction: hall and vault, with the crown as a bonus (K4-52, HUMAN). Sizes are ASSUMED where the accepted massing does not give them; the detail is AI. A clean, working CIS facility: lit, railed, no wreckage.
 
