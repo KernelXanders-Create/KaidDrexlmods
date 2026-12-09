@@ -61,7 +61,7 @@ Each page has the job's seven parts: massing; what a player sees at 3 km, 1 km a
 ## Flags carried from K3
 
 - **SD and SG** (1.6 and 2.0 km from the final): no candidate's footprint reaches them. C's cirque is 1.2 km south of SD (MEASURED).
-- **SE (Lift Drive House)** ties to A's cable line from the resort; the other three do not use the lift.
+- **SE (Lift Drive House)** is not tied to any page. A's cable line also climbs from the resort, so SE could drive it; no page says so (UNSURE, for the owner).
 - **The DOOR thread's shuttle pad** is shown on every page (above); the back road (SG) is not changed by any candidate.
 
 ## Open questions
