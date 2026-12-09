@@ -14,7 +14,7 @@ Layout: `../greybox_v2/BLK48_greybox_v2_handoff.md` (variant H). Grey art only. 
 | File | What it is |
 |---|---|
 | `BLK48_H_sump_frame_export_v1.blend` | Export-ready model. Made by `prepare_blk48_export_v1.py` from the greybox v2 file: preview objects removed, each LOD one object, Geometry mass 100 t (vertex mass `a3ob_mass`), AI path links rebuilt as thin triangles because P3D stores faces, not bare lines |
-| `a3ob_setup_and_export_v1.py` | Run inside your Blender with A3OB: sets LOD types, building properties and grey colours, exports `kernel_streets/data/blk48_h.p3d` |
+| `a3ob_setup_and_export_v2.py` | Run inside your Blender with A3OB: sets LOD types, building properties and grey colours, exports `kernel_streets/data/blk48_h.p3d`. v1 stopped with "Context missing active object"; v2 copies Geometry's components to Fire and View Geometry itself and sets an active object |
 | `kernel_streets/config.cpp` | The mod's config: class `Kernel_Streets_BLK48_H` (D18 tag), in Eden under **Kernel Streets** |
 | `test_blk48_h_v1.sqf` | Places the block on VR in Eden and reports its size and building-position count |
 
@@ -22,8 +22,8 @@ LODs in the model: Resolution 0 (2,478 faces), Geometry (127 convex parts, 100 t
 
 ## Steps tonight
 
-1. **Blender (4.2 or later) with A3OB.** Install Arma 3 Object Builder (Edit > Preferences > Get Extensions, search "Arma 3 Object Builder"; or the zip from its GitHub releases, then Install from Disk) and enable it.
-2. **Export the P3D.** Open `BLK48_H_sump_frame_export_v1.blend`. Scripting tab > Open `a3ob_setup_and_export_v1.py` > Run Script. It writes `kernel_streets/data/blk48_h.p3d`. Look at the add-on's log (Window > Toggle System Console) for warnings.
+1. **Blender 4.5 LTS with A3OB** (A3OB 2.5.1 crashed Blender 5.2 on export). Install Arma 3 Object Builder (Edit > Preferences > Get Extensions, search "Arma 3 Object Builder"; or the zip from its GitHub releases, then Install from Disk) and enable it.
+2. **Export the P3D.** Open `BLK48_H_sump_frame_export_v1.blend`. Scripting tab > Open `a3ob_setup_and_export_v2.py` > Run Script. It writes `kernel_streets/data/blk48_h.p3d`. Look at the add-on's log (Window > Toggle System Console) for warnings.
 3. **Pack the mod.** Arma 3 Tools > Addon Builder:
    - Source directory: this folder's `kernel_streets`
    - Destination: a new folder `@kernel_streets\addons`
