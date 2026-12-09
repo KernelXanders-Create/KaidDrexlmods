@@ -155,3 +155,6 @@ Kernel accepted "What a player sees" (from below and from the crown) as drafted.
 
 ## K4-50: Spire ways in, three roads plus air (HUMAN, option B)
 Options were A six anchor spokes, B three roads plus air (as the Observatory), C above and below (vault tunnel). Kernel chose B. Part 3 drafted; adds four hall doors and a terrace gate on the resort road to the accepted massing.
+
+## K4-51: Spire part 3 accepted (HUMAN)
+Kernel accepted "Ways in" as drafted, with the four hall doors and the terrace gate.

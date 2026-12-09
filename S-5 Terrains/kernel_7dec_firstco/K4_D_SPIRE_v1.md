@@ -43,7 +43,7 @@ What a squad that rides a lift to the crown can see:
 - **Within 5 km, ground only.** The ground of the mines valley, the Dam (3.1 km), the Rudnek Mine (4.7 km) and the Airfield plateau's east end (the Airbase 4.9 km) shows; the 15 sites between 2 and 5 km stand there, but as ground only, not as buildings (MEASURED count; object draw per the pack).
 - **Not the province.** The Capital (7.1 km), the rail junction (7.5 km), the Port (12.3 km) and the coast are beyond the 5 km ground limit: they do not show at all. The crown sees the Seat's own country, not the whole map.
 
-## 3. Ways in (draft, pending Kernel's review)
+## 3. Ways in (HUMAN, accepted K4-51)
 
 Direction: three roads plus air, the same skeleton as the Observatory's ways in (K4-50, HUMAN). Distances and climbs are MEASURED on the K1 plan (illustrative); the routes are AI drafts. All four are open from the start.
 
