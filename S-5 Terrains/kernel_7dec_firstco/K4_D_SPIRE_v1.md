@@ -127,7 +127,7 @@ Direction: the six light tiers, plainly (K4-54, HUMAN). The detail is AI; nothin
 - Whether the tiers show beyond 2 km is UNSURE: the engine test settles it, together with whether the needle itself draws that far.
 - A dark tier weakens the Seat and never unlocks anything; all four ways in are open with six tiers lit.
 
-## 6. How it differs from what we have built (draft, pending Kernel's review)
+## 6. How it differs from what we have built (HUMAN, accepted K4-57)
 
 Direction: one row per past build, then the nearest overlap (K4-56, HUMAN). What the past builds were is taken only from the job's one-line descriptions and the design summary; nothing else about them is known here.
 

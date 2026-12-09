@@ -173,3 +173,6 @@ Kernel accepted part 5 as drafted, with the two additions (his quarters off the 
 
 ## K4-56: Spire, how it differs (HUMAN, option C)
 Options were A one row per past build, B what is new, C both plus the nearest overlap (the Observatory, page A). Kernel chose C. Part 6 drafted.
+
+## K4-57: Spire part 6 accepted (HUMAN)
+Kernel accepted "How it differs" as drafted, including the note on the Observatory overlap.
