@@ -56,3 +56,6 @@ Options were A the four named risks only, B the four plus this build's own, C th
 
 ## K4-17: Observatory risks (HUMAN, accepted); page A complete
 Kernel accepted part 7 of page A. Page A, the Observatory, is complete. Work moves to page B, the Viaduct and the Black Train.
+
+## K4-18: Viaduct massing direction, south approach on the K1 spur (HUMAN, option B1)
+Options were B1 south approach on the K1 spur, B2 a horseshoe round the west, B3 an east approach on a new branch. Kernel chose B1. Measured before the choice: on the K1 plan's illustrative heights the K1 spur climbs 189 m in 1.6 km (about 12 %), far steeper than rail; the heightmap must give the line a rail grade (flag for part 7).
