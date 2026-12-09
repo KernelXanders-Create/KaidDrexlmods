@@ -113,3 +113,6 @@ Kernel accepted part 2 of page C as drafted.
 
 ## K4-36: Ice Dock ways in, mouth, walls and air (HUMAN, option B)
 Options were A mouth, walls and rim (with back-wall towers and a tunnel), B mouth, walls and air, C onto the roof. Kernel chose B. Part 3 drafted.
+
+## K4-37: Ice Dock ways in (HUMAN, accepted)
+Kernel accepted part 3 of page C as drafted, including the two wall ramps (not on the massing sketch, AI additions) and the breachable gate at the south ramp's foot.

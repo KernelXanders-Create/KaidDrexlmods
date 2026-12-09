@@ -41,7 +41,7 @@ Direction: both the east approach and the view from the rim (K4-34, HUMAN). Limi
 
 **At the rim** (the back wall's top, 883 m, 480 m east of the summit). The ground stops at a cut wall 183 m high. Below, the roof crown is 73 m down and 7° below the eye (MEASURED); between its ribs the hull lies lengthwise, bow away toward the mouth and the open country beyond, with the gallery along the left (north) wall. From the Seat AA Crown (SD, 1.2 km) the same view is from the north-east, the roof's ribs seen side-on 7.5° up.
 
-## 3. Ways in (draft, pending Kernel's review)
+## 3. Ways in (HUMAN, accepted K4-37)
 
 Direction: mouth, walls and air (K4-36, HUMAN). Every way is open from mission start (house rule 8); nothing unlocks another. Heights and distances are MEASURED on the K1 plan (illustrative) or the sketch; the routes are ASSUMED design.
 
