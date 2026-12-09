@@ -96,7 +96,7 @@ Direction: walk the train (K4-24, HUMAN). One clean, working CIS facility: the r
 Direction: the train's six cars (K4-26, HUMAN). Everything here runs from mission start and is aimed up or away from the approaches, never at a player. The effects of each thread are the design summary's; this part only says where they show. Not built and not tested: it needs the mission-kit parts pattern and an engine test.
 
 **What it does all the time**
-- **The portal's lamps.** The two towers carry great white lamps aimed up the gorge's walls and into the sky, not along the deck.
+- **The portal's lamps.** The two towers carry great white searchlamps that sweep slowly up the gorge's walls and into the sky, never along the deck.
 - **The running lamps.** The train's front lamps and its marker lights are lit, as if ready to leave, seen through the west mouth.
 - **Steam from the shafts.** The three vent shafts on the slope above the hall breathe slow plumes of vapour (UNSURE: particle effects and their cost settle with the engine test).
 - **The cranes.** The hall's roof cranes move along their rails over the train, seen through the mouths.
