@@ -64,3 +64,35 @@ Direction: three roads plus air, the same skeleton as the Observatory's ways in 
 **The GUARD gate:** its effect ("the lower gate stands open") falls on a gate where the resort road reaches the terrace (an addition, AI). While GUARD is undone it needs a breaching charge; once done it stands open. The north col path and the east road never pass it, so nothing is unlocked.
 
 **Additions to the accepted massing:** the four hall doors (the sketch shows one) and the terrace gate on the resort road.
+
+## 4. The capstone interior (draft, pending Kernel's review)
+
+Direction: hall and vault, with the crown as a bonus (K4-52, HUMAN). Sizes are ASSUMED where the accepted massing does not give them; the detail is AI. A clean, working CIS facility: lit, railed, no wreckage.
+
+**Rooms, largest first:**
+
+| Room | Where | Size | What is in it |
+|---|---|---|---|
+| Transmitter hall | The base hall, round the needle's foot | 80 m across, 12 m high; four doors | Two rings of consoles round the 24 m foot of the needle; the master console on a raised dais on the south side, railed |
+| Crown relay room | The crown ring's upper deck, 150 m up | A ring room round the shaft, about 40 m across, inside the railed outer deck | Relay consoles, a mirror of the hall's; windows all round |
+| Archive vault | 30 m down in the rock, under the hall | 28 x 14 m (massing); round blast door | Racks of message cores; the archive core in the centre |
+| Vault descent | From the hall's north side down to the vault | Two straight flights with a landing, wide enough for a trooper team; a ramp beside them for a cart | Lit white |
+| Lift lobby | In the needle's foot, opening onto the hall | Three lift doors and the stair door | Signed for the crown |
+
+**Two tasks, in either order:**
+1. **Shut down the transmitter** at the master console in the hall.
+2. **Carry out the archive core** from the vault.
+
+**The proof:** the archive core holds every message the Spire relayed, and every one was routed to the same single destination off this world. The master console's routing table shows the same address while the transmitter runs.
+
+**The crown, as a bonus only:**
+- The relay room holds nothing the proof needs and taking it changes nothing at the Seat: no thread effect, no unlock (house rule 8).
+- What it gives is the view from part 2: every Seat site in sight within 2 km, and a high firing position over all three roads.
+- It is reached by the three lifts or the stair in the needle's core. The stair is a 150 m climb, so a squad up there is slow to come down: Command's call, never a requirement.
+
+**Finding the way:**
+- Every room is a ring round the needle, so the centre can never be lost: the needle's foot is in view from all four hall doors.
+- The four doors are named by compass point (north, east, south, west) in Aurebesh with a plain symbol.
+- Red light strips run in the floor from each door to the master console; white strips run from the console to the vault descent.
+- The vault is one flight-and-landing down a single descent, one room, no side passages.
+- The lift doors say "crown" plainly, so nobody rides up by mistake.

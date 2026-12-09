@@ -158,3 +158,6 @@ Options were A six anchor spokes, B three roads plus air (as the Observatory), C
 
 ## K4-51: Spire part 3 accepted (HUMAN)
 Kernel accepted "Ways in" as drafted, with the four hall doors and the terrace gate.
+
+## K4-52: Spire interior, hall and vault with the crown as a bonus (HUMAN, option C)
+Options were A hall and vault, B the vault only, C hall and vault with a crown relay room as an unrequired bonus. Kernel chose C. Part 4 drafted.
