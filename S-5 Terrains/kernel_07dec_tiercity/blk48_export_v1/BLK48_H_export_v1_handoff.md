@@ -112,3 +112,24 @@ Steps:
 - So the block's internal paths work, and entering from the ground doesn't.
 - With the binarized pack, players can no longer walk up the main ramp; they could with the unbinarized one. Cause unknown.
 - Next: `test_blk48_ai_v4.sqf` lists the exits Arma found (`buildingExit`) and starts a soldier on each exit.
+
+## Main ramp foot rebuilt (export v2 blends)
+
+**Problem:** with the binarized pack, players walked straight through the lowest flight of the main
+ramp. Every other stair, deck and ramp worked. The lowest flight is the only walkable surface entered
+straight from the ground: its roadway foot sat at exactly z 0 (terrain level) and its collision slab
+dipped to z -0.5. Checks on the model found nothing else wrong (faces all point the right way, every
+collision part is closed and convex, no warped faces).
+
+**Fix (`fix_ground_ramp_v1.py`, plain Blender, already run):** for the six blocks with the main ramp
+(A, B, E, G, H, J):
+- Roadway: the flight now starts at +0.15 m, with a 1 m flat toe step at +0.15 (x 24..25).
+- Geometry: the old slab is split into three convex parts with nothing below ground: toe box
+  (x 24..25, z 0..0.15), a foot solid to the ground (x 18..24, under 2 m of head room there anyway),
+  and the 0.5 m slab (x 0..18).
+- Fire and View Geometry are re-copied from Geometry. Mass stays 100 t.
+- The visual model is unchanged, so the ramp foot can look 0.15 m low; fine for greybox.
+
+C, D, F and I have no main ramp and are copied unchanged, so all ten have a `_export_v2.blend`.
+Export with `export_all_blk48_v2.bat` (same as v1, but uses the v2 blends and logs to
+`export_log_v2.txt`). This is a best guess at the cause: untested in game.
