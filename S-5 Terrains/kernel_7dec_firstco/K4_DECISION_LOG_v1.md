@@ -119,3 +119,6 @@ Kernel accepted part 3 of page C as drafted, including the two wall ramps (not o
 
 ## K4-38: Ice Dock interior, gallery then bridge (HUMAN, option A)
 Options were A gallery then bridge (build log, sailing orders), B through the ship to the bridge, C bridge only with the gallery as vantage. Kernel chose A. Part 4 drafted.
+
+## K4-39: Ice Dock interior (HUMAN, accepted)
+Kernel accepted part 4 of page C as drafted. With it, one line of part 3 was corrected to match: the north ramp lands on the gallery's lower deck and the gantries leave from the upper walk, reached by the stair towers (Kernel answered "Accepted" to the question that offered this fix).

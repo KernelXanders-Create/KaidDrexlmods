@@ -48,7 +48,7 @@ Direction: mouth, walls and air (K4-36, HUMAN). Every way is open from mission s
 | Way | From | To | Length and climb | Who | Why it is not a single choke |
 |---|---|---|---|---|---|
 | 1. The apron road and the mouth | The east road near SC | The cirque's mouth, then the open ice in front of the bow | Apron road about 800 m (massing); the mouth is 500 m wide | Foot, trucks, armour | A 500 m wide open front, not a gate: a force can come in anywhere across it, along either wall or straight at the bow |
-| 2. The north wall ramp | The north slope, reached from SD and the north col side | The dock gallery on the north wall (720 m) | Cut along the wall from the lip at about 751 m: 31 m down, about 310 m at 10 % | Foot, light vehicles | Lands on the gallery, above the ice and level with the gantries to the hull; reached without passing the mouth |
+| 2. The north wall ramp | The north slope, reached from SD and the north col side | The dock gallery on the north wall (720 m) | Cut along the wall from the lip at about 751 m: 31 m down, about 310 m at 10 % | Foot, light vehicles | Lands on the gallery's lower deck, above the ice, with stair towers up to the gantries to the hull (corrected at K4-39); reached without passing the mouth |
 | 3. The south wall ramp | The south slope, reached from SC (650 m away) | The ice beside the cradle (700 m) | Cut along the wall from the lip at about 749 m: 49 m down, about 490 m at 10 % | Foot, trucks | Lands on the ice at the hull's south side, opposite the gallery; reached without passing the mouth |
 | 4. Air | Anywhere | The open ice inside the mouth, east of the bow, and the apron outside it | About 140 x 500 m of ice inside the mouth, plus the apron | Gunships | Always a landing zone; the Seat AA Crown (SD), 1.2 km north, makes it costly, not shut. The roof covers the rest of the ice, so there is no landing over the hull |
 
@@ -59,7 +59,7 @@ How they relate:
 - **Gates.** GUARD's effect from the design summary ("the lower gate stands open") falls on a gate across the south wall ramp's foot: shut, a squad needs a breaching charge; with GUARD done it stands open. Way 3 is usable either way.
 - **Change to the massing:** the two wall ramps are not drawn on `K4_C_ICEDOCK_MASSING_v1.png` (AI additions for this part).
 
-## 4. The capstone interior (draft, pending Kernel's review)
+## 4. The capstone interior (HUMAN, accepted K4-39)
 
 Direction: gallery, then bridge (K4-38, HUMAN). One clean, working CIS facility: lit, railed, nothing wrecked, no hidden order. It answers the Caldera Yard's "confusing" directly: two rooms that matter, joined by gantries players can see from anywhere in the dock. Sizes are ASSUMED design; areas are worked from them.
 
