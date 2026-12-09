@@ -152,3 +152,6 @@ Options were A the needle from everywhere, B lights first, C two views (from bel
 
 ## K4-49: Spire part 2 accepted (HUMAN)
 Kernel accepted "What a player sees" (from below and from the crown) as drafted.
+
+## K4-50: Spire ways in, three roads plus air (HUMAN, option B)
+Options were A six anchor spokes, B three roads plus air (as the Observatory), C above and below (vault tunnel). Kernel chose B. Part 3 drafted; adds four hall doors and a terrace gate on the resort road to the accepted massing.

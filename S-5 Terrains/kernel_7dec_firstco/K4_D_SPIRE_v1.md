@@ -42,3 +42,25 @@ What a squad that rides a lift to the crown can see:
 - **Within 2 km, every Seat site.** All eight sites of the Seat district stand inside the object limit from the crown: SB (1.2 km), SC (1.3), SA (1.4), SE (1.5), SD (1.6), SH (1.7), SF (1.8) and SG (2.0) (MEASURED). From the crown Command can watch every way onto the mountain at once.
 - **Within 5 km, ground only.** The ground of the mines valley, the Dam (3.1 km), the Rudnek Mine (4.7 km) and the Airfield plateau's east end (the Airbase 4.9 km) shows; the 15 sites between 2 and 5 km stand there, but as ground only, not as buildings (MEASURED count; object draw per the pack).
 - **Not the province.** The Capital (7.1 km), the rail junction (7.5 km), the Port (12.3 km) and the coast are beyond the 5 km ground limit: they do not show at all. The crown sees the Seat's own country, not the whole map.
+
+## 3. Ways in (draft, pending Kernel's review)
+
+Direction: three roads plus air, the same skeleton as the Observatory's ways in (K4-50, HUMAN). Distances and climbs are MEASURED on the K1 plan (illustrative); the routes are AI drafts. All four are open from the start.
+
+| Way | From → to | Size | Who |
+|---|---|---|---|
+| 1. Resort road | The resort and SA (south-west) → the terrace's south-west edge | 1.65 km in a line, 333 m climb, about 3.3 km of switchbacks at 10 % | Foot, trucks, armour |
+| 2. North col path | SB (north) → the terrace's north edge | 1.22 km, 273 m climb (12.6°) | Foot only, across a forest ridge |
+| 3. East road | SC (east) → the terrace's east edge | 1.27 km, 280 m climb, about 2.8 km of switchbacks | Foot, trucks, armour |
+| 4. Air | Anywhere → the summit terrace | — | Gunships, one at a time |
+
+**Why none of them is a choke:**
+- The three roads arrive on three different sides of the terrace, 120° apart.
+- The base hall has four doors, one per quarter (an addition to the accepted massing, AI), so no road funnels into a single door, and a force on any road can walk round the drum to another door.
+- The lifts to the crown leave from the hall. Nobody has to go up; everything the proof needs is at the base (part 4 places it).
+
+**Air, honestly:** the terrace is 160 m across, but the hall fills its middle 80 m, leaving a ring 40 m wide to land in. The lower guy cables cross over that ring 71-85 m up (MEASURED on the massing sizes). One gunship at a time can set down there (ASSUMED); a pilot must come in under the cables or between two of them. The Seat AA Crown (SD), 1.56 km away, makes it costly.
+
+**The GUARD gate:** its effect ("the lower gate stands open") falls on a gate where the resort road reaches the terrace (an addition, AI). While GUARD is undone it needs a breaching charge; once done it stands open. The north col path and the east road never pass it, so nothing is unlocked.
+
+**Additions to the accepted massing:** the four hall doors (the sketch shows one) and the terrace gate on the resort road.
