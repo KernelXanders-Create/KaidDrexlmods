@@ -32,3 +32,21 @@ Direction: viaduct first (K4-20, HUMAN). Distances are from the portal unless sa
 **From 1 km: head-on** (on the line itself, coming north to the south rim, 451 m). The viaduct runs straight away from the player: the deck begins 160 m ahead and runs 610 m on, a level road 3.4° up, with the gorge floor dropping out of sight 15° below on either side (MEASURED). At its end the two portal mouths are lit, 8.6° up to the tower tops, and the running lamps of the black train show inside the west mouth. From the mines road (1.15 km, 423 m) the same view is half side-on.
 
 **At the gate** (the north end of the deck). The fortress fills the view: 160 m wide and 70 m high, cut into the dark rock wall, the two 90 m towers framing it and the rock rising another 120 m above to the rim. The two mouths are 24 m wide and 26 m high; through the west one the train's armoured front car stands lit in the hall, through the east one the empty track runs on into the dark. His banner hangs between the towers; the annex kit's black mast and red light stand on the east tower.
+
+## 3. Ways in (draft, pending Kernel's review)
+
+Direction: front and back (K4-22, HUMAN). Every way is open from mission start (house rule 8); nothing unlocks another. Heights and distances are MEASURED on the K1 plan (illustrative) or on the sketch; the routes are ASSUMED design.
+
+| Way | From | To | Length and climb | Who | Why it is not a single choke |
+|---|---|---|---|---|---|
+| 1. The viaduct deck | The line from the south rim (480 m) | The two portal mouths | 610 m, level | Foot, trucks, armour (14 m deck, 7.5 m armour clearance) | Two mouths 24 m wide, one per track, 40 m apart; and the deck is never the only way (ways 2-4) |
+| 2. The gorge-floor paths | The gorge floor (about 330 m), reached along the stream from the reservoir head in the west or from the east hills | Lower casemate doors in the fortress's base, at about 420 m and 450 m | 90-120 m of climb on the north wall's rock terraces; three paths, 100-200 m apart | Foot only | Three separate paths up a terraced wall to three doors; the viaduct's piers and the terraces give cover the deck does not |
+| 3. The service tunnel | The resort road, by a spur dropping from 561 m to a cut bench at 480 m where the gorge opens onto the reservoir (12,150 / 10,950) | The west side of the hall, at floor level | Spur about 800 m of switchbacks at 10 % (81 m drop); tunnel 575 m, level (MEASURED on the plan) | Foot, trucks; armour to the tunnel mouth | A second wheeled way into the hall that never touches the viaduct; it reaches the hall from the side, not through the portal |
+| 4. The vent shafts | The slope above the hall, 610-619 m, between the resort and the gorge rim | The hall's roof gallery, 40 m above the floor | Three shafts, 90-100 m deep (ground 610-619 m to a 520 m roof), each with a stair and a lift cage, about 100 m apart along the hall | Foot only | Three shafts, each a separate way down; a squad uses one, not all |
+
+How they relate:
+- **Front and back.** Ways 1 and 2 reach the fortress at the portal; ways 3 and 4 reach the hall from the side and above. A force from the resort (SA, SH) never has to touch the viaduct; a force on the line never has to enter the resort.
+- **The deck is the bold way, not the only way.** It is a lane by nature (the pack's risk); the casemate paths below it and the tunnel beside it mean nobody has to cross it.
+- **Air.** No landing in the gorge. Gunships can put troops on the slope above the hall, next to the vent shafts (way 4), or on the resort road by the tunnel spur (way 3).
+- **Gates.** GUARD's effect from the design summary ("the lower gate stands open") falls on the casemate doors of way 2: shut, they are closed, but the paths still reach the fortress's foot and the other ways stay open.
+- **Change to the massing:** the service tunnel, its spur and the vent shafts are not drawn on `K4_B_VIADUCT_MASSING_v1.png` (AI additions for this part).

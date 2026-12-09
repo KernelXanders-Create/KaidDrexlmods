@@ -68,3 +68,6 @@ Options were A viaduct first, B the gorge hides it, C one view per approach. Ker
 
 ## K4-21: Viaduct, what a player sees (HUMAN, accepted)
 Kernel accepted part 2 of page B as drafted.
+
+## K4-22: Viaduct ways in, front and back (HUMAN, option A)
+Options were A front and back (deck, gorge-floor footpaths to the casemates, service tunnel, vent shafts), B all at the front, C the back as the main way. Kernel chose A. Part 3 drafted.
