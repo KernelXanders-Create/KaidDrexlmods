@@ -104,3 +104,11 @@ Steps:
    - copy list plus `;*.p3d;*.cpp`
    - pack into the cleared `@kernel_streets\addons`
 3. **Check.** Restart Arma and paste `test_blk48_all_v1.sqf` into the Debug Console on VR.
+
+## AI test results on H, 9 Dec
+
+- **Unbinarized pack (v2 test, one soldier):** the ground soldier walked to the spot under his +16 target and waited.
+- **Binarized pack (v3 test):** the deck soldier went +16 -> +32 by the core stairs, REACHED in 131 s. Every ground soldier (+16, +32, +48) walked to the spot under his target and waited ("still trying").
+- So the block's internal paths work, and entering from the ground doesn't.
+- With the binarized pack, players can no longer walk up the main ramp; they could with the unbinarized one. Cause unknown.
+- Next: `test_blk48_ai_v4.sqf` lists the exits Arma found (`buildingExit`) and starts a soldier on each exit.
