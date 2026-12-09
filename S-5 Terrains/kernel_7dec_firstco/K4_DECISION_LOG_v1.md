@@ -98,3 +98,6 @@ Options were A the four named risks only, B the four plus this build's own, C as
 
 ## K4-31: Viaduct risks (HUMAN, accepted); page B complete
 Kernel accepted part 7 of page B. Page B, the Viaduct and the Black Train, is complete. Work moves to page C, the Ice Dock.
+
+## K4-32: Ice Dock massing direction, east cirque (HUMAN, option C2)
+Options were C1 north face (bow north-west toward the north col), C2 east cirque (short wide dock, bow east toward the map edge), C3 west face (bow toward the Airfield plateau). Kernel chose C2.
