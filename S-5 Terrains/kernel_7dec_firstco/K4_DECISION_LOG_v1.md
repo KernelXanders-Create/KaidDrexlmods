@@ -137,3 +137,6 @@ Kernel accepted part 6 of page C as drafted.
 
 ## K4-44: Ice Dock risks, the job's four only (HUMAN, option A)
 Options were A the four named risks only, B the four plus this build's own, C as B sorted by what settles each. Kernel chose A. Part 7 drafted.
+
+## K4-45: Ice Dock risks (HUMAN, accepted); page C complete
+Kernel accepted part 7 of page C. Page C, the Ice Dock, is complete. Work moves to page D, the Spire.

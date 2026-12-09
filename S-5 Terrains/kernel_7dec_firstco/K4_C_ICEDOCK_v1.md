@@ -1,5 +1,7 @@
 # K4 candidate C: the Ice Dock
 
+Status: page complete, all seven parts HUMAN (accepted K4-33, K4-35, K4-37, K4-39, K4-41, K4-43, K4-45). Detail drafted by AI.
+
 A glacier bowl roofed over, with one capital-ship hull frozen in its cradle: his flagship, built from skimmed parts. Direction C2, the east cirque (K4-32, HUMAN). Story fact: the Warlord is not here; the Seat is his organisation's seat on this world, and inside it is the proof of where he is. All sizes are ASSUMED design unless marked; ground heights are from the K1 landform A plan, which is illustrative, not a heightmap.
 
 ## 1. Massing (HUMAN, accepted K4-33)
@@ -136,7 +138,7 @@ Direction: one row per past build, then the nearest overlap (K4-42, HUMAN). What
 - **The link is on purpose.** The build log names the Caldera Yard: this is where those hulls went. The overlap becomes the story, not a repeat.
 - **What remains:** "another shipyard" will be the first thing said, and the pack itself names this risk. Whether ice, one ship and the Thirra link are enough is for the owner to judge.
 
-## 7. Honest risks (draft, pending Kernel's review)
+## 7. Honest risks (HUMAN, accepted K4-45)
 
 Direction: the job's four risks only (K4-44, HUMAN), each with what causes it here and what the design already does about it.
 
