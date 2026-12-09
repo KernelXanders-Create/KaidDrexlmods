@@ -21,3 +21,24 @@ Overall: the anchor ring is 800 m across; the needle stands 280 m above the summ
 At true scale: the base hall's door is 18 m wide and 8 m high, against a 9 m truck in the doorway and a 1.8 m trooper.
 
 A note on the anchors: on the K1 heights the ring sits only 42-51 m below the summit (MEASURED), on the rounded top of the mountain; a real heightmap may put them on steeper ground.
+
+## 2. What a player sees (draft, pending Kernel's review)
+
+Direction: two views, from below and from the crown ring (K4-48, HUMAN). Limits from the pack: built objects draw to 2 km, the mountain (ground) to 5 km. Angles and distances are MEASURED from the K1 plan heights (illustrative) with a 1.8 m eye, against the needle top (1,224 m), the crown (1,094 m) and the summit (944 m); what they show is ASSUMED until a heightmap exists.
+
+**Whether a 280 m needle shows past 2 km** is the open question for this candidate: if the engine draws tall objects by size rather than by distance alone, the needle may show further than any other build; if not, it pops in at 2 km like everything else (UNSURE: the engine test of object draw settles it). The text below says what shows either way.
+
+### From below (any approach; the south one as the example)
+
+**From 3 km** (the mines valley road, south of the mountain, about 430 m). The mountain stands 9.7° up. If the needle draws this far, it stands another 5° above the summit, the top 14.8° up, a black line with red tiers and the crown as a small disc at 12.4° (MEASURED). If it does not draw, only the red tiers may show as lights stacked in the sky above the summit (UNSURE, the light draw test). Either way, it is the same from every side: the needle has no front.
+
+**From 1 km** (the south-west shoulder below the summit terrace, about 716 m). Inside the object limit. The needle fills the sky: the top 27° up, the crown 21° up, the summit's edge only 13° up (MEASURED), so the needle stands twice as high in the view as the mountain still to climb. The cables fan down to the anchors on either side; the nearest anchor block, 600 m ahead, sits squat and dark on the slope.
+
+**At the gate** (the base hall's door, on the summit terrace). The hall is a low round drum 80 m across, the needle rising out of its centre; at the door the needle's foot is 24 m across and the shaft goes straight up out of sight. The cables run overhead from the shaft to the anchors 400 m away. His banner hangs over the door; the annex kit's mast is not needed here, as the needle is the tell itself.
+
+### From the crown ring (150 m up, 1,094 m)
+
+What a squad that rides a lift to the crown can see:
+- **Within 2 km, every Seat site.** All eight sites of the Seat district stand inside the object limit from the crown: SB (1.2 km), SC (1.3), SA (1.4), SE (1.5), SD (1.6), SH (1.7), SF (1.8) and SG (2.0) (MEASURED). From the crown Command can watch every way onto the mountain at once.
+- **Within 5 km, ground only.** The ground of the mines valley, the Dam (3.1 km), the Rudnek Mine (4.7 km) and the Airfield plateau's east end (the Airbase 4.9 km) shows; the 15 sites between 2 and 5 km stand there, but as ground only, not as buildings (MEASURED count; object draw per the pack).
+- **Not the province.** The Capital (7.1 km), the rail junction (7.5 km), the Port (12.3 km) and the coast are beyond the 5 km ground limit: they do not show at all. The crown sees the Seat's own country, not the whole map.
