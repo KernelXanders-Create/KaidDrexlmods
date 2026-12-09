@@ -117,3 +117,28 @@ Direction: the train's six cars (K4-26, HUMAN). Everything here runs from missio
 **How it reads**
 - **Close only.** The car lights show through the portal mouths from the deck and from inside the hall; from the side-on view at 1.7 km they cannot be seen (the cars are inside the rock). From far off, the only changes are the tower lamps stopping (VOICE) and the banner lighting (FACE).
 - **Nothing is unlocked.** A dark car weakens the Seat; every way in is open with all six lit.
+
+## 6. How it differs from what we have built (draft, pending Kernel's review)
+
+Direction: one row per past build, then the nearest overlaps (K4-28, HUMAN). What the past builds were is taken only from the job's one-line descriptions and the design summary; nothing else about them is known here.
+
+| Past build | What it was (job / design summary) | How the Viaduct differs |
+|---|---|---|
+| Caldera Yard | A shipyard in a volcanic crater with a foundry inside; "confusing and laggy on its first night" | No ship, no crater, no works: one straight hall with one train in it, and the train is the only interior |
+| Tantiss | A mountain hangar base | It does go into a mountain, but through a rail portal, not hangar doors; nothing flies from it |
+| Planetary Cannon gorge | A circular gorge spanned by cannon bridges | See the overlaps below |
+| Cauldron Refinery | A stilt refinery in a flooded crater | No water to fight over: the gorge has a stream; the arches stand on rock, not stilts in a lake |
+| Moraine Citadel | A citadel dug into a moraine | The fortress is a face in a rock wall with a hall behind it, not a citadel dug into loose ground; the fight is on a bridge and in a train |
+| The Crown (named in the design summary only) | Not described in the pack | UNSURE: the pack gives no description. The owner can settle it in one line |
+
+**What none of them had.** A railway as the landmark: a 610 m viaduct of two-tier arches as the picture seen from 1.7 km; the line itself as one way in, tying the map's rail story (HOST, the sealed wagons, the halts) to its end; and a train as the capstone interior, fought car by car.
+
+**Overlap 1: the Planetary Cannon gorge.** Both have a gorge and a bridge. What keeps them apart:
+- The cannon gorge was circular, spanned by several bridges carrying cannons; the fight was across and around it. Here there is one straight gorge, one viaduct carrying a railway, and the viaduct is a way to the target, not the target.
+- The cannon bridges were the objective; here the objective is inside the mountain, and three of the four ways in never touch the bridge (part 3).
+- What remains: "a big bridge over a gorge" will be said. The two-tier arches and the railway are the answer; whether that is enough is for the owner to judge.
+
+**Overlap 2: the hover trains of Sun-2 on Suddra.** The pack says that op just used blown hover trains. What keeps them apart:
+- Those trains were wrecks. This one is whole, clean and working (house rule 17), docked in a lit hall, his travelling headquarters, not cover in a field.
+- It is one train, and it is the capstone: its command car holds the proof.
+- What remains: "hover trains again, a few weeks later" is the honest risk. If the owner feels it is too close, that is a reason against this candidate, not something a page can fix.

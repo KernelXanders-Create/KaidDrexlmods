@@ -86,3 +86,6 @@ Options were A six lamps across the portal, B six signal lamps down the viaduct,
 
 ## K4-27: Viaduct far-off behaviour and cars (HUMAN, accepted)
 Kernel accepted part 5 of page B as drafted, including the see-through shield on the west mouth as the DOOR tell (AI reading of the design summary's shuttle-pad effect).
+
+## K4-28: Viaduct, how it differs (HUMAN, option C)
+Options were A one row per past build, B what is new in a few lines, C both plus the nearest overlaps (the Planetary Cannon gorge and the Suddra hover trains). Kernel chose C. Part 6 drafted.
