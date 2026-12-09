@@ -77,3 +77,6 @@ Kernel accepted part 3 of page B as drafted, including the service tunnel, its s
 
 ## K4-24: Viaduct interior, walk the train (HUMAN, option C)
 Options were A the train is the headquarters (clamps, command car), B the gallery runs the dock (dispatch log), C walk the train car by car to the command car's nav core. Kernel chose C. Part 4 drafted.
+
+## K4-25: Viaduct interior (HUMAN, accepted)
+Kernel accepted part 4 of page B as drafted.

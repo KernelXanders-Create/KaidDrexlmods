@@ -51,7 +51,7 @@ How they relate:
 - **Gates.** GUARD's effect from the design summary ("the lower gate stands open") falls on the casemate doors of way 2: shut, a squad needs a breaching charge to open them; with GUARD done they stand open. Way 2 is usable either way, so nothing is unlocked.
 - **Change to the massing:** the service tunnel, its spur and the vent shafts are not drawn on `K4_B_VIADUCT_MASSING_v1.png` (AI additions for this part).
 
-## 4. The capstone interior (draft, pending Kernel's review)
+## 4. The capstone interior (HUMAN, accepted K4-25)
 
 Direction: walk the train (K4-24, HUMAN). One clean, working CIS facility: the rock hall and the train in it, lit, railed, nothing wrecked, no hidden order. The train stays docked: it never leaves on a timer or a trigger (house rule 15 bans timed events). Sizes are ASSUMED design; areas are worked from them.
 
