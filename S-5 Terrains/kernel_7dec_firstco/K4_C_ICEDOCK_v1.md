@@ -114,3 +114,24 @@ Direction: six lamps on the roof ribs (K4-40, HUMAN). Everything here runs from 
 - **Where it is seen.** From the rim, looking down through the ribs, the six lamps are a row of pools of light on the hull. From SC (0.9 km) and SD (1.2 km) they show as lights hanging under the rib line over the cirque's lip. All of these are within 2 km.
 - **Beyond 2 km** only if lights draw past object distance (UNSURE, the engine test of light draw settles it).
 - **Nothing is unlocked.** A dark lamp weakens the Seat; every way in is open with all six lit.
+
+## 6. How it differs from what we have built (draft, pending Kernel's review)
+
+Direction: one row per past build, then the nearest overlap (K4-42, HUMAN). What the past builds were is taken only from the job's one-line descriptions and the design summary; nothing else about them is known here.
+
+| Past build | What it was (job / design summary) | How the Ice Dock differs |
+|---|---|---|
+| Caldera Yard | A shipyard in a volcanic crater with a foundry inside; "confusing and laggy on its first night" | See the overlap below |
+| Tantiss | A mountain hangar base | Not a base inside the rock: an open bowl under a ribbed roof, with one ship in it, not hangars of aircraft |
+| Planetary Cannon gorge | A circular gorge spanned by cannon bridges | No gorge and no guns on bridges; the only crossings are three gantries from a wall to a ship |
+| Cauldron Refinery | A stilt refinery in a flooded crater | Ice, not water: the floor is walkable and the ship sits on a cradle, not stilts |
+| Moraine Citadel | A citadel dug into a moraine | Not dug in and not a citadel: the dock is open to the east and its building is the ship itself |
+| The Crown (named in the design summary only) | Not described in the pack | UNSURE: the pack gives no description. The owner can settle it in one line |
+
+**What none of them had.** A whole ship as the centrepiece's building, in one room you can see across; winter and ice as the setting (the frozen dock floor matches the map's frozen Sound); and a story link back to Thirra: the build log lists hull sections from the Caldera Yard (part 4).
+
+**The nearest overlap: the Caldera Yard.** Both are places where his ships are built. What keeps them apart:
+- **Fire against ice.** The Caldera Yard was a crater with a foundry; the Ice Dock is a glacier bowl with no foundry and no making of parts: parts arrive and are fitted.
+- **One ship in one room.** Its interior is two rooms (the yard office and the bridge) joined by three numbered gantries in plain view (part 4), written to answer "confusing". Its lag risk is part 7's.
+- **The link is on purpose.** The build log names the Caldera Yard: this is where those hulls went. The overlap becomes the story, not a repeat.
+- **What remains:** "another shipyard" will be the first thing said, and the pack itself names this risk. Whether ice, one ship and the Thirra link are enough is for the owner to judge.

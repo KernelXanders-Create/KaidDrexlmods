@@ -128,3 +128,6 @@ Options were A six welding stations along the hull, B six lamps on the roof ribs
 
 ## K4-41: Ice Dock far-off behaviour and lamps (HUMAN, accepted)
 Kernel accepted part 5 of page C as drafted, including the shuttle pad on the apron under a shield dome (AI position).
+
+## K4-42: Ice Dock, how it differs (HUMAN, option C)
+Options were A one row per past build, B what is new in a few lines, C both plus the nearest overlap (the Caldera Yard). Kernel chose C. Part 6 drafted.
