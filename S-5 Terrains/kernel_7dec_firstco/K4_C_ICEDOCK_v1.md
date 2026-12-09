@@ -2,7 +2,7 @@
 
 A glacier bowl roofed over, with one capital-ship hull frozen in its cradle: his flagship, built from skimmed parts. Direction C2, the east cirque (K4-32, HUMAN). Story fact: the Warlord is not here; the Seat is his organisation's seat on this world, and inside it is the proof of where he is. All sizes are ASSUMED design unless marked; ground heights are from the K1 landform A plan, which is illustrative, not a heightmap.
 
-## 1. Massing (draft, pending Kernel's review)
+## 1. Massing (HUMAN, accepted K4-33)
 
 Sketch: `K4_C_ICEDOCK_MASSING_v1.png` (plan in map coordinates, one east-west section at true scale, the hull's side at its cradle with a trooper and a truck).
 

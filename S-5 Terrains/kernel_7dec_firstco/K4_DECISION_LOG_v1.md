@@ -101,3 +101,6 @@ Kernel accepted part 7 of page B. Page B, the Viaduct and the Black Train, is co
 
 ## K4-32: Ice Dock massing direction, east cirque (HUMAN, option C2)
 Options were C1 north face (bow north-west toward the north col), C2 east cirque (short wide dock, bow east toward the map edge), C3 west face (bow toward the Airfield plateau). Kernel chose C2.
+
+## K4-33: Ice Dock massing (HUMAN, accepted)
+Kernel accepted part 1 of page C and `K4_C_ICEDOCK_MASSING_v1.png` as drafted, including the 375 m hull (smaller than a true capital ship, AI choice to fit the bowl).
