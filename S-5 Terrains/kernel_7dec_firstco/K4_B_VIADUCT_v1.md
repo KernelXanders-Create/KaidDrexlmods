@@ -2,7 +2,7 @@
 
 The rail line crosses the last valley on a many-arched viaduct and enters the mountain through a fortress portal; inside, a hall cut in the rock holds his armoured hover train, a headquarters that can leave. Direction B1, the south approach on the K1 spur (K4-18, HUMAN). Story fact: the Warlord is not here; the Seat is his organisation's seat on this world, and inside it is the proof of where he is. All sizes are ASSUMED design unless marked; ground heights are from the K1 landform A plan, which is illustrative, not a heightmap.
 
-## 1. Massing (draft, pending Kernel's review)
+## 1. Massing (HUMAN, accepted K4-19)
 
 Sketch: `K4_B_VIADUCT_MASSING_v1.png` (plan in map coordinates, one side view along the line at true scale, the portal mouth with a train car, a trooper and a truck).
 

@@ -59,3 +59,6 @@ Kernel accepted part 7 of page A. Page A, the Observatory, is complete. Work mov
 
 ## K4-18: Viaduct massing direction, south approach on the K1 spur (HUMAN, option B1)
 Options were B1 south approach on the K1 spur, B2 a horseshoe round the west, B3 an east approach on a new branch. Kernel chose B1. Measured before the choice: on the K1 plan's illustrative heights the K1 spur climbs 189 m in 1.6 km (about 12 %), far steeper than rail; the heightmap must give the line a rail grade (flag for part 7).
+
+## K4-19: Viaduct massing (HUMAN, accepted)
+Kernel approved part 1 of page B and `K4_B_VIADUCT_MASSING_v1.png` as drafted, including the designed gorge (sizes ASSUMED, drafted by AI).
