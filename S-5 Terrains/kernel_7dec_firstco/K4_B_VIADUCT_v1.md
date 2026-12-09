@@ -91,7 +91,7 @@ Direction: walk the train (K4-24, HUMAN). One clean, working CIS facility: the r
 - **Light.** The portal end of the hall is lit white, the back end red; the command car's windows are lit gold.
 - **Signs.** The stairs, the tunnel and the shafts are signed from the platform with plain symbols.
 
-## 5. What it does while players are far away (draft, pending Kernel's review)
+## 5. What it does while players are far away (HUMAN, accepted K4-27)
 
 Direction: the train's six cars (K4-26, HUMAN). Everything here runs from mission start and is aimed up or away from the approaches, never at a player. The effects of each thread are the design summary's; this part only says where they show. Not built and not tested: it needs the mission-kit parts pattern and an engine test.
 

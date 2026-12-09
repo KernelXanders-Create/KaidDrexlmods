@@ -83,3 +83,6 @@ Kernel accepted part 4 of page B as drafted.
 
 ## K4-26: Viaduct thread tells, the train's six cars (HUMAN, option C)
 Options were A six lamps across the portal, B six signal lamps down the viaduct, C the train's six cars (window lights; DOOR opens the portal's west mouth). Kernel chose C. Part 5 drafted.
+
+## K4-27: Viaduct far-off behaviour and cars (HUMAN, accepted)
+Kernel accepted part 5 of page B as drafted, including the see-through shield on the west mouth as the DOOR tell (AI reading of the design summary's shuttle-pad effect).
