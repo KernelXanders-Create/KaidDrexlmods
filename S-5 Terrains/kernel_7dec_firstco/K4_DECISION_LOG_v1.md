@@ -95,3 +95,6 @@ Kernel accepted part 6 of page B as drafted.
 
 ## K4-30: Viaduct risks, the job's four only (HUMAN, option A)
 Options were A the four named risks only, B the four plus this build's own, C as B sorted by what settles each. Kernel chose A. Part 7 drafted; the rail-grade flag stays in part 1.
+
+## K4-31: Viaduct risks (HUMAN, accepted); page B complete
+Kernel accepted part 7 of page B. Page B, the Viaduct and the Black Train, is complete. Work moves to page C, the Ice Dock.

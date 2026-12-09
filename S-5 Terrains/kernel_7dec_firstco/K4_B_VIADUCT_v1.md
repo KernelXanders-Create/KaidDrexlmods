@@ -1,5 +1,7 @@
 # K4 candidate B: the Viaduct and the Black Train
 
+Status: page complete, all seven parts HUMAN (accepted K4-19, K4-21, K4-23, K4-25, K4-27, K4-29, K4-31). Detail drafted by AI.
+
 The rail line crosses the last valley on a many-arched viaduct and enters the mountain through a fortress portal; inside, a hall cut in the rock holds his armoured hover train, a headquarters that can leave. Direction B1, the south approach on the K1 spur (K4-18, HUMAN). Story fact: the Warlord is not here; the Seat is his organisation's seat on this world, and inside it is the proof of where he is. All sizes are ASSUMED design unless marked; ground heights are from the K1 landform A plan, which is illustrative, not a heightmap.
 
 ## 1. Massing (HUMAN, accepted K4-19)
@@ -143,7 +145,7 @@ Direction: one row per past build, then the nearest overlaps (K4-28, HUMAN). Wha
 - It is one train, and it is the capstone: its command car holds the proof.
 - What remains: "hover trains again, so soon after Suddra" is the honest risk. If the owner feels it is too close, that is a reason against this candidate, not something a page can fix.
 
-## 7. Honest risks (draft, pending Kernel's review)
+## 7. Honest risks (HUMAN, accepted K4-31)
 
 Direction: the job's four risks only (K4-30, HUMAN), each with what causes it here and what the design already does about it. The rail-grade flag in part 1 stands; it is not repeated here.
 
