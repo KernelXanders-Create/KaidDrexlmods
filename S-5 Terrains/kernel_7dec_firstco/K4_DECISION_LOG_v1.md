@@ -71,3 +71,6 @@ Kernel accepted part 2 of page B as drafted.
 
 ## K4-22: Viaduct ways in, front and back (HUMAN, option A)
 Options were A front and back (deck, gorge-floor footpaths to the casemates, service tunnel, vent shafts), B all at the front, C the back as the main way. Kernel chose A. Part 3 drafted.
+
+## K4-23: Viaduct ways in (HUMAN, accepted)
+Kernel accepted part 3 of page B as drafted, including the service tunnel, its spur and the vent shafts (not on the massing sketch, AI additions) and the breachable casemate doors.

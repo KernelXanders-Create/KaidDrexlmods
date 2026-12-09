@@ -33,7 +33,7 @@ Direction: viaduct first (K4-20, HUMAN). Distances are from the portal unless sa
 
 **At the gate** (the north end of the deck). The fortress fills the view: 160 m wide and 70 m high, cut into the dark rock wall, the two 90 m towers framing it and the rock rising another 120 m above to the rim. The two mouths are 24 m wide and 26 m high; through the west one the train's armoured front car stands lit in the hall, through the east one the empty track runs on into the dark. His banner hangs between the towers; the annex kit's black mast and red light stand on the east tower.
 
-## 3. Ways in (draft, pending Kernel's review)
+## 3. Ways in (HUMAN, accepted K4-23)
 
 Direction: front and back (K4-22, HUMAN). Every way is open from mission start (house rule 8); nothing unlocks another. Heights and distances are MEASURED on the K1 plan (illustrative) or on the sketch; the routes are ASSUMED design.
 
