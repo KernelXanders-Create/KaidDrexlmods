@@ -176,3 +176,6 @@ Options were A one row per past build, B what is new, C both plus the nearest ov
 
 ## K4-57: Spire part 6 accepted (HUMAN)
 Kernel accepted "How it differs" as drafted, including the note on the Observatory overlap.
+
+## K4-58: Spire risks, the job's four only (HUMAN, option A)
+Options were A the job's four risks, B the four plus this build's own, C B sorted by what settles each. Kernel chose A. Part 7 drafted.

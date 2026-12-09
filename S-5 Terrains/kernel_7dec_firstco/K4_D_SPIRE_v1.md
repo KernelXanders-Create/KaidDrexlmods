@@ -146,3 +146,18 @@ Direction: one row per past build, then the nearest overlap (K4-56, HUMAN). What
 - **What they share:** the same summit; a thread count as rings of light; a signal story (the dish's transmission record on page A, the relay archive here); and the same three roads plus air (part 3 was chosen to match).
 - **What keeps them apart:** the Observatory is spread out, a palace and three domes in two places a kilometre apart, fought across slopes and terraces; the Spire is one object in one place, fought round a single drum, with its height as the whole idea. The Observatory reads as a palace taken over; the Spire reads as a machine.
 - **What remains:** both end with "a signal record proves where he is". If the owner wants the four candidates to tell four different stories, these two are the closest pair; that is for the owner to weigh, and no page can change it.
+
+## 7. Honest risks (draft, pending Kernel's review)
+
+Direction: the job's four risks only (K4-58, HUMAN), each with what causes it here and what the design already does about it.
+
+**Frame rate.** Likely the lightest of the four candidates on the ground: one needle, one drum, six anchor blocks, twelve cables. The cost is elsewhere: a 280 m object, six light tiers and four searchlights stand in view from every Seat site at once, so everyone within 2 km is drawing them all the time; and if the engine draws tall objects further, more players draw it (UNSURE). Object counts are UNSURE until pieces are picked. What the design does: a small interior (three ring rooms), nothing moving but the lifts and searchlights. Settled by a prototype of the needle with its lights on, measured on a full server.
+
+**Players getting lost.** Low on the ground: every room is a ring round the needle, which is in view from everywhere on the terrace and from every road (part 4). The remaining risk is the crown: a squad that rides up must find its way back down by the same lifts or a 150 m stair. What the design does: the lifts and the stair door are signed both ways, and the crown is never required.
+
+**A lane by nature.** Three places:
+- **The north col path.** A single forest path up a ridge. What the design does: two roads and air also reach the terrace (part 3), so nobody has to use it.
+- **The lifts and the stair to the crown.** The only way up, so a fight for the crown is a fight for a shaft. What the design does: the crown holds nothing the proof needs and changes nothing at the Seat (part 4).
+- **The vault descent.** One descent to one room. What the design does: it is wide (two flights with a cart ramp beside them) and short, 30 m down.
+
+**Pieces we may not have.** None is checked against the modset: a 280 m tapering needle with lifts in its core, a crown ring with two decks, guy cables of about 400 m, anchor blocks, a round hall with ring consoles, a shield dome, clean CIS interiors with railings. The needle is the biggest unknown: the library's comms arrays (the VOICE masts are "CIS Comms Array with GPs", 57 GP) are nowhere near this height, so it is likely new build work. Any missing piece becomes new build work on top of the centrepiece.
