@@ -89,3 +89,6 @@ Kernel accepted part 5 of page B as drafted, including the see-through shield on
 
 ## K4-28: Viaduct, how it differs (HUMAN, option C)
 Options were A one row per past build, B what is new in a few lines, C both plus the nearest overlaps (the Planetary Cannon gorge and the Suddra hover trains). Kernel chose C. Part 6 drafted.
+
+## K4-29: Viaduct, how it differs (HUMAN, accepted)
+Kernel accepted part 6 of page B as drafted.

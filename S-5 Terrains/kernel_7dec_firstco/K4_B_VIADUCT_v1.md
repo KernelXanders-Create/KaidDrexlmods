@@ -118,7 +118,7 @@ Direction: the train's six cars (K4-26, HUMAN). Everything here runs from missio
 - **Close only.** The car lights show through the portal mouths from the deck and from inside the hall; from the side-on view at 1.7 km they cannot be seen (the cars are inside the rock). From far off, the only changes are the tower lamps stopping (VOICE) and the banner lighting (FACE).
 - **Nothing is unlocked.** A dark car weakens the Seat; every way in is open with all six lit.
 
-## 6. How it differs from what we have built (draft, pending Kernel's review)
+## 6. How it differs from what we have built (HUMAN, accepted K4-29)
 
 Direction: one row per past build, then the nearest overlaps (K4-28, HUMAN). What the past builds were is taken only from the job's one-line descriptions and the design summary; nothing else about them is known here.
 
