@@ -140,3 +140,6 @@ Options were A the four named risks only, B the four plus this build's own, C as
 
 ## K4-45: Ice Dock risks (HUMAN, accepted); page C complete
 Kernel accepted part 7 of page C. Page C, the Ice Dock, is complete. Work moves to page D, the Spire.
+
+## K4-46: Spire massing direction, needle with a crown ring (HUMAN, option D3)
+Options were D1 the bare needle, D2 needle on a fortress plinth, D3 needle with a crown ring at mid-height reached by lifts. Kernel chose D3. The crown is reached only by the lifts, so it must never be required (carried to parts 3 and 4).
