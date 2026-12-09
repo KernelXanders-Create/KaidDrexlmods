@@ -50,3 +50,24 @@ The test hint, a screenshot or two, the RPT lines for `blk48_h` if anything erro
 - Whether `House_F` is the right parent class.
 - Roadway faces have no surface material, so they use the default sound and friction.
 - No lower LODs and no textures.
+
+## In game, 9 Dec (Kernel)
+
+Loaded and placed in Eden on VR. Arma reports:
+- model `kernel_streets\data\blk48_h.p3d`
+- bounds x -30..30, y -36..30, z -0.5..56.5 (block plus ramp and stubs)
+- LODs Resolution 0, Shadow 0, Geometry (127 components), Memory (17), Roadway, Paths (20 named points), View and Fire Geometry (127 each), plus Shadow 1000, which Arma generates itself
+- **17 building positions**, so the Paths LOD works as built (thin-triangle links, `in`/`pos` names)
+
+What it took:
+- **Blender:** use Blender 4.5 LTS. A3OB 2.5.1 crashed Blender 5.2 on export. Use `a3ob_setup_and_export_v2.py`.
+- **Addon Builder, working settings:**
+  - Binarize off
+  - Addon prefix exactly `kernel_streets`
+  - files to copy directly: the default list plus `;*.p3d;*.cpp`
+  - pack into a clean `@kernel_streets\addons`
+- **Wrong prefix:** the first pack had prefix `Kernelstreets\`, so the model path didn't resolve and Arma showed a stand-in model (3.3 x 8.8 m, 0 building positions).
+- **Missing config:** with Binarize off, Addon Builder leaves `config.cpp` out unless `*.cpp` is in the copy list.
+- **Not yet tried:** binarized packing with the right prefix.
+
+Tests T2 (AI), T3 (players and vehicles) and T4 (shade): to run.
