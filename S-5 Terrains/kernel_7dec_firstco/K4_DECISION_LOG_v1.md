@@ -74,3 +74,6 @@ Options were A front and back (deck, gorge-floor footpaths to the casemates, ser
 
 ## K4-23: Viaduct ways in (HUMAN, accepted)
 Kernel accepted part 3 of page B as drafted, including the service tunnel, its spur and the vent shafts (not on the massing sketch, AI additions) and the breachable casemate doors.
+
+## K4-24: Viaduct interior, walk the train (HUMAN, option C)
+Options were A the train is the headquarters (clamps, command car), B the gallery runs the dock (dispatch log), C walk the train car by car to the command car's nav core. Kernel chose C. Part 4 drafted.

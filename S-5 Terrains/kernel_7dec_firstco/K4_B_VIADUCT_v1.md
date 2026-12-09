@@ -50,3 +50,43 @@ How they relate:
 - **Air.** No landing in the gorge. Gunships can put troops on the slope above the hall, next to the vent shafts (way 4), or on the resort road by the tunnel spur (way 3).
 - **Gates.** GUARD's effect from the design summary ("the lower gate stands open") falls on the casemate doors of way 2: shut, a squad needs a breaching charge to open them; with GUARD done they stand open. Way 2 is usable either way, so nothing is unlocked.
 - **Change to the massing:** the service tunnel, its spur and the vent shafts are not drawn on `K4_B_VIADUCT_MASSING_v1.png` (AI additions for this part).
+
+## 4. The capstone interior (draft, pending Kernel's review)
+
+Direction: walk the train (K4-24, HUMAN). One clean, working CIS facility: the rock hall and the train in it, lit, railed, nothing wrecked, no hidden order. The train stays docked: it never leaves on a timer or a trigger (house rule 15 bans timed events). Sizes are ASSUMED design; areas are worked from them.
+
+**Rooms, largest first**
+
+| Room | Where | Size | What is in it |
+|---|---|---|---|
+| The rock hall | Behind the portal | 300 x 60 m, 40 m high (about 18,000 m²) | Two tracks: the black train on the west track, the east track empty; platforms 8 m wide along both sides of the train; crane rails in the roof; the three vent shafts land on a roof gallery |
+| The control gallery | Along the hall's west wall, 20 m up | 200 x 8 m (about 1,600 m²), railed, glazed toward the train | Dock consoles, the clamp controls, a long view down onto the train's roof; stairs down to the platform at both ends and the middle; the service tunnel (way 3) arrives at its south end |
+| The train, six cars | Docked on the west track, front car toward the portal | Each car 40 m long, about 4.5 m wide inside (about 180 m² each) | See below |
+| Casemates | In the fortress's base, by the lower doors (way 2) | Three rooms about 20 x 12 m | Guard posts; stairs up to the portal floor |
+
+**The train, car by car** (car 1 at the portal end, car 6 at the back)
+
+| Car | What it is | What is in it |
+|---|---|---|
+| 1 | Gun car | A turret on the roof, its crew below; the front cab |
+| 2 | Troop car | Bunks and racks for his commandos |
+| 3 | Armoury car | Weapon racks, ammunition lockers, a fold-out ramp on the east side |
+| 4 | **Command car** | A war table, comms desks, and the nav core in a lit cradle at the car's middle; his banner on the end wall |
+| 5 | Quarters car | His travelling rooms: a study, a lounge, a cabin, kept ready |
+| 6 | Power car | The reactor and repulsor drive, behind railings; the rear cab |
+
+**How the train is fought.** The task is to walk the train to the command car. To keep it from being a single lane:
+- **Both ends.** The command car is car 4: three cars from the front cab, two from the rear cab. Squads can board at either end and fight toward the middle.
+- **Side doors.** Every car has two doors on the platform side, shut; any of them can be breached. A squad that breaches into car 3 or 5 skips the cars behind it.
+- **The roof.** From the control gallery's stairs a squad can drop onto the train's roof and come down through a roof hatch on cars 2, 4 and 6.
+
+**The task**
+1. **Pull the nav core and carry it out.** In the command car, the core sits in a lit cradle. Pulling it powers down the car's displays; players carry it out of the hall by any way in. One task, no order: how players reach car 4 is theirs to choose.
+
+**Where the proof is.** In the nav core. The train was built to leave: its core holds the route out through the portal and on to an off-world meeting point, and the war table in the command car shows that point on its display while the core is in place. The core is what players carry out; the table is what lets them see it before they pull it.
+
+**How a lost player finds the way**
+- **The train is the axis.** It runs the length of the hall; every room opens onto it or looks down on it. Inside the train, every car is a straight corridor with a lit door at each end.
+- **Car numbers.** Each car carries its number large on both sides and on each end door, in Aurebesh with a plain numeral. The command car has a red band round it and his banner on its side.
+- **Light.** The portal end of the hall is lit white, the back end red; the command car's windows are lit gold.
+- **Signs.** The stairs, the tunnel and the shafts are signed from the platform with plain symbols.
