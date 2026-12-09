@@ -65,3 +65,6 @@ Kernel approved part 1 of page B and `K4_B_VIADUCT_MASSING_v1.png` as drafted, i
 
 ## K4-20: Viaduct reveal, viaduct first (HUMAN, option A)
 Options were A viaduct first, B the gorge hides it, C one view per approach. Kernel chose A. Part 2 drafted.
+
+## K4-21: Viaduct, what a player sees (HUMAN, accepted)
+Kernel accepted part 2 of page B as drafted.

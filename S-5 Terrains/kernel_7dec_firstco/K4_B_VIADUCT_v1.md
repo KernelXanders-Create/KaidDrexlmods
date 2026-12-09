@@ -21,7 +21,7 @@ Gate at true scale: each portal mouth is 24 m wide and 26 m high, against a 6 m 
 
 Flag carried to part 7: on the K1 heights the line still climbs about 60 m in its last 900 m to the rim (about 7 %, MEASURED), and the K1 spur as a whole is about 12 %. Rail needs far less; the heightmap must give it a rail grade.
 
-## 2. What a player sees (draft, pending Kernel's review)
+## 2. What a player sees (HUMAN, accepted K4-21)
 
 Direction: viaduct first (K4-20, HUMAN). Distances are from the portal unless said. Limits from the pack: built objects draw to 2 km, the mountain to 5 km. Angles are MEASURED from the K1 plan heights (illustrative) with a 1.8 m eye, against the designed deck (480 m), gorge floor (330 m) and tower tops (570 m); what they show is ASSUMED until a heightmap exists.
 
