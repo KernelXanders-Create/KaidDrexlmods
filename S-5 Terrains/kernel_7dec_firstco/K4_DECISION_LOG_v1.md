@@ -143,3 +143,6 @@ Kernel accepted part 7 of page C. Page C, the Ice Dock, is complete. Work moves 
 
 ## K4-46: Spire massing direction, needle with a crown ring (HUMAN, option D3)
 Options were D1 the bare needle, D2 needle on a fortress plinth, D3 needle with a crown ring at mid-height reached by lifts. Kernel chose D3. The crown is reached only by the lifts, so it must never be required (carried to parts 3 and 4).
+
+## K4-47: Spire massing (HUMAN, accepted)
+Kernel accepted part 1 of page D and `K4_D_SPIRE_MASSING_v1.png` as drafted.

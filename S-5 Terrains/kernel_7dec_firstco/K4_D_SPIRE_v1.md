@@ -2,7 +2,7 @@
 
 Added by Kernel's choice (K4-1, K4-2, HUMAN): one colossal transmitter needle on the summit, the master mast of his private net, held by a ring of cable anchors; a hall at its base and an archive vault in the rock; the six threads as tiers of lights up the needle. Direction D3, the needle with a crown ring (K4-46, HUMAN). Story fact: the Warlord is not here; the Seat is his organisation's seat on this world, and inside it is the proof of where he is. All sizes are ASSUMED design unless marked; ground heights are from the K1 landform A plan, which is illustrative, not a heightmap.
 
-## 1. Massing (draft, pending Kernel's review)
+## 1. Massing (HUMAN, accepted K4-47)
 
 Sketch: `K4_D_SPIRE_MASSING_v1.png` (plan in map coordinates, one east-west section at true scale, the base hall's door with a trooper and a truck).
 
