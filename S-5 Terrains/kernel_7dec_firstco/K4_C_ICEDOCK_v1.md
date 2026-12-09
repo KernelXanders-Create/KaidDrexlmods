@@ -58,3 +58,31 @@ How they relate:
 - **Onto the ship.** From the gallery the three gantries reach across to the hull (part 4 says where they land); from the ice, the boarding ramps come down between the cradle blocks.
 - **Gates.** GUARD's effect from the design summary ("the lower gate stands open") falls on a gate across the south wall ramp's foot: shut, a squad needs a breaching charge; with GUARD done it stands open. Way 3 is usable either way.
 - **Change to the massing:** the two wall ramps are not drawn on `K4_C_ICEDOCK_MASSING_v1.png` (AI additions for this part).
+
+## 4. The capstone interior (draft, pending Kernel's review)
+
+Direction: gallery, then bridge (K4-38, HUMAN). One clean, working CIS facility: lit, railed, nothing wrecked, no hidden order. It answers the Caldera Yard's "confusing" directly: two rooms that matter, joined by gantries players can see from anywhere in the dock. Sizes are ASSUMED design; areas are worked from them.
+
+**Rooms, largest first**
+
+| Room | Where | Size | What is in it |
+|---|---|---|---|
+| The dock gallery | Along the north wall, on two levels: a lower deck 20 m above the ice and an upper walk 70 m up, level with the hull's back | Lower deck 480 x 14 m (about 6,700 m²), railed and open to the dock; upper walk 480 x 4 m | Lower deck: the rooms set into the wall, the north ramp's landing (way 2), crane controls. Upper walk: the three gantry heads. Three stair-and-lift towers join the two levels |
+| The parts store | Set into the wall behind the lower deck | 60 x 20 m (about 1,200 m²) | Racked hull plates and engine parts, each crate stamped with where it was skimmed from |
+| The bridge | On top of the bridge tower, on the hull's back | 40 x 18 m (about 720 m²), 18 m above the hull's back | The command deck: a raised captain's walk, crew pits, a forward window over the bow toward the mouth, the navigation table with the sailing orders |
+| The yard office | Set into the wall behind the lower deck, beside the parts store | 30 x 15 m (about 450 m²) | Desks, a build board showing the hull section by section, and the build log in a lit case |
+| Three gantries | From the upper walk across to the hull's back | Each about 155 m long (MEASURED on the sketch, wall to hull side), 4 m wide, railed, level | Covered walkways; each lands on the hull's back by its own hatch |
+| The tower lobby | At the foot of the bridge tower, on the hull's back | 15 x 15 m | A lift and a stair up the 18 m to the bridge |
+
+**The two tasks (either can be done first)**
+1. **Take the build log** from the yard office. It records every part of the hull, where it came from and who paid for it.
+2. **Pull the sailing orders** from the navigation table on the bridge and carry them out.
+
+**Where the proof is.** On the bridge. The sailing orders name the ship's meeting point: where it was to sail to join him, and so where he is. The build log backs it up: it lists hull sections delivered from the Caldera Yard on Thirra, the link the design summary already proposes, so the two maps' stories meet here.
+
+**How a lost player finds the way**
+- **One room you can see across.** The whole dock is one volume under the roof: from the gallery, the ice or any gantry, the bridge tower is in view, its windows lit gold. It is the landmark inside.
+- **Numbered gantries.** The three gantries carry large numbers 1, 2 and 3 at both ends; each is lit along its rail.
+- **Light lines.** On the lower deck a red strip in the floor leads to the stair towers; on the hull's back a white strip runs from each gantry hatch to the tower lobby.
+- **Signs.** The yard office, the parts store and the stairs are named in Aurebesh with plain symbols (log, crate, stair) on the lower deck.
+- **Two levels only** besides the bridge: the lower deck and the hull's back (the upper walk is the same level as the hull's back). Nothing is underground.

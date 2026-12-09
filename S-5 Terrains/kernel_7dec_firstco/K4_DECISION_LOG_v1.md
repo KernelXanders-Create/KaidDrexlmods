@@ -116,3 +116,6 @@ Options were A mouth, walls and rim (with back-wall towers and a tunnel), B mout
 
 ## K4-37: Ice Dock ways in (HUMAN, accepted)
 Kernel accepted part 3 of page C as drafted, including the two wall ramps (not on the massing sketch, AI additions) and the breachable gate at the south ramp's foot.
+
+## K4-38: Ice Dock interior, gallery then bridge (HUMAN, option A)
+Options were A gallery then bridge (build log, sailing orders), B through the ship to the bridge, C bridge only with the gallery as vantage. Kernel chose A. Part 4 drafted.
