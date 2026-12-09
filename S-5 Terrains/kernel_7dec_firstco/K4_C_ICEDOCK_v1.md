@@ -86,3 +86,31 @@ Direction: gallery, then bridge (K4-38, HUMAN). One clean, working CIS facility:
 - **Light lines.** On the lower deck a red strip in the floor leads to the stair towers; on the hull's back a white strip runs from each gantry hatch to the tower lobby.
 - **Signs.** The yard office, the parts store and the stairs are named in Aurebesh with plain symbols (log, crate, stair) on the lower deck.
 - **Two levels only** besides the bridge: the lower deck and the hull's back (the upper walk is the same level as the hull's back). Nothing is underground.
+
+## 5. What it does while players are far away (draft, pending Kernel's review)
+
+Direction: six lamps on the roof ribs (K4-40, HUMAN). Everything here runs from mission start and is aimed down into the dock or up, never out at a player. The effects of each thread are the design summary's; this part only says where they show. Not built and not tested: it needs the mission-kit parts pattern and an engine test.
+
+**What it does all the time**
+- **Welding.** Flares flicker at work stations along the hull's sides, under the roof, facing the hull.
+- **Steam.** Vents along the hull and at the cradle blocks breathe plumes that rise through the ribs and over the cirque's edges (UNSURE: particle effects and their cost settle with the engine test).
+- **Cranes.** The gallery's cranes move plates along the hull.
+- **The mouth.** Floodlights on the mouth's two corners are aimed in, onto the bow and the ice, not out along the apron road.
+
+**The six lamps.** The roof has 13 ribs, 40 m apart. Every second rib from the mouth carries one great work lamp hung at its crown, 110 m up, shining down onto the hull: six lamps in a row along the ship.
+
+| Lamp (from the mouth, east, to the back wall, west) | Goes dark when this thread is done | Effect at the Seat (design summary) |
+|---|---|---|
+| 1, over the bow | DOOR | His shuttle pad is revealed in the task text and its shield is down |
+| 2 | VOICE | One ring of signal lights goes dark; the searchlights stop (here: the mouth's floodlights stop and stay fixed) |
+| 3 | GUARD | The commandos are halved; the lower gate stands open (the gate at the south ramp's foot, part 3) |
+| 4, over the bridge tower | FACE | His quarters are named and marked in the task text; his banner on the bridge tower is lit |
+| 5 | HOST | The reserve racks stay dark; the infantry drops by 60 |
+| 6, over the stern | PURSE | The hired armour drops by a third |
+
+**The shuttle pad (DOOR).** The design summary's DOOR effect names a shuttle pad. On this candidate it is on the apron outside the mouth, under a shield dome (ASSUMED position, AI), like the pad placed in the north yard on page A.
+
+**How it reads**
+- **Where it is seen.** From the rim, looking down through the ribs, the six lamps are a row of pools of light on the hull. From SC (0.9 km) and SD (1.2 km) they show as lights hanging under the rib line over the cirque's lip. All of these are within 2 km.
+- **Beyond 2 km** only if lights draw past object distance (UNSURE, the engine test of light draw settles it).
+- **Nothing is unlocked.** A dark lamp weakens the Seat; every way in is open with all six lit.

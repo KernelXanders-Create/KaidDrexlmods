@@ -122,3 +122,6 @@ Options were A gallery then bridge (build log, sailing orders), B through the sh
 
 ## K4-39: Ice Dock interior (HUMAN, accepted)
 Kernel accepted part 4 of page C as drafted. With it, one line of part 3 was corrected to match: the north ramp lands on the gallery's lower deck and the gantries leave from the upper walk, reached by the stair towers (Kernel answered "Accepted" to the question that offered this fix).
+
+## K4-40: Ice Dock thread tells, six lamps on the roof ribs (HUMAN, option B)
+Options were A six welding stations along the hull, B six lamps on the roof ribs, C the ship's own lights. Kernel chose B. Part 5 drafted.
