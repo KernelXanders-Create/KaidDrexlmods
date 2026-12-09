@@ -80,3 +80,6 @@ Options were A the train is the headquarters (clamps, command car), B the galler
 
 ## K4-25: Viaduct interior (HUMAN, accepted)
 Kernel accepted part 4 of page B as drafted.
+
+## K4-26: Viaduct thread tells, the train's six cars (HUMAN, option C)
+Options were A six lamps across the portal, B six signal lamps down the viaduct, C the train's six cars (window lights; DOOR opens the portal's west mouth). Kernel chose C. Part 5 drafted.

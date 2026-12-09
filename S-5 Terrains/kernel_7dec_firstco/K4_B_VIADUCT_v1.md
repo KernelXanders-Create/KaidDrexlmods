@@ -90,3 +90,30 @@ Direction: walk the train (K4-24, HUMAN). One clean, working CIS facility: the r
 - **Car numbers.** Each car carries its number large on both sides and on each end door, in Aurebesh with a plain numeral. The command car has a red band round it and his banner on its side.
 - **Light.** The portal end of the hall is lit white, the back end red; the command car's windows are lit gold.
 - **Signs.** The stairs, the tunnel and the shafts are signed from the platform with plain symbols.
+
+## 5. What it does while players are far away (draft, pending Kernel's review)
+
+Direction: the train's six cars (K4-26, HUMAN). Everything here runs from mission start and is aimed up or away from the approaches, never at a player. The effects of each thread are the design summary's; this part only says where they show. Not built and not tested: it needs the mission-kit parts pattern and an engine test.
+
+**What it does all the time**
+- **The portal's lamps.** The two towers carry great white lamps aimed up the gorge's walls and into the sky, not along the deck.
+- **The running lamps.** The train's front lamps and its marker lights are lit, as if ready to leave, seen through the west mouth.
+- **Steam from the shafts.** The three vent shafts on the slope above the hall breathe slow plumes of vapour (UNSURE: particle effects and their cost settle with the engine test).
+- **The cranes.** The hall's roof cranes move along their rails over the train, seen through the mouths.
+
+**The six cars**
+
+| Car | Its window lights go dark when this thread is done | Effect at the Seat (design summary) | Where it shows here |
+|---|---|---|---|
+| 1, gun car | PURSE | The hired armour drops by a third | The gun car's lights go dark and its turret stands still |
+| 2, troop car | GUARD | The commandos are halved; the lower gate stands open | Troop car dark; the casemate doors of way 2 stand open (part 3) |
+| 3, armoury car | HOST | The reserve racks stay dark; the infantry drops by 60 | Armoury car dark |
+| 4, command car | VOICE | One ring of signal lights goes dark; the searchlights stop | Command car's comms lights go dark (its gold windows stay lit); the tower lamps stop sweeping |
+| 5, quarters car | FACE | His quarters are named and marked in the task text; his banner at the gate is lit | Quarters car dark; the banner between the towers is lit |
+| 6, power car | DOOR | The way out is revealed and its shield is down | Power car dark; the shield across the west mouth comes down |
+
+**DOOR is literal.** Until DOOR is done, a see-through blue shield stands across the west mouth, in front of the train: players at the gate see the train through it (part 2) but cannot pass. The east mouth has no shield and is always open, so way 1 never closes (house rule 8). With DOOR done, the west shield is down and the train's track is open from the deck. The design summary's DOOR effect names a shuttle pad; on this candidate the train is his way out, so the shield is on the train's mouth (AI reading).
+
+**How it reads**
+- **Close only.** The car lights show through the portal mouths from the deck and from inside the hall; from the side-on view at 1.7 km they cannot be seen (the cars are inside the rock). From far off, the only changes are the tower lamps stopping (VOICE) and the banner lighting (FACE).
+- **Nothing is unlocked.** A dark car weakens the Seat; every way in is open with all six lit.
