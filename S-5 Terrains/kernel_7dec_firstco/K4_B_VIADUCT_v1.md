@@ -48,5 +48,5 @@ How they relate:
 - **Front and back.** Ways 1 and 2 reach the fortress at the portal; ways 3 and 4 reach the hall from the side and above. A force from the resort (SA, SH) never has to touch the viaduct; a force on the line never has to enter the resort.
 - **The deck is the bold way, not the only way.** It is a lane by nature (the pack's risk); the casemate paths below it and the tunnel beside it mean nobody has to cross it.
 - **Air.** No landing in the gorge. Gunships can put troops on the slope above the hall, next to the vent shafts (way 4), or on the resort road by the tunnel spur (way 3).
-- **Gates.** GUARD's effect from the design summary ("the lower gate stands open") falls on the casemate doors of way 2: shut, they are closed, but the paths still reach the fortress's foot and the other ways stay open.
+- **Gates.** GUARD's effect from the design summary ("the lower gate stands open") falls on the casemate doors of way 2: shut, a squad needs a breaching charge to open them; with GUARD done they stand open. Way 2 is usable either way, so nothing is unlocked.
 - **Change to the massing:** the service tunnel, its spur and the vent shafts are not drawn on `K4_B_VIADUCT_MASSING_v1.png` (AI additions for this part).
