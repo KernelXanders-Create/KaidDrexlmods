@@ -134,11 +134,11 @@ Direction: one row per past build, then the nearest overlaps (K4-28, HUMAN). Wha
 **What none of them had.** A railway as the landmark: a 610 m viaduct of two-tier arches as the picture seen from 1.7 km; the line itself as one way in, tying the map's rail story (HOST, the sealed wagons, the halts) to its end; and a train as the capstone interior, fought car by car.
 
 **Overlap 1: the Planetary Cannon gorge.** Both have a gorge and a bridge. What keeps them apart:
-- The cannon gorge was circular, spanned by several bridges carrying cannons; the fight was across and around it. Here there is one straight gorge, one viaduct carrying a railway, and the viaduct is a way to the target, not the target.
-- The cannon bridges were the objective; here the objective is inside the mountain, and three of the four ways in never touch the bridge (part 3).
+- The cannon gorge was circular, spanned by bridges carrying cannons (the job's description). Here there is one straight gorge and one viaduct carrying a railway, with no guns on it.
+- Here the viaduct is a way to the target, not the target: the objective is inside the mountain, and three of the four ways in never touch the bridge (part 3).
 - What remains: "a big bridge over a gorge" will be said. The two-tier arches and the railway are the answer; whether that is enough is for the owner to judge.
 
 **Overlap 2: the hover trains of Sun-2 on Suddra.** The pack says that op just used blown hover trains. What keeps them apart:
 - Those trains were wrecks. This one is whole, clean and working (house rule 17), docked in a lit hall, his travelling headquarters, not cover in a field.
 - It is one train, and it is the capstone: its command car holds the proof.
-- What remains: "hover trains again, a few weeks later" is the honest risk. If the owner feels it is too close, that is a reason against this candidate, not something a page can fix.
+- What remains: "hover trains again, so soon after Suddra" is the honest risk. If the owner feels it is too close, that is a reason against this candidate, not something a page can fix.
