@@ -247,3 +247,7 @@ depending on where the grid lines fall. A block at 0/90/180/270 reaches 24 m alo
 Rule: BLK48 blocks face 0, 90, 180 or 270 degrees (the city sits on the 48 m street grid anyway).
 Ramps and stubs (reach <= 20 m) may face any way. Blocks at an angle would need splitting into
 quarters. `place_blk48_parts_v2.sqf` warns about blocks at other headings.
+
+Confirmed by hand (10 Dec): H turned to 90 degrees with its parts re-placed by
+`place_blk48_parts_v2.sqf`; Kernel walked the main ramp from the ground to the deck. The collision
+problem is closed for grid-aligned blocks. Next: AI test v5 (ground AI entering the block).
