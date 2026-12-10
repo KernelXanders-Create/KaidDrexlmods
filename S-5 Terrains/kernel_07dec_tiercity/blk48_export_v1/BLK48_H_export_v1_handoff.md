@@ -251,3 +251,13 @@ quarters. `place_blk48_parts_v2.sqf` warns about blocks at other headings.
 Confirmed by hand (10 Dec): H turned to 90 degrees with its parts re-placed by
 `place_blk48_parts_v2.sqf`; Kernel walked the main ramp from the ground to the deck. The collision
 problem is closed for grid-aligned blocks. Next: AI test v5 (ground AI entering the block).
+
+### AI test v5 result (10 Dec, H turned 90 degrees, v5 export)
+
+3 exits found (ramp foot, both core ground doors). Every soldier starting on the ground, including
+one standing exactly on each exit, walked 37-64 m to the spot under his target and waited ("still
+trying"). Deck +16 -> +32 by the core stairs: reached in 131 s again. The Paths LOD checks out:
+each of in1-in3 connects to all 17 pos points, no duplicate vertices. So either Arma ignores the
+entrances for this block, or doMove to a building position from outside doesn't work as the test
+assumes. Control: `test_ai_control_cargo_tower_v1.sqf` runs the identical test on a vanilla
+Cargo Tower. (v5's result line said "v4": label fixed.)
