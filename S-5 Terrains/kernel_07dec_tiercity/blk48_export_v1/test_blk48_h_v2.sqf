@@ -37,7 +37,7 @@ collect3DENHistory {
     private _mk = create3DENEntity ["Marker", "mil_flag", [_pos select 0, (_pos select 1) - 34, 0]];
     _mk set3DENAttribute ["text", "BLK48 H test"];
 };
-if (isNull _b) exitWith { hint "The block didn't place: check the RPT for a model error"; };
+if (isNull _b) exitWith { hint "The block did not place: check the RPT for a model error"; };
 (boundingBoxReal _b) params ["_lo", "_hi"];
 private _bp = _b buildingPos -1;
 move3DENCamera [[_pos select 0, (_pos select 1) - 90, 0], true];
