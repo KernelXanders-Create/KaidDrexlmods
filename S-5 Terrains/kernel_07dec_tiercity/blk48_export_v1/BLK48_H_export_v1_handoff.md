@@ -172,3 +172,17 @@ shared anywhere (checked: 0 shared, 0 non-convex, mass 100 t, Fire/View re-copie
 visual, paths unchanged. Export with `export_all_blk48_v3.bat`.
 `test_blk48_collision_scan_v2.sqf` checks every part of H or B with sideways lines and all hits.
 If B (225 parts) also shows about 80 found, it's a cap, not welding.
+
+### Scan v2 result and the placement question (10 Dec, binarized v3 pack)
+
+Ramp still not walkable with v3 (1 cm inset), so touching corners weren't the cause.
+Scan v2 on H (the one in the row, about 3230, 2500): 113 of 129 found. Missing: 46, 48, 49, 50,
+52, 54, 55, 57, 58, 60, 62, 64, 65, 103, 128, 129. Every missing part lies past about y -29 or
+x 28 in the block's coordinates (103 is a thin plate below ground, likely a scan false alarm: the
+line runs under the terrain). Parts that cross those lines are found. Not a part count limit.
+Arma's boxes for the block are complete: boundingBoxReal [-30,-36,-0.5]..[30,30,56.5],
+Geometry [-29.99,-35.99,-0.49]..[29.99,29.99,56.49].
+New lead: the ramp worked earlier on an H placed alone at (2600, 2300); the failing tests used the
+row. Arma files objects in map grid squares, and a big object filed in too few squares loses
+collision where it reaches into the others, along straight lines. `test_blk48_placement_scan_v1.sqf`
+places five copies at different spots and headings and scans each.
