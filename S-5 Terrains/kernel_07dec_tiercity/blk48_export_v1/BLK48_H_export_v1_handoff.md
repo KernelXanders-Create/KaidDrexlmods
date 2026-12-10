@@ -186,3 +186,18 @@ New lead: the ramp worked earlier on an H placed alone at (2600, 2300); the fail
 row. Arma files objects in map grid squares, and a big object filed in too few squares loses
 collision where it reaches into the others, along straight lines. `test_blk48_placement_scan_v1.sqf`
 places five copies at different spots and headings and scans each.
+
+### Placement scan result (10 Dec): it's where the block stands
+
+Five copies of the same binarized H: (5000,5000) h0 missing 48,55,60; (5150,5000) h90,
+(5300,5000) h180 and (5450,5000) h270 missing 48,55,60,62,128,129; (5612,5012) h0 missing none
+(103, the plate under the ground, shows in all five: a scan false alarm, the line runs under the
+terrain). So the collision is in the packed model; Arma's map filing loses the parts far from the
+block's centre. Collision within about 34-35 m of the centre (on the flat) was always there;
+further out it depends on the spot (up to 41 m at the last one). H's lower ramp, landing and
+stub rails are 35-41 m out. Binarizing was never the cause: the first walk test was on a lucky spot.
+
+Test 1 (config only, no export): `mapSize` 48 -> 96 in kernel_streets/config.cpp, in case Arma
+uses it for how far the block reaches. Repack and rerun the placement scan.
+If that doesn't help: keep every object's collision within ~34 m of its own centre, by splitting
+the main ramp (and the bridge stubs) into separate small objects placed with each block.
