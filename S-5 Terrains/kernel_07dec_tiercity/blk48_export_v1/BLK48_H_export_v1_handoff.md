@@ -282,3 +282,12 @@ routed fine. Suspect: from the ground the game must find which building a target
 and only looks near the building centre (Cargo Tower: small; our deck spots: 8-25 m out).
 `test_blk48_ai_v6.sqf` sends ground soldiers to every lowest-deck spot (labelled by distance from
 the centre), plus core-foot-up and deck-down runs.
+
+### AI test v6 result (10 Dec): not a distance limit
+
+doMove from 50 m out: only deck spot [6,18] reached (50 s); the other 14 failed, including the
+four 8 m from the centre. Core foot -> [6,18] and both deck-down runs worked. In the Paths LOD,
+[6,18] and [18,6] have identical routes (15 hops from the core door, one step past the stair
+top), yet only [6,18] works. `test_blk48_ai_v7.sqf` orders the ground soldiers with a group
+waypoint attached to the block plus the building position number (no position lookup), and sends
+core-foot soldiers by doMove to [18,6] and [6,6].
