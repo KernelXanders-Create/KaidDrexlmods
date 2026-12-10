@@ -142,3 +142,13 @@ middle landing. So the ground entry wasn't the cause; it's the lower flight itse
 flight and the landing work. In the model the two flights match apart from their direction.
 Next: `test_blk48_ramp_probe_v1.sqf` asks Arma what collision, view, fire and walkable surfaces it
 actually has at points along both flights.
+
+### Ramp probe result (10 Dec, binarized v2 pack)
+
+Lower flight: no GEOM, VIEW or FIRE surface at any of the four points, and a dropped soldier fell
+to the ground at each. Middle landing: no GEOM, VIEW or FIRE either, but the soldier stood on it at
++8 (its Roadway survived). Upper flight: all three present at the expected heights, soldier stood.
+So binarizing drops whole collision parts (the same ones in all three collision LODs), not just
+the Roadway. The model itself checks clean: parts closed, convex, outward-facing, no vertex in
+two parts. Next: `test_blk48_collision_scan_v1.sqf` lists every one of H's 129 collision parts
+Arma is missing, to find what the dropped ones have in common.
