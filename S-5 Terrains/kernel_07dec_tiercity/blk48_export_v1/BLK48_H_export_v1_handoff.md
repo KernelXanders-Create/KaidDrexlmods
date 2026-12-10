@@ -133,3 +133,12 @@ collision part is closed and convex, no warped faces).
 C, D, F and I have no main ramp and are copied unchanged, so all ten have a `_export_v2.blend`.
 Export with `export_all_blk48_v2.bat` (same as v1, but uses the v2 blends and logs to
 `export_log_v2.txt`). This is a best guess at the cause: untested in game.
+
+### Ramp foot fix result (10 Dec)
+
+The v2 export (raised foot, collision split into three parts) did **not** fix it: on the binarized
+pack players still fall through the lower flight, walking up from the ground or down from the
+middle landing. So the ground entry wasn't the cause; it's the lower flight itself. The upper
+flight and the landing work. In the model the two flights match apart from their direction.
+Next: `test_blk48_ramp_probe_v1.sqf` asks Arma what collision, view, fire and walkable surfaces it
+actually has at points along both flights.
