@@ -1,0 +1,346 @@
+{
+ "A": [
+  {
+   "p3d": "blk48_a_ramp",
+   "role": "ramp",
+   "offset": [
+    12.0,
+    -27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_a_stub_t1_e",
+   "role": "stub_t1_e",
+   "offset": [
+    27.0,
+    -6.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_a_stub_t2_n",
+   "role": "stub_t2_n",
+   "offset": [
+    -18.0,
+    27.0,
+    0.0
+   ]
+  }
+ ],
+ "B": [
+  {
+   "p3d": "blk48_b_ramp",
+   "role": "ramp",
+   "offset": [
+    12.0,
+    -27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_b_stub_t1_w",
+   "role": "stub_t1_w",
+   "offset": [
+    -27.0,
+    6.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_b_stub_t2_e",
+   "role": "stub_t2_e",
+   "offset": [
+    27.0,
+    -18.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_b_stub_t3_n",
+   "role": "stub_t3_n",
+   "offset": [
+    -18.0,
+    27.0,
+    0.0
+   ]
+  }
+ ],
+ "C": [
+  {
+   "p3d": "blk48_c_stub_t1_s",
+   "role": "stub_t1_s",
+   "offset": [
+    -6.0,
+    -27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_c_stub_t2_w",
+   "role": "stub_t2_w",
+   "offset": [
+    -27.0,
+    -6.0,
+    0.0
+   ]
+  }
+ ],
+ "D": [
+  {
+   "p3d": "blk48_d_stub_t1_e",
+   "role": "stub_t1_e",
+   "offset": [
+    27.0,
+    -18.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_d_stub_t1_s",
+   "role": "stub_t1_s",
+   "offset": [
+    -6.0,
+    -27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_d_stub_t1_w",
+   "role": "stub_t1_w",
+   "offset": [
+    -27.0,
+    -6.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_d_stub_t2_w",
+   "role": "stub_t2_w",
+   "offset": [
+    -27.0,
+    18.0,
+    0.0
+   ]
+  }
+ ],
+ "E": [
+  {
+   "p3d": "blk48_e_ramp",
+   "role": "ramp",
+   "offset": [
+    12.0,
+    -27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_e_stub_t1_w",
+   "role": "stub_t1_w",
+   "offset": [
+    -27.0,
+    -18.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_e_stub_t3_e",
+   "role": "stub_t3_e",
+   "offset": [
+    27.0,
+    6.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_e_stub_t4_w",
+   "role": "stub_t4_w",
+   "offset": [
+    -27.0,
+    18.0,
+    0.0
+   ]
+  }
+ ],
+ "F": [
+  {
+   "p3d": "blk48_f_stub_t1_e",
+   "role": "stub_t1_e",
+   "offset": [
+    27.0,
+    6.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_f_stub_t2_n",
+   "role": "stub_t2_n",
+   "offset": [
+    6.0,
+    27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_f_stub_t3_n",
+   "role": "stub_t3_n",
+   "offset": [
+    -6.0,
+    27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_f_stub_t4_e",
+   "role": "stub_t4_e",
+   "offset": [
+    27.0,
+    6.0,
+    0.0
+   ]
+  }
+ ],
+ "G": [
+  {
+   "p3d": "blk48_g_ramp",
+   "role": "ramp",
+   "offset": [
+    12.0,
+    -27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_g_stub_t1_w",
+   "role": "stub_t1_w",
+   "offset": [
+    -27.0,
+    6.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_g_stub_t2_e",
+   "role": "stub_t2_e",
+   "offset": [
+    27.0,
+    -6.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_g_stub_t2_w",
+   "role": "stub_t2_w",
+   "offset": [
+    -27.0,
+    -6.0,
+    0.0
+   ]
+  }
+ ],
+ "H": [
+  {
+   "p3d": "blk48_h_ramp",
+   "role": "ramp",
+   "offset": [
+    12.0,
+    -27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_h_stub_t1_n",
+   "role": "stub_t1_n",
+   "offset": [
+    -18.0,
+    27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_h_stub_t1_w",
+   "role": "stub_t1_w",
+   "offset": [
+    -27.0,
+    -6.0,
+    0.0
+   ]
+  }
+ ],
+ "I": [
+  {
+   "p3d": "blk48_i_stub_t1_e",
+   "role": "stub_t1_e",
+   "offset": [
+    27.0,
+    -6.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_i_stub_t1_n",
+   "role": "stub_t1_n",
+   "offset": [
+    -6.0,
+    27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_i_stub_t1_s",
+   "role": "stub_t1_s",
+   "offset": [
+    6.0,
+    -27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_i_stub_t1_w",
+   "role": "stub_t1_w",
+   "offset": [
+    -27.0,
+    6.0,
+    0.0
+   ]
+  }
+ ],
+ "J": [
+  {
+   "p3d": "blk48_j_ramp",
+   "role": "ramp",
+   "offset": [
+    12.0,
+    -27.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_j_stub_t1_w",
+   "role": "stub_t1_w",
+   "offset": [
+    -27.0,
+    -18.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_j_stub_t2_e",
+   "role": "stub_t2_e",
+   "offset": [
+    27.0,
+    -18.0,
+    0.0
+   ]
+  },
+  {
+   "p3d": "blk48_j_stub_t3_e",
+   "role": "stub_t3_e",
+   "offset": [
+    27.0,
+    6.0,
+    0.0
+   ]
+  }
+ ]
+}

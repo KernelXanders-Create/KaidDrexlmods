@@ -201,3 +201,23 @@ Test 1 (config only, no export): `mapSize` 48 -> 96 in kernel_streets/config.cpp
 uses it for how far the block reaches. Repack and rerun the placement scan.
 If that doesn't help: keep every object's collision within ~34 m of its own centre, by splitting
 the main ramp (and the bridge stubs) into separate small objects placed with each block.
+
+### mapSize test result and the split (10 Dec)
+
+mapSize 96 made no difference (identical placement scan), so it's set back to 48. Kernel decided:
+split the main ramp and the bridge stubs off as separate objects.
+
+`split_outer_parts_v1.py` (already run) turns each v3 blend into v4 blends: the block (everything
+inside the 48 m footprint, reach 33.9 m at the corners, which held in every test) plus one object
+per outer group: the main ramp (A, B, E, G, H, J; reach 20.1 m from its own centre) and each bridge
+stub (6 m, reach 4.2 m). 46 files in all; every face and the full 100 t mass accounted for. AI paths
+and memory points stay with the block (the ramp's path nodes now run over the ramp object).
+Each part's origin is at ground level under its own middle; offsets are in blk48_parts_v1.json and
+in the config: block classes list `kernel_parts[] = {{class, x, y, z}, ...}`, part classes
+`Kernel_Streets_BLK48_<L>_Ramp` / `_Stub_T<n>_<N|E|S|W>` carry `kernel_block` and `kernel_offset[]`.
+
+New: `a3ob_setup_and_export_v4.py` (P3D name from the file), `export_all_blk48_v4.bat`,
+`place_blk48_parts_v1.sqf` (Eden: adds missing parts to every block in the scenario),
+`test_blk48_h_v2.sqf`, `test_blk48_all_v2.sqf` (place parts too), `test_blk48_placement_scan_v2.sqf`
+(H plus parts at the five spots), `test_blk48_ai_v5.sqf` (ignores parts when picking the block).
+Untested in game.
