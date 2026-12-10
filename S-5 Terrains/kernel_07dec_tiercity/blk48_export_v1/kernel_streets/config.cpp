@@ -32,7 +32,7 @@ class CfgVehicles
         editorCategory = "Kernel_Streets";
         editorSubcategory = "EdSubcat_Default";
         vehicleClass = "Structures";
-        mapSize = 48;
+        mapSize = 96;  // was 48. Test (10 Dec): collision more than ~35 m from the centre went missing depending on where the block stood; checking whether a bigger mapSize makes Arma file the block in enough map squares
         armor = 100000;
         destrType = "DestructNo";
         class DestructionEffects {};
