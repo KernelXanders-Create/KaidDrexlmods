@@ -235,3 +235,15 @@ as if it weren't turned, so what a turn swings outside that outline has no colli
 R = farthest reach + 2 m (block 44: its AI paths still reach 41.7 m over the ramp; ramp 23;
 stub 7). Collision, walkable surfaces and shadows unchanged. Export with
 `export_all_blk48_v5.bat`; `test_blk48_placement_scan_v3.sqf` checks ten spots and headings.
+
+### Placement scan v3 result (10 Dec): collision solved for grid-aligned blocks
+
+Ten spots: the ramp and both stubs kept all their collision at every spot and heading (0, 45, 90,
+135, 180, 270, 315). The block kept all 100 parts at nine; at (6350, 5020) heading 315 it lost the
+core's north-east corner (parts 100, 101, 105, 113, 121, 30-31.5 m out, pointing due north).
+So on top of the unturned-outline rule there is a limit of roughly 30 m along a map axis,
+depending on where the grid lines fall. A block at 0/90/180/270 reaches 24 m along each axis
+(held at every spot in every scan); at a diagonal its corners reach 34 m.
+Rule: BLK48 blocks face 0, 90, 180 or 270 degrees (the city sits on the 48 m street grid anyway).
+Ramps and stubs (reach <= 20 m) may face any way. Blocks at an angle would need splitting into
+quarters. `place_blk48_parts_v2.sqf` warns about blocks at other headings.
