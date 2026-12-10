@@ -3,9 +3,9 @@
   Control for the BLK48 AI test. On H, AI test v5 found all 3 entrances and the deck soldier climbed
   the core stairs, but every soldier starting on the ground, even one standing exactly on an
   entrance, walked to the spot under his target and waited. The path network checks out (every
-  entrance links to every building position). This runs the very same test, unchanged, on Arma's
-  own military Cargo Tower (several floors, stairs, AI positions), spawned 80 m in front of you:
-  - if these soldiers ALSO fail, the test's way of ordering them (doMove to a building position)
+  entrance links to every building position). This runs the very same test, unchanged, on a vanilla
+  military Cargo Tower (several floors, stairs, AI positions), spawned 80 m in front of you:
+  - if these soldiers ALSO fail, the way the test orders them (doMove to a building position)
     is the problem, not our block;
   - if they get in and up, our block is missing something vanilla buildings have.
   Run it WHILE PLAYING (Play Scenario > Esc > Debug Console > LOCAL EXEC), standing on open ground
@@ -18,7 +18,7 @@
     private _b = createVehicle ["Land_Cargo_Tower_V1_F", _at, [], 0, "CAN_COLLIDE"];
     _b setDir (getDir player); _b setPosATL _at;
     sleep 3;
-    if (isNull _b) exitWith { hint "AI control: the Cargo Tower didn't spawn"; };
+    if (isNull _b) exitWith { hint "AI control: the Cargo Tower did not spawn"; };
     private _all = _b buildingPos -1;
     if (_all isEqualTo []) exitWith { hint format ["AI test: %1 has no building positions", typeOf _b]; };
 
