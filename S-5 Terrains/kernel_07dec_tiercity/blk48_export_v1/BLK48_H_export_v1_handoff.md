@@ -291,3 +291,14 @@ four 8 m from the centre. Core foot -> [6,18] and both deck-down runs worked. In
 top), yet only [6,18] works. `test_blk48_ai_v7.sqf` orders the ground soldiers with a group
 waypoint attached to the block plus the building position number (no position lookup), and sends
 core-foot soldiers by doMove to [18,6] and [6,6].
+
+### AI test v7 result (10 Dec) and entrance experiment
+
+House-position waypoints from 50 m out: all 15 failed (even [6,18]). Core foot -> [18,6] and
+[6,6] by doMove: both reached. So the deck and stair paths work once a soldier is on them; what
+fails is getting from outside onto them. In v4 soldiers standing on in2/in3 (core doors, under
+the deck) failed while the core foot node works. Suspect: entrances under the deck or inside the
+block outline are ignored. Experiment: `make_entrance_test_v1.py` -> BLK48_H_sump_frame_export_v6.blend
+with in4 (9,26), in5 (5,34), in6 (1,47) fed from the core door; export with
+`export_blk48_h_entrance_test_v1.bat`; test with `test_blk48_ai_v8.sqf` (a soldier on every
+entrance, doMove to [-6,-6]).
