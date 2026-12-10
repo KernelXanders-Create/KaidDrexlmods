@@ -272,3 +272,13 @@ walls; ours sit 11 m inside the footprint under the deck (core doors) or inside 
 Suspect: the game treats the ground under a building as blocked, so ground AI can't reach them
 (and couldn't use the street under the decks either). `test_blk48_ground_walk_v1.sqf` sends
 soldiers to ground spots at increasing depth under the block.
+
+### Ground walk result (10 Dec): the ground under the block is open to AI
+
+All five reached (outside, 3 m under the edge, under the middle, the core door, inside the core
+at the foot of the stairs). So the entrances can be reached; what fails is a ground soldier being
+routed onto the building's paths for a deck target, while a soldier already on the deck is
+routed fine. Suspect: from the ground the game must find which building a target spot belongs to
+and only looks near the building centre (Cargo Tower: small; our deck spots: 8-25 m out).
+`test_blk48_ai_v6.sqf` sends ground soldiers to every lowest-deck spot (labelled by distance from
+the centre), plus core-foot-up and deck-down runs.
