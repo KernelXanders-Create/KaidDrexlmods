@@ -221,3 +221,17 @@ New: `a3ob_setup_and_export_v4.py` (P3D name from the file), `export_all_blk48_v
 `test_blk48_h_v2.sqf`, `test_blk48_all_v2.sqf` (place parts too), `test_blk48_placement_scan_v2.sqf`
 (H plus parts at the five spots), `test_blk48_ai_v5.sqf` (ignores parts when picking the block).
 Untested in game.
+
+### Placement scan v2 result and square outlines (10 Dec)
+
+With the split: the block H kept all 100 collision parts at all five spots. The ramp kept all 22
+at headings 0 and 180 but lost 13 at 90 and 270 (both landings with their rails and columns, and
+the toe: everything 12-18 m from its centre along its 36 m length). That isn't a distance limit.
+Every result so far fits one rule: Arma files an object under the map squares its outline covers
+as if it weren't turned, so what a turn swings outside that outline has no collision.
+
+`fix_square_outline_v1.py` (already run, v4 -> v5, all 46 files): four 1 cm triangles at
+(+-R, +-R), 5 cm below ground, in the visual LOD, and four Memory points at the same corners,
+R = farthest reach + 2 m (block 44: its AI paths still reach 41.7 m over the ramp; ramp 23;
+stub 7). Collision, walkable surfaces and shadows unchanged. Export with
+`export_all_blk48_v5.bat`; `test_blk48_placement_scan_v3.sqf` checks ten spots and headings.
