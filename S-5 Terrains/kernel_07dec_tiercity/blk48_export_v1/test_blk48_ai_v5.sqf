@@ -61,12 +61,12 @@
             if (_done < 0 && {(getPosATL _u) distance _to < 2.5}) then { _x set [3, round (time - _t0)]; };
             if (_done < 0 && {unitReady _u}) then { _u doMove _to; };
         } forEach _runs;
-        hintSilent format ["AI test v4 on %1: %2 s, %3 of %4 arrived", typeOf _b, round (time - _t0),
+        hintSilent format ["AI test v5 on %1: %2 s, %3 of %4 arrived", typeOf _b, round (time - _t0),
             count (_runs select { (_x select 3) >= 0 }), count _runs];
         (time - _t0 > 240) || {(_runs findIf { (_x select 3) < 0 }) < 0}
     };
 
-    private _lines = [format ["AI test v4 on %1: %2 building positions, levels at %3 m, %4 exits found", typeOf _b, count _all, _levels apply { round (_x select 2) }, count _exits]];
+    private _lines = [format ["AI test v5 on %1: %2 building positions, levels at %3 m, %4 exits found", typeOf _b, count _all, _levels apply { round (_x select 2) }, count _exits]];
     {
         _x params ["_u", "_l", "_to", "_done", "_from"];
         if (isNull _u) then { _lines pushBack format ["  %1", _l]; continue; };
