@@ -152,3 +152,23 @@ So binarizing drops whole collision parts (the same ones in all three collision 
 the Roadway. The model itself checks clean: parts closed, convex, outward-facing, no vertex in
 two parts. Next: `test_blk48_collision_scan_v1.sqf` lists every one of H's 129 collision parts
 Arma is missing, to find what the dropped ones have in common.
+
+### Collision scan v1 result and the v3 fix (10 Dec)
+
+Scan v1 on the binarized v2 pack: 80 of H's 129 collision parts found. Missing: 46, 48-50, 52,
+54-55, 57-58, 60-92 (columns, ramp pillars), 96-97, 99-101 (core walls), 128-129 (new ramp foot).
+v1 had blind spots (Arma's line test reports only the first surface per object by default, and its
+vertical lines started inside the deck above each column), so some columns may be false alarms.
+The ramp and landing are missing for certain (two separate tests).
+
+All parts have identical data (8 corners, 6 faces, weight 1, one material), so the cause is where
+they sit. Best explanation: binarizing welds corners that sit at exactly the same spot, merges the
+touching parts and drops the merged shape when it isn't convex. The other possibility is a cap of
+about 80 parts.
+
+v3 (`fix_collision_inset_v1.py`, already run on all ten): every collision part shrunk 1 cm per side
+about its own centre, and parts that overlapped at a corner (rails) shrunk again, so no corner is
+shared anywhere (checked: 0 shared, 0 non-convex, mass 100 t, Fire/View re-copied). Roadway,
+visual, paths unchanged. Export with `export_all_blk48_v3.bat`.
+`test_blk48_collision_scan_v2.sqf` checks every part of H or B with sideways lines and all hits.
+If B (225 parts) also shows about 80 found, it's a cap, not welding.
