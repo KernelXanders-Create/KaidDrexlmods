@@ -261,3 +261,14 @@ each of in1-in3 connects to all 17 pos points, no duplicate vertices. So either 
 entrances for this block, or doMove to a building position from outside doesn't work as the test
 assumes. Control: `test_ai_control_cargo_tower_v1.sqf` runs the identical test on a vanilla
 Cargo Tower. (v5's result line said "v4": label fixed.)
+
+### AI control result (10 Dec): our block is the problem, not the test
+
+The identical test on a vanilla Cargo Tower: ground soldiers reached +5 and +9 (the +13/+18 levels
+are ladders, which AI don't climb), soldiers on 7 of its 8 entrances reached +5. So doMove to a
+building position works. Our door-to-deck route is built exactly like the deck-to-deck climb that
+works (same 34 deg flights). The difference: the Cargo Tower's entrances sit just outside its
+walls; ours sit 11 m inside the footprint under the deck (core doors) or inside the ramp object.
+Suspect: the game treats the ground under a building as blocked, so ground AI can't reach them
+(and couldn't use the street under the decks either). `test_blk48_ground_walk_v1.sqf` sends
+soldiers to ground spots at increasing depth under the block.
