@@ -302,3 +302,12 @@ block outline are ignored. Experiment: `make_entrance_test_v1.py` -> BLK48_H_sum
 with in4 (9,26), in5 (5,34), in6 (1,47) fed from the core door; export with
 `export_blk48_h_entrance_test_v1.bat`; test with `test_blk48_ai_v8.sqf` (a soldier on every
 entrance, doMove to [-6,-6]).
+
+### AI test v8 result (12 Dec) and entrance height fix
+
+Soldiers on all 6 entrances of the experiment H (core doors, 26, 34 and 47 m out) and one from
+60 m north: all failed, ending under the target. So entrance position is not the cause. The BI
+wiki LOD page says entrance points (inN) must be above the terrain surface for AI to see them;
+all ours were at exactly z 0. `fix_entrance_height_v1.py` lifts every Paths vertex below z 0.05
+to +0.3 m in all ten blocks (v5 -> v7 blends). Export with `export_all_blk48_v7.bat` (blocks v7,
+ramps and stubs v5), test with `test_blk48_ai_v9.sqf`. The H v6 entrance experiment is now obsolete.
