@@ -311,3 +311,13 @@ wiki LOD page says entrance points (inN) must be above the terrain surface for A
 all ours were at exactly z 0. `fix_entrance_height_v1.py` lifts every Paths vertex below z 0.05
 to +0.3 m in all ten blocks (v5 -> v7 blends). Export with `export_all_blk48_v7.bat` (blocks v7,
 ramps and stubs v5), test with `test_blk48_ai_v9.sqf`. The H v6 entrance experiment is now obsolete.
+
+### Folder cleanup (12 Dec)
+
+Deleted (all recoverable from git history): blends v1-v4 and the H v6 entrance experiment,
+`a3ob_setup_and_export_v1-v3.py`, `make_entrance_test_v1.py`, `export_all_blk48_v1-v5.bat`,
+`export_blk48_h_entrance_test_v1.bat`, `test_blk48_ai_v1-v8`, `test_blk48_all_v1`,
+`test_blk48_h_v1`, `test_blk48_collision_scan_v1`, `test_blk48_placement_scan_v1-v2`,
+`place_blk48_parts_v1`. The fix scripts that read v1-v4 blends need those restored from history
+to be rerun. Current: blocks v7, ramps and stubs v5, `a3ob_setup_and_export_v4.py`,
+`export_all_blk48_v7.bat`. The v5 block blends can go once AI test v9 confirms v7.
