@@ -321,3 +321,11 @@ Deleted (all recoverable from git history): blends v1-v4 and the H v6 entrance e
 `place_blk48_parts_v1`. The fix scripts that read v1-v4 blends need those restored from history
 to be rerun. Current: blocks v7, ramps and stubs v5, `a3ob_setup_and_export_v4.py`,
 `export_all_blk48_v7.bat`. The v5 block blends can go once AI test v9 confirms v7.
+
+### AI test v9 result (13 Dec): lifting the entrances did not help
+
+v7 export, block H: soldiers on all 3 entrances and one from 60 m north all failed, ending on the
+ground under [-6,-6]. Every ground run so far ends under the target, as if the game never
+connects the target to the building, unless the soldier starts on the building paths (core foot).
+`test_ai_control_large_v1.sqf` runs the same ground test on large vanilla buildings (barracks,
+offices, hospital, two Tanoa high-rises) to see whether building size is the difference.
