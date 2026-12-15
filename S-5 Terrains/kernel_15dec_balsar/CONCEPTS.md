@@ -84,3 +84,34 @@ Vanilla industrial bones with a CIS skin (HUMAN). Every class is a suggestion "t
 7. **Ground.** The levels come from 5 m contours on the slot picture (UNSURE until checked on the heightmap). The terraces need about 4 m of cut and 3 m of fill (ASSUMED), small enough to make the freeze.
 8. **Choke points.** The terrace ramps in the yard could turn into choke points. There should be at least two ramps per step, and the yard can also be reached from both flank halls.
 9. **Frame rate.** Low risk: about 900-1,200 objects plus smoke from the stacks, with G05's platoon base about 570 m away. Keep the stack smoke light.
+
+## S1-B East Shore Pump Station
+
+Direction: east shore terraces (HUMAN). Kind: pump and coolant station (HUMAN). Outside: open pipe terraces (HUMAN).
+
+### 1. Reference board (HUMAN)
+
+**What it is.** A working CIS pump and coolant station climbing the steep east shore of the lake. At the waterline, at 846 m, a long intake house draws lake water through large gratings. From it, three or four big pipelines run straight up the slope between buttressed terrace walls. There are four or five terraces, each with a valve house and a pump bay. The pipes end at the crown, at about 950 m, where a pump house and a ring of tall coolant tanks stand against the skyline. The whole station rises about 105 m in about 250-300 m (MEASURED from the 5 m contours on the slot picture, between about 6250 N and 6550 N).
+
+**What it's made of.** Grey and bronze CIS plating on the walls, ribbed pipes with banded joints and red valve wheels, and dark grated catwalks along each terrace. The terrace walls are pale concrete with buttresses, strip lights along their tops, and blue-white coolant lights at the pumps. Frost and steam vent where the pipes meet the tanks. **Nothing is left plain black.**
+
+- **From 300 m (across the lake):** pale terrace bands stepping up the dark spruce slope, crossed by bright parallel pipes, with the tank ring at the top.
+- **From 150 m:** the buttresses, the valve houses, the catwalks along each terrace and the steam at the crown.
+- **From 60 m:** pipe joints, valve wheels, grilles, pump bays, warning markings and the sound of rushing water.
+
+**Walking up.** From the water's edge you look up at the whole station stacked above you. You climb from terrace to terrace beside pipes taller than a man, with a deep drone of pumps and the hiss of steam getting louder as you go. It's cold up close, with frost on the pipes and the lake falling away behind you. It feels exposed, steep and relentless, like climbing a working machine.
+
+### 2. Massing plan
+_pending_
+
+### 3. Objective
+_pending_
+
+### 4. How players get in
+_pending_
+
+### 5. What it is built from
+_pending_
+
+### 6. Risks
+_pending_
