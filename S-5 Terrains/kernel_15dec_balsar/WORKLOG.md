@@ -19,6 +19,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 13 | S1-A part 5 draft | draft offered | accepted | HUMAN |
 | 14 | S1-A risks (part 6) | draft offered | accepted | HUMAN |
 | 15 | S1-B kind of place (part 1) | A droid storage vault / B pump + coolant station / C shield generator battery | B pump + coolant station | HUMAN |
+| 16 | S1-B outside look (part 1) | A open pipe terraces / B buried galleries + portals / C gantry spine | A open pipe terraces | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
