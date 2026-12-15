@@ -23,6 +23,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 17 | S1-B reference board (part 1) | draft offered | accepted | HUMAN |
 | 18 | S1-B objective (part 3) | A blow crown 2S / B close valves then blow crown P / C hit both ends P | B close valves then blow crown (P, 45-60 min ASSUMED) | HUMAN |
 | 19 | S1-B ways in (part 4) | A three foot sides / B three foot + crown pad / C + service track | B three foot sides + crown pad | HUMAN |
+| 20 | S1-B layout (part 2) | A straight stack / B converging fan / C two staggered wings | A straight stack | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
