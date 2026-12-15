@@ -7,6 +7,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 1 | Slot to start | A Slot 1 lake bowl / B Slot 2 below dam | A (Slot 1) | HUMAN |
 | 2 | Slot 1 three directions | 1 headland, 2 east terraces, 3 river-mouth span, 4 offshore causeway platform | 1, 2, 3 | HUMAN |
 | 3 | S1-A kind of place (part 1) | A droid foundry / B coolant+fuel works / C listening post | A droid foundry | HUMAN |
+| 4 | S1-A outside look (part 1) | A waterfront face / B stepped roofline / C walled yard | B stepped roofline | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
