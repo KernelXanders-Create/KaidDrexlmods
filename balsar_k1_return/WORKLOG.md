@@ -1,0 +1,18 @@
+# Balsar K1 set pieces: decisions log (working file, not part of the return)
+
+Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
+
+| # | Item | Options offered | Pick | Mark |
+|---|---|---|---|---|
+| 1 | Slot to start | A Slot 1 lake bowl / B Slot 2 below dam | A (Slot 1) | HUMAN |
+| 2 | Slot 1 three directions | 1 headland, 2 east terraces, 3 river-mouth span, 4 offshore causeway platform | 1, 2, 3 | HUMAN |
+
+Concept ids (order as chosen, not ranked):
+- S1-A North headland works (HUMAN direction)
+- S1-B East shore terraces (HUMAN direction)
+- S1-C River-mouth span (HUMAN direction)
+
+## Open questions noted
+- G05 vs 116078 "Lakeside Works" naming (SLOTS.md vs command map).
+- Dam is shared by both slots; flag if both chosen concepts use it.
+- Lake water AI / swimming untested: no boat-only concept.
