@@ -104,8 +104,12 @@ Direction: east shore terraces (HUMAN). Kind: pump and coolant station (HUMAN). 
 ### 2. Massing plan
 _pending_
 
-### 3. Objective
-_pending_
+### 3. Objective (HUMAN)
+
+**Close the valves, then blow the crown.** Players close the valve house on each terrace, in any order and from any side, to stop the flow, and then destroy the pump house at the crown.
+- Size: platoon (P), so at least 205 garrison points.
+- Time: about 45-60 min for a platoon (ASSUMED).
+- Why the droids built it here: the deepest, coldest water in the lake is by the dam (up to about 39 m, MEASURED from the pack), the best coolant intake.
 
 ### 4. How players get in
 _pending_
