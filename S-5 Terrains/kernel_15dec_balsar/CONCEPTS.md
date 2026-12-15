@@ -73,5 +73,14 @@ Vanilla industrial bones with a CIS skin (HUMAN). Every class is a suggestion "t
 
 **Size:** about 900-1,200 objects (ASSUMED: roughly 8-10 vanilla bones, 500-700 skin pieces, 200-300 yard and quay pieces, plus the turret comps). Under the 1,500 cap.
 
-### 6. Risks
-_pending_
+### 6. Risks (HUMAN)
+
+1. **AI may not get into the halls.** The garrison counts on vanilla building paths. BLK48's large-vanilla-building control test (`test_ai_control_large_v1.sqf`) hasn't reported yet. If big vanilla halls fail it the way the BLK48 blocks did, AI won't move between floors or come in from outside. *First test:* that result, then one hall from the shortlist with soldiers sent in from the ground.
+2. **The neck sits on the outline's edge.** E1 is at the outline's V point, and the vehicle link to the north road runs along the edge. We'll probably need to ask for about 30-50 m more at the neck (UNSURE until the outline is checked against the road).
+3. **The carry-out may feel easy.** With the garrison weighted to the bottom, the way back up is lighter (only 15 in T1 and 15 in the yard). Miran's Refinery note was "make sure we have AI spawning there", so a reinforcement wave when the core is lifted is worth asking about. This is a mission-side question, not a build one.
+4. **It may read as an Earth factory.** Vanilla shapes plus a thin skin is the Citadel risk. It needs a look in game from 60, 150 and 300 m, with the skin finished on the lake-facing sides first.
+5. **The E4 roof pad.** The factory roof may not be flat or able to take a landing, and the pad is within reach of any anti-air turret comp placed on the headland. The fallback is a platform beside T1.
+6. **The quays and the water.** 10 garrison points stand on the concrete pier quays. Whether AI walk those decks wasn't confirmed by Suddra's tests (UNSURE: the W3 result isn't in the repo), and AI by the water is untested on Balsar. The quays are dressing; nothing needs a boat.
+7. **Ground.** The levels come from 5 m contours on the slot picture (UNSURE until checked on the heightmap). The terraces need about 4 m of cut and 3 m of fill (ASSUMED), small enough to make the freeze.
+8. **Choke points.** The terrace ramps in the yard could turn into choke points. There should be at least two ramps per step, and the yard can also be reached from both flank halls.
+9. **Frame rate.** Low risk: about 900-1,200 objects plus smoke from the stacks, with G05's platoon base about 570 m away. Keep the stack smoke light.

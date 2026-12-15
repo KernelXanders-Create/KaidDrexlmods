@@ -17,6 +17,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 11 | S1-A massing PNG (part 2) | draft drawn, 2 px = 1 m | accepted | HUMAN |
 | 12 | S1-A kit (part 5) | A modset CIS only / B vanilla bones + CIS skin / C custom halls | B vanilla bones + CIS skin | HUMAN |
 | 13 | S1-A part 5 draft | draft offered | accepted | HUMAN |
+| 14 | S1-A risks (part 6) | draft offered | accepted | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
