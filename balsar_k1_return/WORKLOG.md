@@ -11,6 +11,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 5 | S1-A reference board draft (part 1) | draft offered | accepted | HUMAN |
 | 6 | S1-A objective (part 3) | A destroy forges P / B shut down line + hold 2S / C take prototype out 2S | C take prototype out (2S, 30-45 min ASSUMED) | HUMAN |
 | 7 | Part order | proposed 3 and 4 before 2 | accepted implicitly (answered item 6) | HUMAN |
+| 8 | S1-A ways in (part 4) | A three land sides / B two land + LZ / C three land + roof pad | C three land sides + roof pad | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)

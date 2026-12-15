@@ -28,8 +28,16 @@ _pending_
 - Time: about 30-45 min for a platoon (ASSUMED).
 - Why the droids built it here: the most secluded spot on the lake for testing a new model.
 
-### 4. How players get in
-_pending_
+### 4. How players get in (HUMAN)
+
+Water is on three sides of the tip, so the land ways in are the neck and the two flanks. No routes and no order: only the ways in. Every way in on foot is at ground level. Flank slopes look under 40 deg on the 5 m contours (UNSURE: check on the heightmap).
+
+| Id | Side | Kind | Where from |
+|---|---|---|---|
+| E1 | Neck (north) | foot, vehicle | the road that crosses the outline's north edge; the vehicle way for the carry-out |
+| E2 | West flank | foot | along the shore from the head of the north-west arm |
+| E3 | East flank | foot | along the shore from the head of the north-east arm |
+| E4 | Top-tier roof pad | air | a pad on the T1 roof, beside the stacks |
 
 ### 5. What it is built from
 _pending_
