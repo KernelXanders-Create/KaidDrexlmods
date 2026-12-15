@@ -111,8 +111,16 @@ _pending_
 - Time: about 45-60 min for a platoon (ASSUMED).
 - Why the droids built it here: the deepest, coldest water in the lake is by the dam (up to about 39 m, MEASURED from the pack), the best coolant intake.
 
-### 4. How players get in
-_pending_
+### 4. How players get in (HUMAN)
+
+The station's back is to the hill and its front is to the water. No routes and no order: only the ways in. Slopes are about 18-25 deg (MEASURED from the contours), under the 40 deg foot limit. There is no road on this shore today, so there's no vehicle way in.
+
+| Id | Side | Kind | Where from |
+|---|---|---|---|
+| E1 | South | foot | along the shore from the dam's east end |
+| E2 | North | foot | along the shore from the north-east |
+| E3 | Crown (east) | foot | down over the hilltop from the east uplands |
+| E4 | Crown pad | air | a pad on the crown apron beside the tanks (crown ground is tight; may need a little room past the outline) |
 
 ### 5. What it is built from
 _pending_

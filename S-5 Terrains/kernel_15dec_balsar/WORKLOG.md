@@ -22,6 +22,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 16 | S1-B outside look (part 1) | A open pipe terraces / B buried galleries + portals / C gantry spine | A open pipe terraces | HUMAN |
 | 17 | S1-B reference board (part 1) | draft offered | accepted | HUMAN |
 | 18 | S1-B objective (part 3) | A blow crown 2S / B close valves then blow crown P / C hit both ends P | B close valves then blow crown (P, 45-60 min ASSUMED) | HUMAN |
+| 19 | S1-B ways in (part 4) | A three foot sides / B three foot + crown pad / C + service track | B three foot sides + crown pad | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
