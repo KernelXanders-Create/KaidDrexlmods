@@ -1,0 +1,34 @@
+# Balsar set pieces: concepts (Stage A, PROPOSAL, unranked)
+
+Every part is marked HUMAN or AI. Numbers are tagged MEASURED, ASSUMED or UNSURE (untagged = ASSUMED).
+
+## S1-A North Headland Foundry
+
+Direction: north headland works (HUMAN). Kind: droid foundry (HUMAN). Outside: stepped roofline (HUMAN).
+
+### 1. Reference board (HUMAN)
+
+**What it is.** A working CIS droid foundry that covers the tip of the north headland, between the lake's two northern arms. Its halls step down the spur in three or four tiers. The top tier is at the landward neck, at about 875-900 m (UNSURE: read from the 5 m contours, to be checked on the heightmap). The bottom tier meets the waterline at 846 m. The stacks are grouped on the top tier, so the building rises toward the land and drops toward the water.
+
+**What it's made of.** Bronze-tan and mid-grey CIS plating on the walls, with darker ribbed roofs edged in lighter metal caps. There's red and ochre hazard banding on doors and gantries, rows of strip lights, and orange glow from the furnace vents. **Nothing is left plain black.** Along the water, a buttressed plated skirt wall holds the lowest tier, and covered quays and slipways run into both arms. They're dressing only; nothing needs a boat.
+
+- **From 300 m (across the lake):** a stepped stack of roofs with a cluster of smoking stacks on top, clearly set into the spur against the spruce.
+- **From 150 m:** the buttresses, the quay roofs, the lit window bands and the gantries between tiers.
+- **From 60 m:** pipe runs, vents, conveyor housings, blast doors, unit markings and droid racks.
+
+**Walking up.** From the landward neck you reach the top roofs and the stacks first, and the whole works falls away below you toward the lake. The air shimmers with heat. There's a steady machine hum and the clank of conveyors, and lines of new droids are marched between halls. It feels busy, loud and industrial, a place that is clearly still producing.
+
+### 2. Massing plan
+_pending_
+
+### 3. Objective
+_pending_
+
+### 4. How players get in
+_pending_
+
+### 5. What it is built from
+_pending_
+
+### 6. Risks
+_pending_
