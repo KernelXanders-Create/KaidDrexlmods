@@ -21,8 +21,12 @@ Direction: north headland works (HUMAN). Kind: droid foundry (HUMAN). Outside: s
 ### 2. Massing plan
 _pending_
 
-### 3. Objective
-_pending_
+### 3. Objective (HUMAN)
+
+**Take the prototype out.** A new droid control core sits in the bottom assembly hall by the water. Players fight down through the tiers to reach it, then carry it back up and out at the neck.
+- Size: two-squad (2S).
+- Time: about 30-45 min for a platoon (ASSUMED).
+- Why the droids built it here: the most secluded spot on the lake for testing a new model.
 
 ### 4. How players get in
 _pending_
