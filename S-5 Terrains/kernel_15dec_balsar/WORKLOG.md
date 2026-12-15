@@ -14,7 +14,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 8 | S1-A ways in (part 4) | A three land sides / B two land + LZ / C three land + roof pad | C three land sides + roof pad | HUMAN |
 | 9 | S1-A layout (part 2) | A three straight tiers / B four-tier wedge / C U around stepped yard | C U around stepped yard | HUMAN |
 | 10 | S1-A garrison spread (part 2) | A even / B weighted bottom / C weighted top | B weighted to bottom (145 pts) | HUMAN |
-| 11 | S1-A massing PNG draft (part 2) | draft drawn, 2 px = 1 m | awaiting review | AI |
+| 11 | S1-A massing PNG (part 2) | draft drawn, 2 px = 1 m | accepted | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)

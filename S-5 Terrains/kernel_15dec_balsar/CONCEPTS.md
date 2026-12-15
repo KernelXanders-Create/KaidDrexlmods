@@ -18,8 +18,23 @@ Direction: north headland works (HUMAN). Kind: droid foundry (HUMAN). Outside: s
 
 **Walking up.** From the landward neck you reach the top roofs and the stacks first, and the whole works falls away below you toward the lake. The air shimmers with heat. There's a steady machine hum and the clank of conveyors, and lines of new droids are marched between halls. It feels busy, loud and industrial, a place that is clearly still producing.
 
-### 2. Massing plan
-_pending_
+### 2. Massing plan (HUMAN)
+
+`S1-A_MASSING.png` (2 px = 1 m, north up). Layout: a U of halls around a stepped yard (HUMAN). Garrison spread B, weighted to the bottom (HUMAN).
+
+| Mass | Where | Ground | Height | Tag |
+|---|---|---|---|---|
+| T1 furnace hall | at the neck, 12115-12235 E, 7155-7205 N | ~870 m | 20 m; 2 stacks to 40 m; E4 roof pad on its west end | heights ASSUMED, ground UNSURE |
+| W-hall (2 steps) | west flank, 12030-12075 E, 7040-7180 N | ~852 / 862 m | 16 m | same |
+| E-hall (2 steps) | east flank, 12315-12360 E, 7040-7180 N | ~852 / 862 m | 16 m | same |
+| Stepped yard | 12115-12275 E, 7040-7155 N | terraces 850 / 857 / 864 m | open; conveyor spine down the middle | same |
+| P-hall (prototype hall) | on the tip, 12100-12290 E, 6998-7040 N | ~848 m | 18 m | same |
+| Quays and slipways | both arms and the tip | waterline | 8 m roofs, dressing only | ASSUMED |
+
+- Spur: about 850 m at the tip to about 875 m at the outline's V point, about 6 deg (MEASURED from the 5 m contours on the slot picture).
+- Ground change: about 4 m cut and 3 m fill for the terraces (ASSUMED).
+- Garrison: P-hall and quays 55, W-hall 30, E-hall 30, T1 15, yard 15 = **145** (2S minimum 131). Counts HUMAN; positions AI-drawn, accepted.
+- The neck: E1 sits on the outline's V point; the vehicle link to the north road runs along the outline edge (open question).
 
 ### 3. Objective (HUMAN)
 
