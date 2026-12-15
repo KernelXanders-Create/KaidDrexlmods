@@ -54,8 +54,24 @@ Water is on three sides of the tip, so the land ways in are the neck and the two
 | E3 | East flank | foot | along the shore from the head of the north-east arm |
 | E4 | Top-tier roof pad | air | a pad on the T1 roof, beside the stacks |
 
-### 5. What it is built from
-_pending_
+### 5. What it is built from (HUMAN)
+
+Vanilla industrial bones with a CIS skin (HUMAN). Every class is a suggestion "to check"; vanilla names are the families believed to hold these parts (UNSURE).
+
+**Bones (vanilla, real floors and AI paths):**
+- **T1 furnaces:** a large vanilla factory or power-plant hall (Altis/Malden factory family, e.g. `Land_Factory_Main_F`, to check), plus two vanilla smokestacks (Malden diesel power plant family, to check). The E4 pad is a flat helipad piece on the roof or on a platform beside it (to check: the factory roof may not be flat).
+- **W-hall and E-hall:** two vanilla industrial sheds or warehouses per side, one per step (`Land_Shed_Big_F`, `Land_i_Shed_Ind_F`, Tanoa `Land_SM_01_shed_F` family, to check).
+- **P-hall:** one large vanilla hangar or warehouse that the core sits inside (Tanoa/Altis hangar family, to check).
+- **Quays and slipways:** vanilla concrete pier sections (`Land_PierConcrete_01_*`, the family used for Suddra's K2 and K4, to check) and a vanilla crane over each quay.
+- **Yard terraces:** retaining walls and concrete ramps between the terraces (vanilla concrete walls and `Land_RampConcrete_F`, to check), with the conveyor spine made of pipe racks.
+
+**Skin (modset CIS):**
+- Plating panels on the walls and roof edges, in bronze-tan and grey.
+- Hazard banding, strip lights, CIS banners and markings, pipe runs and vents (3AS, Legion Studios, JM's Structures, Sci-fi Support Plus, Gliese and Miranda; exact classes to check).
+- Droid racks and assembly props in the halls.
+- Turrets from current library comps only, with nothing from the banned list.
+
+**Size:** about 900-1,200 objects (ASSUMED: roughly 8-10 vanilla bones, 500-700 skin pieces, 200-300 yard and quay pieces, plus the turret comps). Under the 1,500 cap.
 
 ### 6. Risks
 _pending_
