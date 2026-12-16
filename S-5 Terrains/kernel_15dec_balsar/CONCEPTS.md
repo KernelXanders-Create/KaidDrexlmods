@@ -190,8 +190,23 @@ Ground (MEASURED from the slot picture): the dry river comes straight down from 
 
 **Walking up.** You come along a gentle shore or down the dry bed toward a gate far taller than anything around it. The towers loom over you, and the machinery creaks and ticks as it holds the gates. The apron is open and exposed underfoot. It feels heavy and watchful, like something built to hold back a flood.
 
-### 2. Massing plan
-_pending_
+### 2. Massing plan (HUMAN)
+
+`S1-C_MASSING.png` (2 px = 1 m, north up). Layout: symmetric (HUMAN). Garrison spread A, even (HUMAN).
+
+| Mass | Where | Size | Height | Tag |
+|---|---|---|---|---|
+| Gate block | across the bed, 13150-13196 E, 7385-7397 N | 46 x 12 m | 18 m | ASSUMED |
+| W-tower / E-tower | either side of the gate, 13120-13150 E and 13196-13226 E, 7378-7406 N | 30 x 28 m each | 35 m (tallest) | ASSUMED |
+| W-yard / E-yard | upstream of each tower, 13088-13150 E and 13196-13258 E, 7406-7470 N | about 62 x 64 m each | 6 m walls | ASSUMED |
+| Levee stubs | out from each tower along the banks | about 27 m each | 8 m | ASSUMED |
+| Spillway apron | from the gate's foot south-west into the inlet, 7345-7385 N | 4 steps | about 1.5 m per step | ASSUMED |
+| E4 LZ | flat east bank, about 13310, 7440 | 50 m clear | - | ASSUMED |
+
+- Ground: bed about 850 m at the mouth, 13-20 m wide, rising to about 860 m at 7610 N; banks gentle, no gorge (MEASURED from the slot picture).
+- Ground change: towers and levees on fill plinths, up to about 6 m of fill; about 3 m of cut for the apron (ASSUMED).
+- Garrison: W-tower 30, E-tower 30, W-yard 30, E-yard 30, gate deck 20 = **140** (2S minimum 131). Counts HUMAN; positions AI-drawn, accepted.
+- About 250 x 125 m overall, the most compact of the three Slot 1 pieces.
 
 ### 3. Objective (HUMAN)
 
