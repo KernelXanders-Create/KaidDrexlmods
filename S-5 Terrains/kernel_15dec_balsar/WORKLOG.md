@@ -24,6 +24,8 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 18 | S1-B objective (part 3) | A blow crown 2S / B close valves then blow crown P / C hit both ends P | B close valves then blow crown (P, 45-60 min ASSUMED) | HUMAN |
 | 19 | S1-B ways in (part 4) | A three foot sides / B three foot + crown pad / C + service track | B three foot sides + crown pad | HUMAN |
 | 20 | S1-B layout (part 2) | A straight stack / B converging fan / C two staggered wings | A straight stack | HUMAN |
+| 21 | S1-B garrison spread (part 2) | A even / B crown-weighted / C valve-weighted | A even: I 25, T1 40, T2 40, T3 40, T4 35, C 35 = 215 | HUMAN |
+| 22 | S1-B crown placement (correction: inside outline the crown band is ~925 m, not ~950 m, except at the south end) | A 925 m crown / B shift south onto 959 m point / C ask for outline +60-80 m east | awaiting | - |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
