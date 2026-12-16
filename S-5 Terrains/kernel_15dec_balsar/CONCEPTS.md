@@ -193,8 +193,13 @@ Ground (MEASURED from the slot picture): the dry river comes straight down from 
 ### 2. Massing plan
 _pending_
 
-### 3. Objective
-_pending_
+### 3. Objective (HUMAN)
+
+**Open the gates.** Players take both gatehouses and work the controls in each tower to open the gates.
+- Size: two-squad (2S), so at least 131 garrison points.
+- Time: about 25-40 min for a platoon (ASSUMED).
+- Why the droids built it here: whoever holds this gate controls the lake's level, and with it the dam and every works on the shore.
+- Note: the river is dry, so opening the gates releases no real water; the payoff is sound, alarms and the gates moving (a mission-side effect to check).
 
 ### 4. How players get in
 _pending_
