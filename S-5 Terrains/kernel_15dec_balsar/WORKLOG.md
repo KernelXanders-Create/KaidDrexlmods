@@ -27,6 +27,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 21 | S1-B garrison spread (part 2) | A even / B crown-weighted / C valve-weighted | A even: I 25, T1 40, T2 40, T3 40, T4 35, C 35 = 215 | HUMAN |
 | 22 | S1-B crown placement (correction: inside outline the crown band is ~925 m, not ~950 m, except at the south end) | A 925 m crown / B shift south onto 959 m point / C ask for outline +60-80 m east | A crown ~925 m, board corrected (rise ~80 m) | HUMAN |
 | 23 | S1-B massing PNG (part 2) | draft drawn, 2 px = 1 m | accepted | HUMAN |
+| 24 | S1-B kit (part 5) | A vanilla bones + CIS skin / B CIS buildings + vanilla pipes / C vanilla infrastructure, light skin | B CIS buildings + vanilla pipes | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
