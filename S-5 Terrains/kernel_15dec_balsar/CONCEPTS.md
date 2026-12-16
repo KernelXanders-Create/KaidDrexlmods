@@ -259,3 +259,34 @@ Library tower comps with a built gate (HUMAN). Every class and comp name is a su
 9. **It may read as an Earth canal.** Vanilla canal walls are the Citadel risk. The skin and machinery go on the lake-facing face first, and it needs a look in game from 60, 150 and 300 m.
 10. **Ground.** Up to about 6 m of fill for the plinths and levees, and about 3 m of cut for the apron (ASSUMED). The levels come from 5 m contours (UNSURE until checked on the heightmap). Fill is simpler than a deep cut, but it still has to beat the freeze.
 11. **Frame rate.** Low risk: about 600-900 objects, the lightest of the three.
+
+## S2-A Dam Keep
+
+Direction: dam-face works (HUMAN). Kind: command bunker (HUMAN). Outside: central keep (HUMAN).
+
+### 1. Reference board (HUMAN)
+
+**What it is.** A working CIS command bunker built into the middle of Balsam Dam's downstream face, at about 12186, 6100. Its keep is a tall stepped bastion about 100-150 m wide. It rises from an armoured entrance hall at the dam's toe, at 802 m, up the face to the crest at 849 m, a climb of about 46 m (MEASURED, from `SLOTS.md`). Each step back is a gallery with a band of armoured observation slits looking down the valley. Above it, a short cluster of antenna and sensor masts stands on the crest's downstream edge. Either side of the keep, the earth face stays clean, dressed with drain channels, lights and markers. It is where the droids command the whole valley and the lake works from.
+
+**What it's made of.** Dark-grey and bronze CIS armour plating, set over pale concrete footings that step with the face. The observation slits are lit amber from inside, there's red and ochre hazard banding at the blast doors, and strip lights run along each gallery lip. Small turret blisters sit at the corners of each step. The masts are pale metal with red beacons and dish arrays. **Nothing is left plain black**, and the plating is broken by lit bands, banding and concrete.
+
+- **From 300 m (down the valley):** a stepped bastion locked into the middle of the long dam, with lit bands at each step and masts on top against the sky.
+- **From 150 m:** the gallery slits, the turret blisters, the drain channels down the face and the size of the entrance hall's doors.
+- **From 60 m:** plating seams, rivets, vents, hatches, ladders, unit markings and the hum of comms gear.
+
+**Walking up.** You come up the valley floor toward a wall of earth with a fortress set in its heart. The keep looks down on you from every step and you feel watched the whole way. The entrance hall's blast doors are huge and shut. It feels cold, ordered and military, the brain of the place.
+
+### 2. Massing plan
+_pending_
+
+### 3. Objective
+_pending_
+
+### 4. How players get in
+_pending_
+
+### 5. What it is built from
+_pending_
+
+### 6. Risks
+_pending_

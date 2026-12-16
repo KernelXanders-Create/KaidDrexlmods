@@ -46,6 +46,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 40 | Slot 2 three directions | 1 dam-face works, 2 valley barrage, 3 NW corner works, 4 dam-crest battery | 1, 2, 3 (S2-A dam-face, S2-B barrage, S2-C NW corner) | HUMAN |
 | 41 | S2-A kind of place (part 1) | A hidden droid hangar / B command bunker / C hydro power station | B command bunker | HUMAN |
 | 42 | S2-A outside look (part 1) | A long gallery bands / B central keep / C twin buttresses | B central keep | HUMAN |
+| 43 | S2-A reference board (part 1) | draft offered | accepted | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
