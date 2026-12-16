@@ -136,8 +136,27 @@ The station's back is to the hill and its front is to the water. No routes and n
 | E3 | Crown (east) | foot | down over the hilltop from the east uplands |
 | E4 | Crown pad | air | a pad on the crown apron beside the tanks (crown ground is tight; may need a little room past the outline) |
 
-### 5. What it is built from
-_pending_
+### 5. What it is built from (HUMAN)
+
+CIS buildings, vanilla pipes (HUMAN). Every class is a suggestion "to check".
+
+**CIS buildings (modset, the parts players fight for):**
+- **Valve houses V1-V4:** small CIS bunkers or prefab huts (3AS, JM's Structures, Gliese and Miranda families, to check), each wrapped round the pipe group with a red valve-wheel station inside. If the library has a small CIS bunker comp with garrison points at about this size, use that instead (name to check).
+- **Pump house:** the largest CIS prefab or hangar-type shell in the modset that fits a 15 x 55 m footprint (to check), with the E4 pad as a CIS landing-pad piece beside it at the north end of the crown.
+- **Intake house:** CIS wall and plating runs along the waterline with gratings and lights, not a full building. The garrison stands on its walkway.
+
+**Vanilla bones (the outline):**
+- **Pipelines:** four runs of large vanilla industrial pipe on supports (Altis power-plant and pipeline families, to check), about 300 m each.
+- **Tanks:** four large vanilla fuel or coolant tanks (Altis tank-farm family, to check).
+- **Terraces:** vanilla concrete retaining walls and `Land_RampConcrete_F` (to check), with at least two ramps per terrace so no single stair carries everyone.
+
+**Skin (modset CIS):**
+- Plating bands on the terrace walls and tanks.
+- Strip lights along the wall tops, and blue-white coolant lights at the pumps.
+- Banded pipe joints, CIS markings and hazard stripes.
+- Steam or frost effects at the crown, kept light.
+
+**Size:** about 900-1,300 objects (ASSUMED: about 120-160 pipe and support pieces, 100-150 wall and ramp pieces, 6-10 CIS buildings or comps, 4 tanks, and about 500-700 skin pieces). Under the 1,500 cap.
 
 ### 6. Risks
 _pending_
