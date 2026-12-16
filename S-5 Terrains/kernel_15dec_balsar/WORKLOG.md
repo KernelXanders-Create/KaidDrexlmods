@@ -37,6 +37,8 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 31 | S1-C objective (part 3) | A wreck gate machinery 2S / B open the gates 2S / C free captives S | B open the gates (2S, 25-40 min ASSUMED) | HUMAN |
 | 32 | S1-C ways in (part 4) | A three land sides / B three land + LZ / C two banks + LZ, bed closed | B three land sides + LZ | HUMAN |
 | 33 | S1-C layout (part 2) | A symmetric / B asymmetric / C gate set back | A symmetric | HUMAN |
+| 34 | S1-C garrison spread (part 2) | A even / B towers heavy / C yards heavy | A even: towers 30+30, yards 30+30, gate deck 20 = 140 | HUMAN |
+| 35 | S1-C massing PNG (part 2) | draft drawn, 2 px = 1 m | awaiting review | AI |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
