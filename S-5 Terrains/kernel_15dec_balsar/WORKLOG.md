@@ -43,6 +43,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 37 | S1-C part 5 draft | draft offered | accepted | HUMAN |
 | 38 | S1-C risks (part 6) | draft offered | accepted | HUMAN |
 | 39 | S1-B risk 11 correction | A reword toward Slot 2 / B drop cross-piece part | A reword toward Slot 2 | HUMAN |
+| 40 | Slot 2 three directions | 1 dam-face works, 2 valley barrage, 3 NW corner works, 4 dam-crest battery | 1, 2, 3 (S2-A dam-face, S2-B barrage, S2-C NW corner) | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
