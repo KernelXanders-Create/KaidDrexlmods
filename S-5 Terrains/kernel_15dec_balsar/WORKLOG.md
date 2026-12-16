@@ -31,6 +31,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 25 | S1-B part 5 draft | draft offered | accepted | HUMAN |
 | 26 | S1-B risks (part 6) | draft offered | accepted | HUMAN |
 | 27 | S1-C ground finding | river mouth is a shallow bed on gentle ground, no gorge (MEASURED from slot picture) | noted | - |
+| 28 | S1-C kind of place (part 1) | A sluice + flood gate / B vehicle depot bridge / C dredge + sorting plant | A sluice + flood gate | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
