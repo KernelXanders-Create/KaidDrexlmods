@@ -171,3 +171,36 @@ CIS buildings, vanilla pipes (HUMAN). Every class is a suggestion "to check".
 9. **Ground.** About 6 m of cut and 4 m of fill (ASSUMED), more than S1-A because the slope is steeper. The levels come from 5 m contours (UNSURE until checked on the heightmap).
 10. **The dam's east end.** E1 comes along the shore from the dam's east end. If a Slot 2 concept builds there, flag the overlap.
 11. **Frame rate.** About 900-1,300 objects plus steam effects. S1-A is about 900 m away across the lake (MEASURED from the two centres). If both pieces go into the same mission, that's about 2,500 objects in view together, which is a reason to keep them in separate missions (house rule 12 allows that).
+
+## S1-C River-Mouth Sluice
+
+Direction: river-mouth span (HUMAN). Kind: sluice and flood gate (HUMAN). Outside: gate towers and a spillway apron (HUMAN).
+
+Ground (MEASURED from the slot picture): the dry river comes straight down from the north at about x 13173 and meets the lake at about 13160, 7357. Its bed is about 13-20 m wide and crosses the 850 m contour at about 7427 N, rising gently to about 860 m at the outline's north edge (about 7610 N). Both banks are gentle; there is no gorge.
+
+### 1. Reference board (HUMAN)
+
+**What it is.** A working CIS flood gate across the mouth of the dry river, where it meets the lake's north-east corner at about 13160, 7360. A short, tall gate block closes the 13-20 m bed. It stands between two gatehouse towers, one on each bank, with its gearing, chains and great wheels showing on the outside. On the lake side, a stepped concrete spillway apron runs from the foot of the gate down into the water, falling only about 4-6 m because the ground is gentle (MEASURED: the bed is about 850 m at the mouth). The levees are short stubs that tie the towers into the banks. Upstream, the dry stony bed runs north behind the closed gates. The droids keep the gates shut against the river's seasonal floods to protect the lake works.
+
+**What it's made of.** Heavy grey and bronze CIS plating on the gate block and towers, set on a pale concrete base. The gear housings and wheels are dark metal with red and ochre hazard banding, and the chains are thick and polished at the wear points. Strip lights run on each tower crown, the gate leaves have a band of lights, and floodlights face down the apron. The apron is pale concrete with dark wet lines on its steps. **Nothing is left plain black.**
+
+- **From 300 m (across the lake):** two tall towers framing a lit gate at the end of the lake's north-east arm, with the pale apron stepping down into the water.
+- **From 150 m:** the gearing, the chains and wheels, the tower windows and the light bands.
+- **From 60 m:** rivets, plating seams, gauge panels, ladders, warning markings and the drip and groan of the gates under load.
+
+**Walking up.** You come along a gentle shore or down the dry bed toward a gate far taller than anything around it. The towers loom over you, and the machinery creaks and ticks as it holds the gates. The apron is open and exposed underfoot. It feels heavy and watchful, like something built to hold back a flood.
+
+### 2. Massing plan
+_pending_
+
+### 3. Objective
+_pending_
+
+### 4. How players get in
+_pending_
+
+### 5. What it is built from
+_pending_
+
+### 6. Risks
+_pending_

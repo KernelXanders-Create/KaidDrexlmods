@@ -33,6 +33,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 27 | S1-C ground finding | river mouth is a shallow bed on gentle ground, no gorge (MEASURED from slot picture) | noted | - |
 | 28 | S1-C kind of place (part 1) | A sluice + flood gate / B vehicle depot bridge / C dredge + sorting plant | A sluice + flood gate | HUMAN |
 | 29 | S1-C outside look (part 1) | A long levee walls + towers / B gate towers + spillway apron / C machinery bridge | B gate towers + spillway apron | HUMAN |
+| 30 | S1-C reference board (part 1) | draft offered | accepted | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
