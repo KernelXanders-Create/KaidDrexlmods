@@ -227,8 +227,24 @@ The lake side and the apron face the water, so they aren't a way in. No routes a
 | E3 | East bank | foot | from the east shore and uplands |
 | E4 | East bank LZ | air | the flat east bank, just inside the outline |
 
-### 5. What it is built from
-_pending_
+### 5. What it is built from (HUMAN)
+
+Library tower comps with a built gate (HUMAN). Every class and comp name is a suggestion "to check".
+
+**Towers (library comps, the objective):**
+- **W-tower and E-tower:** the tallest current CIS tower comp in the library that carries its own garrison points. "CIS Turbolaser Tower with GPs" from the Suddra kit is the starting candidate (current name and height to check), placed as built. Following the "used as built" rule, nothing is added inside it and no entrances are added.
+- **The control room:** the "open the gates" controls go at an existing floor or platform of each comp. If no comp reaches about 35 m, the towers stand on built fill plinths to gain height, and the massing heights are adjusted.
+- **Garrison:** the comp's own points count toward each tower's 30. If a comp brings more or fewer, the yards are rebalanced to keep 140 in total.
+
+**Built gate (vanilla concrete with a CIS skin):**
+- **Gate block:** vanilla concrete canal or retaining walls (Altis canal-wall family, to check) as the body, and the two gate leaves as large CIS blast-door panels from the modset (3AS or Legion Studios, to check). The gate deck walkway on top is built from vanilla concrete platform pieces.
+- **Machinery:** gear housings, wheels and chains from the modset's sci-fi machinery props (Sci-fi Support Plus, Gliese and Miranda, to check), placed outside the tower comps, on the gate block and plinths only.
+- **Levee stubs and yard walls:** vanilla concrete walls with CIS plating, with gates on the outer sides only.
+- **Apron:** vanilla concrete slabs and `Land_RampConcrete_F` (to check), in four steps.
+
+**Skin (modset CIS):** plating on the gate block, levees and plinths, light bands on the gate leaves, floodlights down the apron, hazard banding and CIS markings. It goes on the built parts only, never on the comps.
+
+**Size:** about 600-900 objects (ASSUMED: the two tower comps as built (counts to check), about 100 gate and apron pieces, about 70 wall pieces, and about 300-500 skin and machinery pieces). Well under the 1,500 cap.
 
 ### 6. Risks
 _pending_

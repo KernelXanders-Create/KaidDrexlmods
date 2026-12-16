@@ -40,6 +40,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 34 | S1-C garrison spread (part 2) | A even / B towers heavy / C yards heavy | A even: towers 30+30, yards 30+30, gate deck 20 = 140 | HUMAN |
 | 35 | S1-C massing PNG (part 2) | draft drawn, 2 px = 1 m | accepted | HUMAN |
 | 36 | S1-C kit (part 5) | A library tower comps + built gate / B vanilla bones + CIS skin / C CIS buildings + vanilla concrete | A library tower comps + built gate | HUMAN |
+| 37 | S1-C part 5 draft | draft offered | accepted | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
