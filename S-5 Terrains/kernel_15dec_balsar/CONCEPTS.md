@@ -201,8 +201,16 @@ _pending_
 - Why the droids built it here: whoever holds this gate controls the lake's level, and with it the dam and every works on the shore.
 - Note: the river is dry, so opening the gates releases no real water; the payoff is sound, alarms and the gates moving (a mission-side effect to check).
 
-### 4. How players get in
-_pending_
+### 4. How players get in (HUMAN)
+
+The lake side and the apron face the water, so they aren't a way in. No routes and no order: only the ways in. The north road passes about 250 m north-west of the gate (MEASURED from the slot picture); the dry bed is a gentle, open way in from the north.
+
+| Id | Side | Kind | Where from |
+|---|---|---|---|
+| E1 | West bank | foot, vehicle | from the north road |
+| E2 | Dry bed (north) | foot, vehicle | down the bed from the north |
+| E3 | East bank | foot | from the east shore and uplands |
+| E4 | East bank LZ | air | the flat east bank, just inside the outline |
 
 ### 5. What it is built from
 _pending_
