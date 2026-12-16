@@ -42,6 +42,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 36 | S1-C kit (part 5) | A library tower comps + built gate / B vanilla bones + CIS skin / C CIS buildings + vanilla concrete | A library tower comps + built gate | HUMAN |
 | 37 | S1-C part 5 draft | draft offered | accepted | HUMAN |
 | 38 | S1-C risks (part 6) | draft offered | accepted | HUMAN |
+| 39 | S1-B risk 11 correction | A reword toward Slot 2 / B drop cross-piece part | A reword toward Slot 2 | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)

@@ -170,7 +170,7 @@ CIS buildings, vanilla pipes (HUMAN). Every class is a suggestion "to check".
 8. **It may read as an Earth plant.** Vanilla pipes and tanks are the Citadel risk. The CIS skin goes on the lake-facing side first, and it needs a look in game from 60, 150 and 300 m.
 9. **Ground.** About 6 m of cut and 4 m of fill (ASSUMED), more than S1-A because the slope is steeper. The levels come from 5 m contours (UNSURE until checked on the heightmap).
 10. **The dam's east end.** E1 comes along the shore from the dam's east end. If a Slot 2 concept builds there, flag the overlap.
-11. **Frame rate.** About 900-1,300 objects plus steam effects. S1-A is about 900 m away across the lake (MEASURED from the two centres). If both pieces go into the same mission, that's about 2,500 objects in view together, which is a reason to keep them in separate missions (house rule 12 allows that).
+11. **Frame rate.** About 900-1,300 objects plus steam effects; keep the steam light. The Slot 2 piece below the dam is about 0.7 km away (MEASURED, from S1-B's centre to the dam centre in the pack). If both go into the same mission they are in view together, which is a reason to keep them in separate missions (house rule 12 allows that). *Reworded 16 Dec (item 39, HUMAN): Miran picks one concept per slot, so S1-A and S1-B are never built together.*
 
 ## S1-C River-Mouth Sluice
 
