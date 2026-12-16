@@ -246,5 +246,16 @@ Library tower comps with a built gate (HUMAN). Every class and comp name is a su
 
 **Size:** about 600-900 objects (ASSUMED: the two tower comps as built (counts to check), about 100 gate and apron pieces, about 70 wall pieces, and about 300-500 skin and machinery pieces). Well under the 1,500 cap.
 
-### 6. Risks
-_pending_
+### 6. Risks (HUMAN)
+
+1. **The tower comps may not fit.** The library tower may be much shorter than 35 m, a different footprint from 30 x 28 m, or not read as a gatehouse. The fallback is fill plinths for height and adjusted massing. *First check:* the candidate comp's real size and garrison count.
+2. **"Used as built".** Nothing can be added inside the comps, so the gate controls must sit at a floor or platform the comp already has. If none suits, the controls move to the gate deck, which is outside the comps.
+3. **A dry payoff.** Opening the gates releases no real water, because the river is dry. The payoff depends on mission effects (the gates moving, alarms, sound), so it could feel flat. That's a mission-side question.
+4. **Holding both towers at once.** If the droids retake one tower, the "open" step may stall. How that's handled, and whether reinforcements come, is mission-side (Miran's Refinery note about AI spawning applies).
+5. **AI on the gate deck.** 20 garrison points stand on a built concrete-platform walkway. Whether AI walk placed platform decks wasn't confirmed by Suddra's tests (UNSURE: W3's result isn't in the repo).
+6. **Vehicles in the dry bed.** E2 runs vehicles down a 13-20 m stony bed. AI driving there is untested. The bed between the yards is also a killing ground in front of the gate. It isn't the only way in, but it could become the obvious one.
+7. **Heron Knob's anti-air.** The E4 LZ is about 1.4 km from Heron Knob's flak crown (MEASURED from the two positions in the pack). Whether its range reaches the LZ is UNSURE and needs checking in game.
+8. **Apron and water.** The bottom apron step meets the untested water at the inlet's edge. The apron is dressing; nothing needs a boat.
+9. **It may read as an Earth canal.** Vanilla canal walls are the Citadel risk. The skin and machinery go on the lake-facing face first, and it needs a look in game from 60, 150 and 300 m.
+10. **Ground.** Up to about 6 m of fill for the plinths and levees, and about 3 m of cut for the apron (ASSUMED). The levels come from 5 m contours (UNSURE until checked on the heightmap). Fill is simpler than a deep cut, but it still has to beat the freeze.
+11. **Frame rate.** Low risk: about 600-900 objects, the lightest of the three.

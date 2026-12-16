@@ -126,5 +126,69 @@
       }
     ],
     "HUMAN_or_AI": "HUMAN"
+  },
+  {
+    "slot": "S1",
+    "concept_id": "S1-C",
+    "name": "River-Mouth Sluice",
+    "tier": "2S",
+    "footprint_m": [
+      250,
+      130
+    ],
+    "centre_xy": [
+      13173,
+      7408
+    ],
+    "tallest_m": 35,
+    "minutes": [
+      25,
+      40
+    ],
+    "garrison_points": 140,
+    "objects_estimate": 900,
+    "cut_fill_max_m": [
+      3,
+      6
+    ],
+    "entrances": [
+      {
+        "id": "E1",
+        "xy": [
+          13050,
+          7445
+        ],
+        "kind": "vehicle",
+        "side": "west bank, from the north road; foot too"
+      },
+      {
+        "id": "E2",
+        "xy": [
+          13173,
+          7540
+        ],
+        "kind": "vehicle",
+        "side": "down the dry river bed from the north; foot too"
+      },
+      {
+        "id": "E3",
+        "xy": [
+          13262,
+          7352
+        ],
+        "kind": "foot",
+        "side": "east bank, from the east shore and uplands"
+      },
+      {
+        "id": "E4",
+        "xy": [
+          13310,
+          7440
+        ],
+        "kind": "air",
+        "side": "LZ on the flat east bank"
+      }
+    ],
+    "HUMAN_or_AI": "HUMAN"
   }
 ]
