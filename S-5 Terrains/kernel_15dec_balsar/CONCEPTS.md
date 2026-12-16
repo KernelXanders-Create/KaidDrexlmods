@@ -158,5 +158,16 @@ CIS buildings, vanilla pipes (HUMAN). Every class is a suggestion "to check".
 
 **Size:** about 900-1,300 objects (ASSUMED: about 120-160 pipe and support pieces, 100-150 wall and ramp pieces, 6-10 CIS buildings or comps, 4 tanks, and about 500-700 skin pieces). Under the 1,500 cap.
 
-### 6. Risks
-_pending_
+### 6. Risks (HUMAN)
+
+1. **AI in the CIS buildings.** The garrison depends on how AI behave in modset bunkers and prefabs, which nobody has tested. BLK48 already showed that non-vanilla buildings can fail AI pathing. *First test:* one candidate valve-house bunker, with soldiers sent in from the ground.
+2. **The crown is tight.** It's only about 20-40 m deep before the outline's edge, and it has to hold the pump house (about 15 x 55 m), four tanks and the E4 pad. We may need to ask for about 20-30 m more to the east (UNSURE until it's laid out on the heightmap).
+3. **Heron Knob's anti-air.** Heron Knob (C18) is a flak crown (anti-air ring) on the east hilltop, 1.3-1.5 km away and about 275 m higher (from the pack). Air coming to E4 may be under its guns. Whether its range reaches the crown is UNSURE and needs checking in game.
+4. **AI on the slope.** Droids standing on a 18-25 deg slope or along terrace walls may slide or get stuck. Garrison points go on the terrace flats and the building floors only.
+5. **Choke points.** Climbing terrace to terrace could funnel everyone onto the ramps. There should be at least two ramps per terrace, and the slope between terraces stays walkable (under 40 deg).
+6. **Long sight lines over the water.** The whole face looks west over the lake to the west shore road, about 600-900 m away (ASSUMED). Attackers and droids can trade fire across the water. That's a feature for supporting fire, but it can stall an attack. The west shore road runs within about 25 m of the water.
+7. **The waterline.** 25 garrison points stand at the intake by the water, and AI by the water is untested on Balsar. Nothing needs a boat.
+8. **It may read as an Earth plant.** Vanilla pipes and tanks are the Citadel risk. The CIS skin goes on the lake-facing side first, and it needs a look in game from 60, 150 and 300 m.
+9. **Ground.** About 6 m of cut and 4 m of fill (ASSUMED), more than S1-A because the slope is steeper. The levels come from 5 m contours (UNSURE until checked on the heightmap).
+10. **The dam's east end.** E1 comes along the shore from the dam's east end. If a Slot 2 concept builds there, flag the overlap.
+11. **Frame rate.** About 900-1,300 objects plus steam effects. S1-A is about 900 m away across the lake (MEASURED from the two centres). If both pieces go into the same mission, that's about 2,500 objects in view together, which is a reason to keep them in separate missions (house rule 12 allows that).
