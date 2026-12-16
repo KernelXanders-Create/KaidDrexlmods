@@ -30,6 +30,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 24 | S1-B kit (part 5) | A vanilla bones + CIS skin / B CIS buildings + vanilla pipes / C vanilla infrastructure, light skin | B CIS buildings + vanilla pipes | HUMAN |
 | 25 | S1-B part 5 draft | draft offered | accepted | HUMAN |
 | 26 | S1-B risks (part 6) | draft offered | accepted | HUMAN |
+| 27 | S1-C ground finding | river mouth is a shallow bed on gentle ground, no gorge (MEASURED from slot picture) | noted | - |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
