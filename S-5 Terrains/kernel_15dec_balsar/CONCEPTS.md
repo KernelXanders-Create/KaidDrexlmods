@@ -101,8 +101,22 @@ Direction: east shore terraces (HUMAN). Kind: pump and coolant station (HUMAN). 
 
 **Walking up.** From the water's edge you look up at the whole station stacked above you. You climb from terrace to terrace beside pipes taller than a man, with a deep drone of pumps and the hiss of steam getting louder as you go. It's cold up close, with frost on the pipes and the lake falling away behind you. It feels exposed, steep and relentless, like climbing a working machine.
 
-### 2. Massing plan
-_pending_
+### 2. Massing plan (HUMAN)
+
+`S1-B_MASSING.png` (2 px = 1 m, north up). Layout: straight stack (HUMAN). Garrison spread A, even (HUMAN). Crown at about 925 m inside the outline (HUMAN, item 22).
+
+| Mass | Where | Level | Height | Tag |
+|---|---|---|---|---|
+| I intake house | along the waterline, about 6380-6490 N | ~847 m | 12 m | height ASSUMED |
+| T1-T4 terraces | following the contours, about 6340-6530 N | 855 / 870 / 888 / 903 m | 5 m terrace walls | levels from MEASURED contours; walls ASSUMED |
+| V1-V4 valve houses | one per terrace, over the pipe group (about 6392-6465 N) | on each terrace | 10 m | ASSUMED |
+| Pipelines (4) | straight up the slope, east-west, about 6405-6450 N | intake to crown | 3 m across | ASSUMED |
+| C crown | from the ~912 m line to the outline edge | ~915-925 m | pump house 16 m; 4 tanks 22 m (tallest); E4 pad at its north end | ASSUMED |
+
+- Ground: water 846 m; the 925 m contour runs along the outline's east edge; rise about 80 m over 250-300 m, about 18-25 deg (MEASURED from the 5 m contours).
+- Ground change: about 6 m cut and 4 m fill for the terraces (ASSUMED).
+- Garrison: I 25, T1 40, T2 40, T3 40, T4 35, C 35 = **215** (P minimum 205). Counts HUMAN; positions AI-drawn, accepted.
+- The crown is only about 20-40 m deep before the outline edge, so the tanks and the pad are tight.
 
 ### 3. Objective (HUMAN)
 
