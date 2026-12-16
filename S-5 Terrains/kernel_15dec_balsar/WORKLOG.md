@@ -36,6 +36,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 30 | S1-C reference board (part 1) | draft offered | accepted | HUMAN |
 | 31 | S1-C objective (part 3) | A wreck gate machinery 2S / B open the gates 2S / C free captives S | B open the gates (2S, 25-40 min ASSUMED) | HUMAN |
 | 32 | S1-C ways in (part 4) | A three land sides / B three land + LZ / C two banks + LZ, bed closed | B three land sides + LZ | HUMAN |
+| 33 | S1-C layout (part 2) | A symmetric / B asymmetric / C gate set back | A symmetric | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
