@@ -374,8 +374,12 @@ A gatehouse spans both lines where the G05-G12 road crosses at the west end, at 
 ### 2. Massing plan
 _pending_
 
-### 3. Objective
-_pending_
+### 3. Objective (HUMAN)
+
+**Silence the towers.** Players destroy the gun towers on the main wall, four of them in any order (count ASSUMED).
+- Size: platoon (P), so at least 205 garrison points.
+- Time: about 40-55 min for a platoon (ASSUMED).
+- Why the droids built it here: the narrowest stretch of floor below the dam, so every metre is in the line's arc of fire.
 
 ### 4. How players get in
 _pending_
