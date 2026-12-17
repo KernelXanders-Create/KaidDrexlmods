@@ -408,8 +408,24 @@ The line faces south. No routes and no order: only the ways in. The dam face slo
 | E3 | East valley side | foot | past the east-end blockhouses |
 | E4 | Rear (north) | foot | down the dam face from the crest ends, behind the main wall (shared dam: flag) |
 
-### 5. What it is built from
-_pending_
+### 5. What it is built from (HUMAN)
+
+Library comps on built walls (HUMAN). Every class and comp name is a suggestion "to check".
+
+**Comps (library, as built, the objective and the road):**
+- **TW1-TW4:** one current library CIS gun comp with garrison points each, raised on a built plinth in the main wall so its guns clear the forward wall. The starting candidate is "CIS Heavy Gun Position + AA (UD)", the current version. "CIS Turbolaser Tower with GPs" is the fallback if a taller tower is wanted. None of the retired or "(D)" versions are used.
+- **GH gatehouse:** "CIS Double Pcannon Checkpoint with GPs (Apr 2025)" on the road, placed as built. Both walls end against it.
+- **Garrison:** the comps' own points count toward TW 15 each and GH 25. If they bring more or fewer, the walls' share is rebalanced to keep 215 in total.
+
+**Built walls (modset CIS walls on vanilla footings):**
+- **Forward and main walls:** modset CIS wall sections (3AS, Legion Studios, JM's Structures, to check) on pale vanilla concrete footings, with buttress pieces every few metres. The main wall is 8 m with a fire step, and the forward wall is 3 m.
+- **Gun pits:** sandbag rings with CIS plating, about 11 of them along the forward wall.
+- **Culvert gate:** a CIS blast-door panel over a vanilla concrete culvert where the dry bed passes both walls.
+- **Blockhouses BL-W and BL-E:** small CIS bunker prefabs dug into the valley sides (to check), or a small library bunker comp if one exists at this size.
+
+**Skin (modset CIS):** plating bands, strip lights on the wall tops, floodlights facing south, hazard banding on the gates, and CIS markings. It goes on the built walls and plinths only, never on the comps.
+
+**Size:** about 1,100-1,500 objects (ASSUMED: about 1,330 m of wall in total, so about 300-400 wall, buttress and footing pieces, plus the five comps as built (counts to check) and about 300-500 skin pieces). **It's at the cap.** If the comps are heavy, thin out the skin or space the buttresses wider first.
 
 ### 6. Risks
 _pending_
