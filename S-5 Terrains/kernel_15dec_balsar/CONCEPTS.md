@@ -276,8 +276,25 @@ Direction: dam-face works (HUMAN). Kind: command bunker (HUMAN). Outside: centra
 
 **Walking up.** You come up the valley floor toward a wall of earth with a fortress set in its heart. The keep looks down on you from every step and you feel watched the whole way. The entrance hall's blast doors are huge and shut. It feels cold, ordered and military, the brain of the place.
 
-### 2. Massing plan
-_pending_
+### 2. Massing plan (HUMAN)
+
+`S2-A_MASSING.png` (2 px = 1 m, north up). Layout: bastion prow (HUMAN). Garrison spread C, weighted to the ends (HUMAN).
+
+| Mass | Where | Level | Height | Tag |
+|---|---|---|---|---|
+| H entrance hall | the prow on the valley floor, about 12163-12213 E, 5998-6030 N | ~802 m | 14 m | ASSUMED |
+| WF / EF flanks | the two halves of the arrowhead, two gallery steps each, 6030-6115 N | ~815 / ~828 m | 10 m per gallery | ASSUMED |
+| TS top step / war room | across the keep's top, 6115-6151 N | ~840 m | flush with the crest | ASSUMED |
+| CR crest block | on the dam crest, about 12140-12226 E, 6151-6185 N | 849 m | 3 masts, 30 m above the crest | ASSUMED |
+| Terminals | T1 on WF, T2 on EF, T3 on TS | - | - | AI-placed, accepted |
+| E4 LZ | valley floor south-east of the prow, about 12275, 5915, off the dry bed | ~802 m | 50 m clear | ASSUMED |
+
+- The keep is about 130 m wide at the crest and about 60 m at the prow (ASSUMED).
+- Dam: crest 849 m, 40 m wide; face 1 in 2.5, drops about 46 m to the toe at about 802 m (MEASURED, `SLOTS.md`).
+- Ground change: the keep is cut into the dam face, up to about 10 m of cut, no fill (ASSUMED).
+- Garrison: H 50, CR 50, WF 40, EF 40, TS 35 = **215** (P minimum 205). Counts HUMAN; positions AI-drawn, accepted.
+- The prow sits on the head of the dry river bed (the bed starts at its doors). The crest block and masts are on the shared dam crest.
+- Slot 2's working outline lies wholly outside the drawing's frame; the keep is well inside it.
 
 ### 3. Objective (HUMAN)
 
