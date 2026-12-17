@@ -519,5 +519,15 @@ Kit: CIS prefab bays (HUMAN). Every class is a suggestion "to check" by the team
 
 **Size:** about 1,000-1,400 objects (ASSUMED): about 25-35 bay prefabs, 2 control prefabs, 150-250 concrete pieces, 500-800 skin and dressing pieces, plus the turret comps. Under the 1,500 cap.
 
-### 6. Risks
-_pending_
+### 6. Risks (HUMAN)
+
+1. **AI in the CIS prefabs.** The whole garrison and both control rooms sit in modset prefabs, and AI inside those is untested. BLK48 already showed that non-vanilla buildings can fail AI pathing. *First test:* one bay prefab and one command prefab, with AI soldiers sent in from the ground.
+2. **The stream is all scripting.** "Stop the stream" needs the bays to spawn droids, the spawning to stop for each stack when its control room is taken, and a cap on numbers. If that scripting isn't built, the objective doesn't work. This is Miran's note about AI spawning, now carrying the whole objective.
+3. **The ridge pad is outside the outline.** The 1,018 m high point sits on the outline's west edge, so the E4 pad probably needs room past it (UNSURE until laid out). Fallback: drop E4; E1-E3 still give three land sides.
+4. **The slope.** About 20-27 deg between terraces (MEASURED from the contours). Garrison points on terrace flats and building floors only. Ground between terraces stays walkable (under 40 deg), with at least two ramps per terrace.
+5. **The gallery isn't the only link.** The covered gallery over the gully is extra; the gully floor stays open, so it is never the one route between the stacks (house rule 8). AI on its placed deck is the same open question as S1-C.
+6. **The road through the piece.** The G05-G12 road runs along the foot of both stacks; the deployment ramps and the apron open straight onto it, so G05-G12 traffic drives through the fight. Whether the road stays open during the mission is a team question.
+7. **G12 is close.** The south apron is about 470 m from G12's position (MEASURED: about 11765, 5880 against 12148, 5608). Droids streaming onto the road head toward G12. Whether both are in the same op is the team's call.
+8. **Rows of identical doors may look like copies.** Repeated prefab rows can read as copy-paste or bare. Lights, ramps, buttresses and the gully forest must break them up. Needs a look in game from 60, 150 and 300 m, road-facing side skinned first.
+9. **Ground.** About 8 m of cut and 4 m of fill (ASSUMED), second deepest after S2-A. Levels from the bold contours (UNSURE until checked on the heightmap).
+10. **Frame rate.** About 1,000-1,400 objects, plus the spawned stream on top of 215 garrison points; spawn numbers need a hard cap. The Slot 1 piece is about 0.5-1 km away, a reason to keep them in separate missions (house rule 12).

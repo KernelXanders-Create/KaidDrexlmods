@@ -1,322 +1,386 @@
 [
-  {
-    "slot": "S1",
-    "concept_id": "S1-A",
-    "name": "North Headland Foundry",
-    "tier": "2S",
-    "footprint_m": [
-      375,
-      220
+ {
+  "slot": "S1",
+  "concept_id": "S1-A",
+  "name": "North Headland Foundry",
+  "tier": "2S",
+  "footprint_m": [
+   375,
+   220
+  ],
+  "centre_xy": [
+   12195,
+   7095
+  ],
+  "tallest_m": 40,
+  "minutes": [
+   30,
+   45
+  ],
+  "garrison_points": 145,
+  "objects_estimate": 1200,
+  "cut_fill_max_m": [
+   4,
+   3
+  ],
+  "entrances": [
+   {
+    "id": "E1",
+    "xy": [
+     12175,
+     7222
     ],
-    "centre_xy": [
-      12195,
-      7095
+    "kind": "vehicle",
+    "side": "neck (north), from the north road; foot too"
+   },
+   {
+    "id": "E2",
+    "xy": [
+     12017,
+     7140
     ],
-    "tallest_m": 40,
-    "minutes": [
-      30,
-      45
+    "kind": "foot",
+    "side": "west flank, from the head of the north-west arm"
+   },
+   {
+    "id": "E3",
+    "xy": [
+     12373,
+     7140
     ],
-    "garrison_points": 145,
-    "objects_estimate": 1200,
-    "cut_fill_max_m": [
-      4,
-      3
+    "kind": "foot",
+    "side": "east flank, from the head of the north-east arm"
+   },
+   {
+    "id": "E4",
+    "xy": [
+     12127,
+     7197
     ],
-    "entrances": [
-      {
-        "id": "E1",
-        "xy": [
-          12175,
-          7222
-        ],
-        "kind": "vehicle",
-        "side": "neck (north), from the north road; foot too"
-      },
-      {
-        "id": "E2",
-        "xy": [
-          12017,
-          7140
-        ],
-        "kind": "foot",
-        "side": "west flank, from the head of the north-west arm"
-      },
-      {
-        "id": "E3",
-        "xy": [
-          12373,
-          7140
-        ],
-        "kind": "foot",
-        "side": "east flank, from the head of the north-east arm"
-      },
-      {
-        "id": "E4",
-        "xy": [
-          12127,
-          7197
-        ],
-        "kind": "air",
-        "side": "T1 roof pad"
-      }
+    "kind": "air",
+    "side": "T1 roof pad"
+   }
+  ],
+  "HUMAN_or_AI": "HUMAN"
+ },
+ {
+  "slot": "S1",
+  "concept_id": "S1-B",
+  "name": "East Shore Pump Station",
+  "tier": "P",
+  "footprint_m": [
+   380,
+   220
+  ],
+  "centre_xy": [
+   12800,
+   6435
+  ],
+  "tallest_m": 22,
+  "minutes": [
+   45,
+   60
+  ],
+  "garrison_points": 215,
+  "objects_estimate": 1300,
+  "cut_fill_max_m": [
+   6,
+   4
+  ],
+  "entrances": [
+   {
+    "id": "E1",
+    "xy": [
+     12618,
+     6322
     ],
-    "HUMAN_or_AI": "HUMAN"
-  },
-  {
-    "slot": "S1",
-    "concept_id": "S1-B",
-    "name": "East Shore Pump Station",
-    "tier": "P",
-    "footprint_m": [
-      380,
-      220
+    "kind": "foot",
+    "side": "south, along the shore from the dam's east end"
+   },
+   {
+    "id": "E2",
+    "xy": [
+     12722,
+     6570
     ],
-    "centre_xy": [
-      12800,
-      6435
+    "kind": "foot",
+    "side": "north, along the shore from the north-east"
+   },
+   {
+    "id": "E3",
+    "xy": [
+     12926,
+     6420
     ],
-    "tallest_m": 22,
-    "minutes": [
-      45,
-      60
+    "kind": "foot",
+    "side": "crown, from the east uplands"
+   },
+   {
+    "id": "E4",
+    "xy": [
+     12973,
+     6520
     ],
-    "garrison_points": 215,
-    "objects_estimate": 1300,
-    "cut_fill_max_m": [
-      6,
-      4
+    "kind": "air",
+    "side": "crown pad, north end of the crown"
+   }
+  ],
+  "HUMAN_or_AI": "HUMAN"
+ },
+ {
+  "slot": "S1",
+  "concept_id": "S1-C",
+  "name": "River-Mouth Sluice",
+  "tier": "2S",
+  "footprint_m": [
+   250,
+   130
+  ],
+  "centre_xy": [
+   13173,
+   7408
+  ],
+  "tallest_m": 35,
+  "minutes": [
+   25,
+   40
+  ],
+  "garrison_points": 140,
+  "objects_estimate": 900,
+  "cut_fill_max_m": [
+   3,
+   6
+  ],
+  "entrances": [
+   {
+    "id": "E1",
+    "xy": [
+     13050,
+     7445
     ],
-    "entrances": [
-      {
-        "id": "E1",
-        "xy": [
-          12618,
-          6322
-        ],
-        "kind": "foot",
-        "side": "south, along the shore from the dam's east end"
-      },
-      {
-        "id": "E2",
-        "xy": [
-          12722,
-          6570
-        ],
-        "kind": "foot",
-        "side": "north, along the shore from the north-east"
-      },
-      {
-        "id": "E3",
-        "xy": [
-          12926,
-          6420
-        ],
-        "kind": "foot",
-        "side": "crown, from the east uplands"
-      },
-      {
-        "id": "E4",
-        "xy": [
-          12973,
-          6520
-        ],
-        "kind": "air",
-        "side": "crown pad, north end of the crown"
-      }
+    "kind": "vehicle",
+    "side": "west bank, from the north road; foot too"
+   },
+   {
+    "id": "E2",
+    "xy": [
+     13173,
+     7540
     ],
-    "HUMAN_or_AI": "HUMAN"
-  },
-  {
-    "slot": "S1",
-    "concept_id": "S1-C",
-    "name": "River-Mouth Sluice",
-    "tier": "2S",
-    "footprint_m": [
-      250,
-      130
+    "kind": "vehicle",
+    "side": "down the dry river bed from the north; foot too"
+   },
+   {
+    "id": "E3",
+    "xy": [
+     13262,
+     7352
     ],
-    "centre_xy": [
-      13173,
-      7408
+    "kind": "foot",
+    "side": "east bank, from the east shore and uplands"
+   },
+   {
+    "id": "E4",
+    "xy": [
+     13310,
+     7440
     ],
-    "tallest_m": 35,
-    "minutes": [
-      25,
-      40
+    "kind": "air",
+    "side": "LZ on the flat east bank"
+   }
+  ],
+  "HUMAN_or_AI": "HUMAN"
+ },
+ {
+  "slot": "S2",
+  "concept_id": "S2-A",
+  "name": "Dam Keep",
+  "tier": "P",
+  "footprint_m": [
+   130,
+   190
+  ],
+  "centre_xy": [
+   12183,
+   6092
+  ],
+  "tallest_m": 30,
+  "minutes": [
+   45,
+   60
+  ],
+  "garrison_points": 215,
+  "objects_estimate": 1300,
+  "cut_fill_max_m": [
+   10,
+   0
+  ],
+  "entrances": [
+   {
+    "id": "E1",
+    "xy": [
+     12245,
+     5985
     ],
-    "garrison_points": 140,
-    "objects_estimate": 900,
-    "cut_fill_max_m": [
-      3,
-      6
+    "kind": "vehicle",
+    "side": "valley floor (south), from G12's roads; foot too"
+   },
+   {
+    "id": "E2",
+    "xy": [
+     12100,
+     6171
     ],
-    "entrances": [
-      {
-        "id": "E1",
-        "xy": [
-          13050,
-          7445
-        ],
-        "kind": "vehicle",
-        "side": "west bank, from the north road; foot too"
-      },
-      {
-        "id": "E2",
-        "xy": [
-          13173,
-          7540
-        ],
-        "kind": "vehicle",
-        "side": "down the dry river bed from the north; foot too"
-      },
-      {
-        "id": "E3",
-        "xy": [
-          13262,
-          7352
-        ],
-        "kind": "foot",
-        "side": "east bank, from the east shore and uplands"
-      },
-      {
-        "id": "E4",
-        "xy": [
-          13310,
-          7440
-        ],
-        "kind": "air",
-        "side": "LZ on the flat east bank"
-      }
+    "kind": "vehicle",
+    "side": "dam crest, from the west end (G05-G12 road); foot too"
+   },
+   {
+    "id": "E3",
+    "xy": [
+     12266,
+     6171
     ],
-    "HUMAN_or_AI": "HUMAN"
-  },
-  {
-    "slot": "S2",
-    "concept_id": "S2-A",
-    "name": "Dam Keep",
-    "tier": "P",
-    "footprint_m": [
-      130,
-      190
+    "kind": "foot",
+    "side": "dam crest, from the east end"
+   },
+   {
+    "id": "E4",
+    "xy": [
+     12275,
+     5915
     ],
-    "centre_xy": [
-      12183,
-      6092
+    "kind": "air",
+    "side": "valley floor LZ south-east of the prow"
+   }
+  ],
+  "HUMAN_or_AI": "HUMAN"
+ },
+ {
+  "slot": "S2",
+  "concept_id": "S2-B",
+  "name": "Toe Line",
+  "tier": "P",
+  "footprint_m": [
+   800,
+   100
+  ],
+  "centre_xy": [
+   12112,
+   5945
+  ],
+  "tallest_m": 22,
+  "minutes": [
+   40,
+   55
+  ],
+  "garrison_points": 215,
+  "objects_estimate": 1500,
+  "cut_fill_max_m": [
+   4,
+   2
+  ],
+  "entrances": [
+   {
+    "id": "E1",
+    "xy": [
+     12137,
+     5830
     ],
-    "tallest_m": 30,
-    "minutes": [
-      45,
-      60
+    "kind": "foot",
+    "side": "valley floor from the south"
+   },
+   {
+    "id": "E2",
+    "xy": [
+     11800,
+     5860
     ],
-    "garrison_points": 215,
-    "objects_estimate": 1300,
-    "cut_fill_max_m": [
-      10,
-      0
+    "kind": "vehicle",
+    "side": "G05-G12 road at the gatehouse (south-west); foot too"
+   },
+   {
+    "id": "E3",
+    "xy": [
+     12560,
+     5950
     ],
-    "entrances": [
-      {
-        "id": "E1",
-        "xy": [
-          12245,
-          5985
-        ],
-        "kind": "vehicle",
-        "side": "valley floor (south), from G12's roads; foot too"
-      },
-      {
-        "id": "E2",
-        "xy": [
-          12100,
-          6171
-        ],
-        "kind": "vehicle",
-        "side": "dam crest, from the west end (G05-G12 road); foot too"
-      },
-      {
-        "id": "E3",
-        "xy": [
-          12266,
-          6171
-        ],
-        "kind": "foot",
-        "side": "dam crest, from the east end"
-      },
-      {
-        "id": "E4",
-        "xy": [
-          12275,
-          5915
-        ],
-        "kind": "air",
-        "side": "valley floor LZ south-east of the prow"
-      }
+    "kind": "foot",
+    "side": "east valley side, past the east blockhouse"
+   },
+   {
+    "id": "E4",
+    "xy": [
+     11960,
+     6075
     ],
-    "HUMAN_or_AI": "HUMAN"
-  },
-  {
-    "slot": "S2",
-    "concept_id": "S2-B",
-    "name": "Toe Line",
-    "tier": "P",
-    "footprint_m": [
-      800,
-      100
+    "kind": "foot",
+    "side": "rear, down the dam face from the crest"
+   }
+  ],
+  "HUMAN_or_AI": "HUMAN"
+ },
+ {
+  "slot": "S2",
+  "concept_id": "S2-C",
+  "name": "North-West Hive",
+  "tier": "P",
+  "footprint_m": [
+   345,
+   350
+  ],
+  "centre_xy": [
+   11611,
+   6010
+  ],
+  "tallest_m": 12,
+  "minutes": [
+   45,
+   60
+  ],
+  "garrison_points": 215,
+  "objects_estimate": 1400,
+  "cut_fill_max_m": [
+   8,
+   4
+  ],
+  "entrances": [
+   {
+    "id": "E1",
+    "xy": [
+     11815,
+     5965
     ],
-    "centre_xy": [
-      12112,
-      5945
+    "kind": "vehicle",
+    "side": "G05-G12 road at the foot (east); foot too"
+   },
+   {
+    "id": "E2",
+    "xy": [
+     11760,
+     6200
     ],
-    "tallest_m": 22,
-    "minutes": [
-      40,
-      55
+    "kind": "foot",
+    "side": "north, off the dam's west end"
+   },
+   {
+    "id": "E3",
+    "xy": [
+     11425,
+     6060
     ],
-    "garrison_points": 215,
-    "objects_estimate": 1500,
-    "cut_fill_max_m": [
-      4,
-      2
+    "kind": "foot",
+    "side": "ridge from the west, over the 1,018 m high point"
+   },
+   {
+    "id": "E4",
+    "xy": [
+     11440,
+     6185
     ],
-    "entrances": [
-      {
-        "id": "E1",
-        "xy": [
-          12137,
-          5830
-        ],
-        "kind": "foot",
-        "side": "valley floor from the south"
-      },
-      {
-        "id": "E2",
-        "xy": [
-          11800,
-          5860
-        ],
-        "kind": "vehicle",
-        "side": "G05-G12 road at the gatehouse (south-west); foot too"
-      },
-      {
-        "id": "E3",
-        "xy": [
-          12560,
-          5950
-        ],
-        "kind": "foot",
-        "side": "east valley side, past the east blockhouse"
-      },
-      {
-        "id": "E4",
-        "xy": [
-          11960,
-          6075
-        ],
-        "kind": "foot",
-        "side": "rear, down the dam face from the crest"
-      }
-    ],
-    "HUMAN_or_AI": "HUMAN"
-  }
+    "kind": "air",
+    "side": "ridge-top pad behind and above the hive (probably needs room past the outline)"
+   }
+  ],
+  "HUMAN_or_AI": "HUMAN"
+ }
 ]
