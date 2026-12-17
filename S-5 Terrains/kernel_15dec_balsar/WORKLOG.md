@@ -55,6 +55,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 49 | S2-A kit (part 5) | A vanilla bunkers + CIS skin / B CIS armour shell over open floors / C library comps in built frame | A vanilla bunkers + CIS skin | HUMAN |
 | 50 | S2-A part 5 draft | draft offered | accepted | HUMAN |
 | 51 | S2-A risks (part 6) | draft offered | accepted | HUMAN |
+| 52 | S2-B kind of place (part 1) | A fortified line / B ray-shield fence / C barrage depot | A fortified line | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
