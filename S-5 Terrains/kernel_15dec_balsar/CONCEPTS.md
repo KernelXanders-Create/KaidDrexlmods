@@ -477,8 +477,16 @@ _pending_
 - Why the droids built it here: the road at the foot sends the army straight to the dam and the valley floor.
 - Note: it turns Miran's "AI spawning" note into the objective itself, and it is entirely mission-side (spawning that stops per stack).
 
-### 4. How players get in
-_pending_
+### 4. How players get in (HUMAN)
+
+The slope is about 23 deg (MEASURED from the contours), walkable on foot. No routes and no order: only the ways in.
+
+| Id | Side | Kind | Where from |
+|---|---|---|---|
+| E1 | Road at the foot (east) | foot, vehicle | the G05-G12 road along the foot of both stacks |
+| E2 | North | foot | off the dam's west end, about 150-200 m from the north stack |
+| E3 | Ridge (west, above) | foot | over the ridge from the 1,018 m high point |
+| E4 | Ridge-top pad | air | a pad on the ridge near the high point, behind and above the hive (the high point is on the outline edge: probably needs room past it) |
 
 ### 5. What it is built from
 _pending_
