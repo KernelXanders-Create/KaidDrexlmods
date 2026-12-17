@@ -279,8 +279,13 @@ Direction: dam-face works (HUMAN). Kind: command bunker (HUMAN). Outside: centra
 ### 2. Massing plan
 _pending_
 
-### 3. Objective
-_pending_
+### 3. Objective (HUMAN)
+
+**Pull the battle plans.** Players hack the data terminals on three gallery levels of the keep and hold each one while it downloads.
+- Size: platoon (P), so at least 205 garrison points.
+- Time: about 45-60 min for a platoon (ASSUMED).
+- Why the droids built it here: the dam is the one place that overlooks both the lake works and the valley roads.
+- Note: the holds rely on mission scripting (timers and terminals), which needs checking.
 
 ### 4. How players get in
 _pending_
