@@ -503,8 +503,21 @@ The slope is about 23 deg (MEASURED from the contours), walkable on foot. No rou
 | E3 | Ridge (west, above) | foot | over the ridge from the 1,018 m high point |
 | E4 | Ridge-top pad | air | a pad on the ridge near the high point, behind and above the hive (the high point is on the outline edge: probably needs room past it) |
 
-### 5. What it is built from
-_pending_
+### 5. What it is built from (HUMAN)
+
+Kit: CIS prefab bays (HUMAN). Every class is a suggestion "to check" by the team.
+
+**Bays and control rooms (modset CIS prefabs):**
+- **Bay blocks, all six terraces:** rows of modset CIS hangar bays and barracks prefabs (3AS, Legion Studios, JM's Structures, to check), butted end to end along each terrace, doors facing the road. North stack about 4-6 bays per terrace, south stack about 3-4 (ASSUMED).
+- **CN and CS control rooms:** a larger CIS command prefab or bunker on N2 and in the apron, each with an enclosed floor, so the objective has a real room.
+- **Gallery (GL):** a modset CIS covered walkway or bridge section if one is long enough (to check); otherwise vanilla concrete platform sections with CIS wall plating along both sides.
+- **Sentry blisters:** small current library CIS turret comps on the terrace corners. Nothing from the banned list.
+
+**The ground under them (vanilla concrete):** terrace walls, buttresses and flats; two or more ramps per terrace; the deployment ramps to the road and the apron slab at the foot.
+
+**Skin and dressing (modset CIS):** amber lights round each bay door, red and ochre banding on the ramps, droid racks and lift cages in open bays, cable runs between terraces, red beacons on the CN and CS roofs. The gully stays forest, with no objects.
+
+**Size:** about 1,000-1,400 objects (ASSUMED): about 25-35 bay prefabs, 2 control prefabs, 150-250 concrete pieces, 500-800 skin and dressing pieces, plus the turret comps. Under the 1,500 cap.
 
 ### 6. Risks
 _pending_
