@@ -61,6 +61,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 55 | S2-B reference board (part 1) | draft offered | accepted | HUMAN |
 | 56 | S2-B objective (part 3) | A silence the towers P / B cut the power 2S / C take and hold the line P | A silence the towers (P, 40-55 min, 4 towers ASSUMED) | HUMAN |
 | 57 | S2-B ways in (part 4) | A three southern sides / B A + rear down the dam face / C B + floor LZ | B three southern sides + rear | HUMAN |
+| 58 | S2-B shape (part 2) | A straight + parallel / B bowed line / C bastioned main wall | B bowed line | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
