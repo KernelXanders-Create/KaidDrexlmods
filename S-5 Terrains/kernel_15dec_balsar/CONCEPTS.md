@@ -469,8 +469,13 @@ Between them, the wooded gully is left as forest. Each stack has rows of identic
 ### 2. Massing plan
 _pending_
 
-### 3. Objective
-_pending_
+### 3. Objective (HUMAN)
+
+**Stop the stream.** Droids keep marching out of the bays until players take the deployment control room in each stack, in either order.
+- Size: platoon (P), so at least 205 garrison points.
+- Time: about 45-60 min for a platoon (ASSUMED).
+- Why the droids built it here: the road at the foot sends the army straight to the dam and the valley floor.
+- Note: it turns Miran's "AI spawning" note into the objective itself, and it is entirely mission-side (spawning that stops per stack).
 
 ### 4. How players get in
 _pending_

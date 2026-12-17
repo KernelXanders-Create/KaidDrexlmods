@@ -70,6 +70,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 64 | S2-C kind of place (part 1) | A droid barracks hive / B walker hangar / C hillside quarry works | A droid barracks hive | HUMAN |
 | 65 | S2-C outside look (part 1) | A twin spur stacks / B honeycomb rows / C hive crown + skirts | A twin spur stacks | HUMAN |
 | 66 | S2-C reference board (part 1) | draft offered | accepted | HUMAN |
+| 67 | S2-C objective (part 3) | A stop the stream P / B seal the hive 2S / C shut down charging core P | A stop the stream (P, 45-60 min ASSUMED) | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
