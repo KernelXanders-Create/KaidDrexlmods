@@ -54,6 +54,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 48 | S2-A massing PNG (part 2) | draft drawn, 2 px = 1 m | accepted | HUMAN |
 | 49 | S2-A kit (part 5) | A vanilla bunkers + CIS skin / B CIS armour shell over open floors / C library comps in built frame | A vanilla bunkers + CIS skin | HUMAN |
 | 50 | S2-A part 5 draft | draft offered | accepted | HUMAN |
+| 51 | S2-A risks (part 6) | draft offered | accepted | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)

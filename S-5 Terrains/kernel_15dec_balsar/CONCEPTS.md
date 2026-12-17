@@ -333,5 +333,18 @@ Vanilla bunkers with a CIS skin (HUMAN). Every class is a suggestion "to check";
 
 **Size:** about 900-1,300 objects (ASSUMED: about 20-30 vanilla bunkers, about 150-250 wall, stair and ramp pieces, about 500-800 skin pieces, plus the masts and turret comps). Under the 1,500 cap.
 
-### 6. Risks
-_pending_
+### 6. Risks (HUMAN)
+
+1. **AI in the bunkers.** The garrison counts on vanilla bunker paths. BLK48's large-vanilla-building test hasn't reported yet, which is the same open question as S1-A. Plating panels over the bunker fronts could also block the doors and slits the AI path through. *First test:* one skinned bunker row, with soldiers sent in from the ground and from the next step.
+2. **Lake water at the cut.** The lake water is made of tiles at 846.1 m, 3 m below the crest (from the pack). The war room is cut to about 840 m just downstream of the crest. If the water tiles reach under the dam, lowering the ground there below 846 m could show water inside the keep (UNSURE: check how far the tiles reach before any cut).
+3. **The shared crest.** The crest block, the masts, E2 and E3 are on the dam crest, which belongs to both slots. If the picked Slot 1 concept is S1-B, its E1 also comes along the shore from the dam's east end, near S2-A's E3. Flag it so both pieces don't claim the same ground.
+4. **The long crest approach.** E2 and E3 run along an open crest about 40 m wide for several hundred metres to the keep. That's exposed, and it could become a shooting gallery. It isn't the only way in (E1 and E4 are on the floor).
+5. **The floor LZ.** E4 is in full view of every gallery slit and turret blister, so landing there under fire may be costly.
+6. **The prow on the dry bed.** The entrance hall sits on the head of the dry river bed. The cut at the toe changes where the bed starts, and E1 vehicles share that ground.
+7. **G12 is 570 m down the valley.** South Shore (G12), a two-squad base, is in view of the keep. The two may fight across the floor, which is good for drama but makes the mission's spacing harder. Whether they're in the same op is the team's call.
+8. **The terminal holds.** Three hold-while-downloading steps need mission scripting (timers and terminals). With garrison spread C, the holds inside are lighter than the ends, which may feel easy, or wrong if reinforcements don't come. Miran's note about AI spawning applies.
+9. **It may read as bare or Earth-like.** Vanilla concrete bunkers and a long, clean dam face either side are close to the Citadel's lesson. The keep needs dense skin, and the dam face needs drains, lights and markers. It needs a look in game from 60, 150 and 300 m.
+10. **Ground.** Up to about 10 m of cut into the dam face, and no fill (ASSUMED). It's the deepest cut of the concepts so far, so it should be checked early, before the freeze.
+11. **Frame rate.** About 900-1,300 objects. The Slot 1 piece is within about 0.7-1 km. If both go into the same mission they're in view together, which is a reason to keep them in separate missions (house rule 12).
+
+Note for `concepts.json`: `tallest_m` is 30 (the masts above the crest); the keep itself rises about 47 m from the toe to the crest.

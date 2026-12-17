@@ -190,5 +190,69 @@
       }
     ],
     "HUMAN_or_AI": "HUMAN"
+  },
+  {
+    "slot": "S2",
+    "concept_id": "S2-A",
+    "name": "Dam Keep",
+    "tier": "P",
+    "footprint_m": [
+      130,
+      190
+    ],
+    "centre_xy": [
+      12183,
+      6092
+    ],
+    "tallest_m": 30,
+    "minutes": [
+      45,
+      60
+    ],
+    "garrison_points": 215,
+    "objects_estimate": 1300,
+    "cut_fill_max_m": [
+      10,
+      0
+    ],
+    "entrances": [
+      {
+        "id": "E1",
+        "xy": [
+          12245,
+          5985
+        ],
+        "kind": "vehicle",
+        "side": "valley floor (south), from G12's roads; foot too"
+      },
+      {
+        "id": "E2",
+        "xy": [
+          12100,
+          6171
+        ],
+        "kind": "vehicle",
+        "side": "dam crest, from the west end (G05-G12 road); foot too"
+      },
+      {
+        "id": "E3",
+        "xy": [
+          12266,
+          6171
+        ],
+        "kind": "foot",
+        "side": "dam crest, from the east end"
+      },
+      {
+        "id": "E4",
+        "xy": [
+          12275,
+          5915
+        ],
+        "kind": "air",
+        "side": "valley floor LZ south-east of the prow"
+      }
+    ],
+    "HUMAN_or_AI": "HUMAN"
   }
 ]
