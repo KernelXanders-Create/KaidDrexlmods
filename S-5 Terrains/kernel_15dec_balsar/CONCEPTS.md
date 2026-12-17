@@ -446,15 +446,15 @@ Library comps on built walls (HUMAN). Every class and comp name is a suggestion 
 
 Direction: north-west corner works (HUMAN). Kind: droid barracks hive (HUMAN). Outside: twin spur stacks (HUMAN).
 
-Ground (MEASURED from the slot 2 picture): between the outline's west edge (about x 11390-11530) and the G05-G12 road (about x 11780-11800), about 300-400 m wide. It falls from the 1,018 m high point at 11387, 6222 to about 850 m at the road, about 150 m in about 350 m (about 23 deg). Two spur noses step down toward the south-east with a gully between; the road runs along the foot past the dam's west end (about x 11810).
+Ground (MEASURED from the slot 2 picture): between the outline's west edge (about x 11390-11530) and the G05-G12 road (about x 11780-11800), about 300-400 m wide. It falls from the 1,018 m high point at 11387, 6222 to about 835-845 m at the road, about 150 m in about 350 m (about 23 deg). Two spur noses step down toward the south-east with a gully between; the road runs along the foot past the dam's west end (about x 11810).
 
 ### 1. Reference board (HUMAN)
 
 **What it is.** A working CIS barracks hive where the valley's droid army lives, cut into the steep north-west corner beside the dam's west end. Two stacks of barracks terraces climb the two spur noses that run down from the 1,018 m high point:
-- **The north stack:** on the upper spur, from about 900 m near 11620, 6020 up toward 950 m.
-- **The south stack:** on the lower spur, from about 850-875 m near 11650, 5850 up toward 925 m.
+- **The north stack:** on the upper spur, four terraces from about 860 m by the road up to about 912 m (about 11590-11740 E, 6005-6125 N).
+- **The south stack:** on the lower spur, two terraces at about 845 and 855 m above an apron at about 835 m by the road (about 11670-11780 E, 5835-5925 N).
 
-(Spur positions are read from the 5 m contours, UNSURE until checked on the heightmap.)
+(Levels re-read from the bold contours, MEASURED; UNSURE until checked on the heightmap. *Correction 17 Dec (item 71, HUMAN): the first draft put the north stack at about 900-950 m and the south at about 850-925 m; the stacks sit close to the road, so they are lower.*)
 
 Between them, the wooded gully is left as forest. Each stack has rows of identical droid bays, rack halls and a deployment ramp running down to the G05-G12 road at the foot, where the droids march out onto the valley floor. The ground falls about 150 m in about 350 m (MEASURED from the contours), so each stack is steep and dug in.
 
@@ -466,8 +466,23 @@ Between them, the wooded gully is left as forest. Each stack has rows of identic
 
 **Walking up.** From the road at the foot you look up at two hillsides of identical doors, any of which might open. Droids file down the ramps toward you. Climbing into the gully between the stacks, you are watched from both sides. It feels massed and mechanical, like walking into the army's own barracks.
 
-### 2. Massing plan
-_pending_
+### 2. Massing plan (HUMAN)
+
+`S2-C_MASSING.png` (2 px = 1 m, north up). Layout: tall stack and low stack, bridged (HUMAN). Garrison spread A, even (HUMAN).
+
+| Mass | Where | Level | Height | Tag |
+|---|---|---|---|---|
+| NS north stack, terraces N1-N4 | about 11579-11742 E, 6005-6125 N, stepping west | ~860 / 875 / 895 / 912 m | terrace walls 6 m, bay blocks 10 m | levels MEASURED (bold contours), UNSURE; heights ASSUMED |
+| CN control room | on N2, about 11683, 6065 | ~875 m | 12 m | ASSUMED |
+| SS south stack, terraces S1-S2 | about 11669-11742 E, 5835-5925 N | ~845 / 855 m | as NS | same |
+| SG apron and gate, with CS | by the road, about 11748-11782 E, 5835-5925 N | ~835 m | CS 12 m | ASSUMED |
+| GL covered gallery | across the gully from N2 to S2, about x 11684, 5925-6005 N | mid-height | 6 m clear | ASSUMED; gully floor stays open |
+| Deployment ramps | N stack's north end down to the road; SG straight onto the road | - | - | ASSUMED |
+| E4 ridge-top pad | about 11440, 6185, just inside the outline's west edge | high ground near 1,018 m | 30 m across | ASSUMED |
+
+- Ground: road about 835-845 m at about x 11800; the 900 m line at about x 11616-11640 (6060-6150 N); rises about 25 m per 50-70 m (about 20-27 deg) to 1,018 m on the outline edge (MEASURED from the bold contours).
+- Ground change: terraces cut about 8 m, fill about 4 m (ASSUMED).
+- Garrison: NS 90 (N1 20, N2/CN 25, N3 25, N4 20), SS 45 (S1 25, S2 20), SG 30 (incl. CS), GL 20, RG 30 = **215** (P minimum 205), plus the spawned stream (mission-side). Counts HUMAN; positions AI-drawn, accepted.
 
 ### 3. Objective (HUMAN)
 
