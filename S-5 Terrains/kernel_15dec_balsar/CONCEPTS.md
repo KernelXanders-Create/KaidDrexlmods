@@ -427,5 +427,17 @@ Library comps on built walls (HUMAN). Every class and comp name is a suggestion 
 
 **Size:** about 1,100-1,500 objects (ASSUMED: about 1,330 m of wall in total, so about 300-400 wall, buttress and footing pieces, plus the five comps as built (counts to check) and about 300-500 skin pieces). **It's at the cap.** If the comps are heavy, thin out the skin or space the buttresses wider first.
 
-### 6. Risks
-_pending_
+### 6. Risks (HUMAN)
+
+1. **The object cap.** About 1,100-1,500 objects puts it at the 1,500 limit, the tightest of the six. The five comps' real counts decide it. *First check:* count the comps, then size the skin to fit.
+2. **Comps on plinths.** The gun comps are built for flat ground. Raising them onto plinths in the main wall could break their garrison points, ladders or AI access, and "used as built" means they can't be changed. *First check:* one gun comp on a test plinth with its garrison points. The fallback is the comp at ground level just behind the wall.
+3. **Ways through the walls.** House rule 8 needs ground-level ways in, with no single gate everyone must use. The main wall is 8 m, so besides the gatehouse and the culvert it needs at least two more breaches or gaps, and the forward wall needs several gaps or ramps. These aren't drawn yet.
+4. **The killing ground.** The 50 m between the walls is meant to be dangerous. It could stall an attack if the gaps in the main wall are few or far apart.
+5. **AI on the wall tops.** Garrison points on built fire steps depend on AI standing and moving on placed wall pieces, which is unconfirmed (the same open question as Suddra's W3).
+6. **Walking round the ends.** The line ties into the 825 m contours, but the slot is wider (about 11450-12900 at this northing, MEASURED from the outline). Players can go round through the forest past the blockhouses. That's E3's way in, but it may let attackers skip both walls.
+7. **The rear way and the shared dam.** E4 comes down the dam face from the crest, the same shared-dam flag as S2-A, and near S1-B's E1 if S1-B is the Slot 1 pick.
+8. **G12 is close.** The forward wall is only about 245 m north of G12's pad (MEASURED: 5915 vs about 5670 N). G12's two-squad garrison is in range of the fight, and the team needs to decide whether they're in the same op.
+9. **The Citadel lesson at full length.** About 1,330 m of wall face, the most of any concept. Buttresses, lights and markings have to break it up. It needs a look in game from 60, 150 and 300 m, and the south faces get skinned first.
+10. **The dry bed culvert.** Vehicles in the dry bed meet the culvert gate. Whether it's passable, and whether AI drive it, is untested.
+11. **Ground.** About 4 m of cut where the ends and blockhouses dig into the sides, and about 2 m of fill (ASSUMED). The levels come from 5 m contours (UNSURE until checked on the heightmap).
+12. **Frame rate.** A long line seen end to end along the valley, near the object cap. The Slot 1 piece is about 0.7-1 km away, which is a reason to keep them in separate missions (house rule 12).

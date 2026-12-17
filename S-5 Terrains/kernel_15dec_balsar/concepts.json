@@ -254,5 +254,69 @@
       }
     ],
     "HUMAN_or_AI": "HUMAN"
+  },
+  {
+    "slot": "S2",
+    "concept_id": "S2-B",
+    "name": "Toe Line",
+    "tier": "P",
+    "footprint_m": [
+      800,
+      100
+    ],
+    "centre_xy": [
+      12112,
+      5945
+    ],
+    "tallest_m": 22,
+    "minutes": [
+      40,
+      55
+    ],
+    "garrison_points": 215,
+    "objects_estimate": 1500,
+    "cut_fill_max_m": [
+      4,
+      2
+    ],
+    "entrances": [
+      {
+        "id": "E1",
+        "xy": [
+          12137,
+          5830
+        ],
+        "kind": "foot",
+        "side": "valley floor from the south"
+      },
+      {
+        "id": "E2",
+        "xy": [
+          11800,
+          5860
+        ],
+        "kind": "vehicle",
+        "side": "G05-G12 road at the gatehouse (south-west); foot too"
+      },
+      {
+        "id": "E3",
+        "xy": [
+          12560,
+          5950
+        ],
+        "kind": "foot",
+        "side": "east valley side, past the east blockhouse"
+      },
+      {
+        "id": "E4",
+        "xy": [
+          11960,
+          6075
+        ],
+        "kind": "foot",
+        "side": "rear, down the dam face from the crest"
+      }
+    ],
+    "HUMAN_or_AI": "HUMAN"
   }
 ]
