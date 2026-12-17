@@ -64,6 +64,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 58 | S2-B shape (part 2) | A straight + parallel / B bowed line / C bastioned main wall | B bowed line | HUMAN |
 | 59 | S2-B garrison spread (part 2) | A even / B forward-weighted / C tower-weighted | A even: FW 50, MW 50, TW 15x4, GH 25, BL 15x2 = 215 | HUMAN |
 | 60 | S2-B massing PNG (part 2) | draft drawn, 2 px = 1 m | accepted | HUMAN |
+| 61 | S2-B kit (part 5) | A library comps on built walls / B CIS walls + vanilla bunker towers / C vanilla fortification + heavy skin | A library comps on built walls | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
