@@ -348,3 +348,40 @@ Vanilla bunkers with a CIS skin (HUMAN). Every class is a suggestion "to check";
 11. **Frame rate.** About 900-1,300 objects. The Slot 1 piece is within about 0.7-1 km. If both go into the same mission they're in view together, which is a reason to keep them in separate missions (house rule 12).
 
 Note for `concepts.json`: `tallest_m` is 30 (the masts above the crest); the keep itself rises about 47 m from the toe to the crest.
+
+## S2-B Toe Line
+
+Direction: valley barrage (HUMAN). Kind: fortified line (HUMAN). Outside: double line (HUMAN). Position: a short line just below the dam toe, about 5950 N (HUMAN).
+
+Ground (MEASURED from the slot 2 picture): G12's pad starts at about 5670 N; the dam toe is at about 6011 N; the G05-G12 road runs down the west side at about x 11775-11820; the dry bed is at about x 12175-12230. Just below the toe the floor between the bold 825 m contours is about 600-650 m wide (about 11840 to 12470).
+
+### 1. Reference board (HUMAN)
+
+**What it is.** A working CIS defence line across the valley just below Balsam Dam, at about 5925-5975 N, guarding the dam from the south. It runs about 600-650 m from valley side to valley side, between the 825 m contours at about x 11840 and 12470. It is two lines deep:
+- **The forward wall:** low, at about 5925 N, with gun pits and firing steps.
+- **The main wall:** about 50 m behind it, at about 5975 N, taller and carrying towers.
+
+A gatehouse spans both lines where the G05-G12 road crosses at the west end, at about x 11800. A culvert gate takes the dry river bed under both walls near the middle, at about x 12171. At each end, blockhouses are dug into the valley sides so the line can't simply be walked round. Behind it, the dam rises like a wall at its back.
+
+**What it's made of.** Grey and bronze CIS plated walls on pale concrete footings, with buttresses every few metres so the wall face is never flat. The main-wall towers have lit firing slits and red beacons, there's red and ochre hazard banding on the gates, and strip lights run along the wall tops. The forward wall's gun pits are sandbagged, with CIS plating and light markers. Floodlights face south across the floor. **Nothing is left plain black.**
+
+- **From 300 m (from G12 or down the valley):** two lit bands across the valley floor, with towers above the rear one and the dam face behind.
+- **From 150 m:** the buttress rhythm, the gatehouse, the culvert gate, the gun pits and the gap between the two walls.
+- **From 60 m:** plating seams, firing slits, hatches, ladders, markings and the floodlights' glare.
+
+**Walking up.** You come up the open valley floor from the south. The forward wall's guns watch the whole width, and beyond it the taller main wall and its towers stand against the dam. Taking the first wall only puts you in the killing ground between the two. It feels hard, military and deliberate, a line built to be held.
+
+### 2. Massing plan
+_pending_
+
+### 3. Objective
+_pending_
+
+### 4. How players get in
+_pending_
+
+### 5. What it is built from
+_pending_
+
+### 6. Risks
+_pending_

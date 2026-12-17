@@ -58,6 +58,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 52 | S2-B kind of place (part 1) | A fortified line / B ray-shield fence / C barrage depot | A fortified line | HUMAN |
 | 53 | S2-B outside look (part 1) | A continuous wall + blockhouses / B chain of strongpoints / C double line | C double line | HUMAN |
 | 54 | S2-B line position | A short line below toe (~5950 N, 600-650 m) / B mid-valley (~5850 N, 800-900 m) / C floor-only (~5900 N, 400-450 m) | A short line below toe | HUMAN |
+| 55 | S2-B reference board (part 1) | draft offered | accepted | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
