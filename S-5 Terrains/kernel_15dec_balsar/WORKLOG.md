@@ -78,6 +78,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 72 | S2-C kit (part 5) | A library comps + vanilla barracks / B CIS prefab bays / C vanilla bunkers + CIS skin | B CIS prefab bays | HUMAN |
 | 73 | S2-C part 5 draft | draft offered | accepted | HUMAN |
 | 74 | S2-C risks (part 6) | draft offered | accepted; S2-C complete, concepts.json entry added | HUMAN |
+| 75 | README draft | draft offered | accepted | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
