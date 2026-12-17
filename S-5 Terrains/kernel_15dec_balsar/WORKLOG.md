@@ -56,6 +56,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 50 | S2-A part 5 draft | draft offered | accepted | HUMAN |
 | 51 | S2-A risks (part 6) | draft offered | accepted | HUMAN |
 | 52 | S2-B kind of place (part 1) | A fortified line / B ray-shield fence / C barrage depot | A fortified line | HUMAN |
+| 53 | S2-B outside look (part 1) | A continuous wall + blockhouses / B chain of strongpoints / C double line | C double line | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
