@@ -69,6 +69,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 63 | S2-B risks (part 6) | draft offered | accepted | HUMAN |
 | 64 | S2-C kind of place (part 1) | A droid barracks hive / B walker hangar / C hillside quarry works | A droid barracks hive | HUMAN |
 | 65 | S2-C outside look (part 1) | A twin spur stacks / B honeycomb rows / C hive crown + skirts | A twin spur stacks | HUMAN |
+| 66 | S2-C reference board (part 1) | draft offered | accepted | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)

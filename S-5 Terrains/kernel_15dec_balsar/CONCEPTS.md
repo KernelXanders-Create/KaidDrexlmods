@@ -441,3 +441,42 @@ Library comps on built walls (HUMAN). Every class and comp name is a suggestion 
 10. **The dry bed culvert.** Vehicles in the dry bed meet the culvert gate. Whether it's passable, and whether AI drive it, is untested.
 11. **Ground.** About 4 m of cut where the ends and blockhouses dig into the sides, and about 2 m of fill (ASSUMED). The levels come from 5 m contours (UNSURE until checked on the heightmap).
 12. **Frame rate.** A long line seen end to end along the valley, near the object cap. The Slot 1 piece is about 0.7-1 km away, which is a reason to keep them in separate missions (house rule 12).
+
+## S2-C North-West Hive
+
+Direction: north-west corner works (HUMAN). Kind: droid barracks hive (HUMAN). Outside: twin spur stacks (HUMAN).
+
+Ground (MEASURED from the slot 2 picture): between the outline's west edge (about x 11390-11530) and the G05-G12 road (about x 11780-11800), about 300-400 m wide. It falls from the 1,018 m high point at 11387, 6222 to about 850 m at the road, about 150 m in about 350 m (about 23 deg). Two spur noses step down toward the south-east with a gully between; the road runs along the foot past the dam's west end (about x 11810).
+
+### 1. Reference board (HUMAN)
+
+**What it is.** A working CIS barracks hive where the valley's droid army lives, cut into the steep north-west corner beside the dam's west end. Two stacks of barracks terraces climb the two spur noses that run down from the 1,018 m high point:
+- **The north stack:** on the upper spur, from about 900 m near 11620, 6020 up toward 950 m.
+- **The south stack:** on the lower spur, from about 850-875 m near 11650, 5850 up toward 925 m.
+
+(Spur positions are read from the 5 m contours, UNSURE until checked on the heightmap.)
+
+Between them, the wooded gully is left as forest. Each stack has rows of identical droid bays, rack halls and a deployment ramp running down to the G05-G12 road at the foot, where the droids march out onto the valley floor. The ground falls about 150 m in about 350 m (MEASURED from the contours), so each stack is steep and dug in.
+
+**What it's made of.** Grey and bronze CIS plated bay fronts in long, regular rows, with each bay door outlined in amber light. Pale concrete terrace walls have buttresses, and red and ochre hazard banding marks the deployment ramps. Droid racks show through open bays, with lift frames and cable runs between terraces. Small sentry blisters stand on each terrace corner. **Nothing is left plain black.** The repeating doors are broken by lit bands, ramps and the forest of the gully.
+
+- **From 300 m (from the valley or the dam crest):** two lit, terraced hillsides framing a dark forest gully, with rows of amber doors stepping up each spur.
+- **From 150 m:** the buttress rhythm, the deployment ramps, the sentry blisters and droids moving on the terraces.
+- **From 60 m:** bay numbers, rack frames, plating seams, lift cages and the clank of marching feet.
+
+**Walking up.** From the road at the foot you look up at two hillsides of identical doors, any of which might open. Droids file down the ramps toward you. Climbing into the gully between the stacks, you are watched from both sides. It feels massed and mechanical, like walking into the army's own barracks.
+
+### 2. Massing plan
+_pending_
+
+### 3. Objective
+_pending_
+
+### 4. How players get in
+_pending_
+
+### 5. What it is built from
+_pending_
+
+### 6. Risks
+_pending_
