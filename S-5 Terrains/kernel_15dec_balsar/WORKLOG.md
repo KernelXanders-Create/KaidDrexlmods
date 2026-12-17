@@ -72,6 +72,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 66 | S2-C reference board (part 1) | draft offered | accepted | HUMAN |
 | 67 | S2-C objective (part 3) | A stop the stream P / B seal the hive 2S / C shut down charging core P | A stop the stream (P, 45-60 min ASSUMED) | HUMAN |
 | 68 | S2-C ways in (part 4) | A three land sides / B A + floor LZ / C A + ridge-top pad | C three land sides + ridge-top pad | HUMAN |
+| 69 | S2-C layout (part 2) | A mirrored stacks / B tall + low stacks, bridged / C control rooms at the foot | B tall + low stacks, bridged | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
