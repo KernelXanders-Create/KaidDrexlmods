@@ -315,8 +315,23 @@ The keep's foot opens onto the valley floor at 802 m; its head is on the 40 m wi
 | E3 | Crest, east end | foot | from the dam's east end |
 | E4 | Valley floor LZ | air | open floor in front of the keep (in view of the galleries) |
 
-### 5. What it is built from
-_pending_
+### 5. What it is built from (HUMAN)
+
+Vanilla bunkers with a CIS skin (HUMAN). Every class is a suggestion "to check"; vanilla names are the families believed to hold these parts (UNSURE).
+
+**Bones (vanilla concrete bunkers, real floors and AI paths):**
+- **H entrance hall:** the largest vanilla concrete HQ or command bunker (Tanoa/Malden family, e.g. `Land_Bunker_01_HQ_F`, to check), set into the toe with its doors facing south down the valley.
+- **WF and EF galleries:** rows of large vanilla concrete bunkers (`Land_Bunker_01_big_F` and `Land_Bunker_01_blocks_*` family, to check), two rows per flank, one per gallery step, butted end to end along the angled flanks. The terminals T1 and T2 sit inside one bunker on each flank.
+- **TS war room:** a second large HQ bunker under the crest with T3 inside, and tall bunkers (`Land_Bunker_01_tall_F`, to check) at its ends for height.
+- **Step walls and stairs:** vanilla concrete retaining walls between the gallery steps, and concrete ramps and stairs inside the keep's outline, at least two per step.
+- **CR crest block:** concrete wall runs and a bunker on the crest, with three tall masts (modset comms or antenna pieces, to check).
+
+**Skin (modset CIS):**
+- Armour plating panels over the bunker fronts, so the joins between bunkers are hidden behind one continuous face.
+- Amber-lit slit bands along each gallery, small turret blisters at the step corners (current library turret comps only, nothing banned), and red and ochre hazard banding on the blast doors.
+- Strip lights on each gallery lip, red beacons and dish arrays on the masts, and drain channels and markers on the clean dam face either side.
+
+**Size:** about 900-1,300 objects (ASSUMED: about 20-30 vanilla bunkers, about 150-250 wall, stair and ramp pieces, about 500-800 skin pieces, plus the masts and turret comps). Under the 1,500 cap.
 
 ### 6. Risks
 _pending_
