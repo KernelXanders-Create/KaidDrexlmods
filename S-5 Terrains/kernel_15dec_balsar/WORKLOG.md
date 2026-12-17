@@ -75,6 +75,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 69 | S2-C layout (part 2) | A mirrored stacks / B tall + low stacks, bridged / C control rooms at the foot | B tall + low stacks, bridged | HUMAN |
 | 70 | S2-C garrison spread (part 2) | A even / B control-room weighted / C entry-side weighted | A even: NS 90, SS 45, SG 30, GL 20, RG 30 = 215 | HUMAN |
 | 71 | S2-C massing PNG (part 2) | draft drawn, 2 px = 1 m; levels re-read from bold contours (lower than the board says) | accepted; board levels corrected to match | HUMAN |
+| 72 | S2-C kit (part 5) | A library comps + vanilla barracks / B CIS prefab bays / C vanilla bunkers + CIS skin | B CIS prefab bays | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
