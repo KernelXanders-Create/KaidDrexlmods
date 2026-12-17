@@ -381,8 +381,16 @@ _pending_
 - Time: about 40-55 min for a platoon (ASSUMED).
 - Why the droids built it here: the narrowest stretch of floor below the dam, so every metre is in the line's arc of fire.
 
-### 4. How players get in
-_pending_
+### 4. How players get in (HUMAN)
+
+The line faces south. No routes and no order: only the ways in. The dam face slopes 1 in 2.5, about 22 deg (MEASURED, `SLOTS.md`), walkable on foot.
+
+| Id | Side | Kind | Where from |
+|---|---|---|---|
+| E1 | Floor (south) | foot | the open floor from the south and G12's roads |
+| E2 | Road at the gatehouse (south-west) | foot, vehicle | the G05-G12 road where it crosses the line at the west end |
+| E3 | East valley side | foot | past the east-end blockhouses |
+| E4 | Rear (north) | foot | down the dam face from the crest ends, behind the main wall (shared dam: flag) |
 
 ### 5. What it is built from
 _pending_
