@@ -48,6 +48,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 42 | S2-A outside look (part 1) | A long gallery bands / B central keep / C twin buttresses | B central keep | HUMAN |
 | 43 | S2-A reference board (part 1) | draft offered | accepted | HUMAN |
 | 44 | S2-A objective (part 3) | A destroy command core P / B cut the comms 2S / C pull the battle plans P | C pull the battle plans (P, 45-60 min ASSUMED) | HUMAN |
+| 45 | S2-A ways in (part 4) | A floor + both crest ends / B A + floor LZ / C floor, face, crest + crest pad | B floor + both crest ends + floor LZ | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)

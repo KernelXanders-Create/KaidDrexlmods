@@ -287,8 +287,16 @@ _pending_
 - Why the droids built it here: the dam is the one place that overlooks both the lake works and the valley roads.
 - Note: the holds rely on mission scripting (timers and terminals), which needs checking.
 
-### 4. How players get in
-_pending_
+### 4. How players get in (HUMAN)
+
+The keep's foot opens onto the valley floor at 802 m; its head is on the 40 m wide dam crest at 849 m, reachable from both dam ends (the G05-G12 road passes the west end). The dam face slopes 1 in 2.5, about 22 deg (MEASURED from `SLOTS.md`). No routes and no order: only the ways in.
+
+| Id | Side | Kind | Where from |
+|---|---|---|---|
+| E1 | Valley floor (south) | foot, vehicle | from the south and G12's roads |
+| E2 | Crest, west end | foot, vehicle | off the G05-G12 road at the dam's west end |
+| E3 | Crest, east end | foot | from the dam's east end |
+| E4 | Valley floor LZ | air | open floor in front of the keep (in view of the galleries) |
 
 ### 5. What it is built from
 _pending_
