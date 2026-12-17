@@ -79,6 +79,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 73 | S2-C part 5 draft | draft offered | accepted | HUMAN |
 | 74 | S2-C risks (part 6) | draft offered | accepted; S2-C complete, concepts.json entry added | HUMAN |
 | 75 | README draft | draft offered | accepted | HUMAN |
+| 76 | WORKLOG in zip | A include / B leave out | B leave out; zip built (9 files, 3.1 MB) | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
