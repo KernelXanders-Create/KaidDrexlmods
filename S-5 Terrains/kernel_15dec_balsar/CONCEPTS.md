@@ -371,8 +371,24 @@ A gatehouse spans both lines where the G05-G12 road crosses at the west end, at 
 
 **Walking up.** You come up the open valley floor from the south. The forward wall's guns watch the whole width, and beyond it the taller main wall and its towers stand against the dam. Taking the first wall only puts you in the killing ground between the two. It feels hard, military and deliberate, a line built to be held.
 
-### 2. Massing plan
-_pending_
+### 2. Massing plan (HUMAN)
+
+`S2-B_MASSING.png` (2 px = 1 m, north up). Shape: bowed line (HUMAN). Garrison spread A, even (HUMAN).
+
+| Mass | Where | Height | Tag |
+|---|---|---|---|
+| FW forward wall | x 11805-12470, about 5915 N at the ends to 5940 N in the middle; gun pits every 60 m on its south side | 3 m | ASSUMED |
+| MW main wall | about 50 m behind, 5965 N at the ends to 5990 N in the middle | 8 m | ASSUMED |
+| TW1-TW4 gun towers | on the main wall's shoulders, about x 11960, 12075, 12200, 12315 | 22 m (tallest) | ASSUMED |
+| GH gatehouse | spanning both walls on the road, x 11765-11810, 5905-5985 N | 14 m | ASSUMED |
+| Culvert gate | where the dry bed crosses both walls, about x 12171 | - | ASSUMED |
+| BL-W / BL-E blockhouses | dug into the valley sides, about x 11730 and 12495 | 6 m | ASSUMED |
+
+- Line length about 665 m (MEASURED from the drawing); both walls bow about 25 m north in the middle. The main wall's middle is about 20 m below the dam toe (about 6011 N).
+- Ground: floor about 802-810 m; the ends tie into the 825 m contours on both sides (MEASURED from the slot picture).
+- Ground change: about 4 m of cut where the ends and blockhouses dig into the sides, about 2 m of fill (ASSUMED).
+- Garrison: FW 50, MW 50, TW 15 x 4 = 60, GH 25, BL 15 x 2 = 30 = **215** (P minimum 205). Counts HUMAN; positions AI-drawn, accepted.
+- Slot 2's working outline lies wholly outside the drawing's frame; the line is well inside it.
 
 ### 3. Objective (HUMAN)
 
