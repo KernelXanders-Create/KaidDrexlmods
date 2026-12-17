@@ -67,6 +67,7 @@ Source pack: KERNEL_HANDOFF_BALSAR_15DEC_v2.zip (15 Dec 2026)
 | 61 | S2-B kit (part 5) | A library comps on built walls / B CIS walls + vanilla bunker towers / C vanilla fortification + heavy skin | A library comps on built walls | HUMAN |
 | 62 | S2-B part 5 draft | draft offered | accepted | HUMAN |
 | 63 | S2-B risks (part 6) | draft offered | accepted | HUMAN |
+| 64 | S2-C kind of place (part 1) | A droid barracks hive / B walker hangar / C hillside quarry works | A droid barracks hive | HUMAN |
 
 Concept ids (order as chosen, not ranked):
 - S1-A North headland works (HUMAN direction)
