@@ -156,7 +156,9 @@ Fire Geometry colours: hull gray, front armor red, left wall blue, right wall cy
 
 ## Making the P3D (team)
 
-Export `MSE_v3.blend` with the Arma 3 Object Builder add-on (A3OB) as `FST_Vehicles_Land_APC_MSE_Model.p3d`:
+**Done for testing:** `Arma/export_mse_p3d.py` now writes `FST_Vehicles_Land_APC_MSE_Model.p3d` straight from `MSE_v3.blend`, with no Arma tools or add-ons needed. It writes Resolution 1, Shadow Volume, Geometry (80 t, `autocenter=0`), Geometry PhysX, Memory, Hit-points, View Geometry and Fire Geometry. `Arma/check_mse_p3d.py` reads it back and checks it against the configs, and `Arma/pack_mse_pbo.py` packs an unbinarized test PBO. `Arma/MSE_test_guide_v1.md` walks through loading and testing it in game. What that P3D still lacks is crew proxies, lower LODs and interior view LODs.
+
+For the full workflow, export `MSE_v3.blend` with the Arma 3 Object Builder add-on (A3OB) as `FST_Vehicles_Land_APC_MSE_Model.p3d`:
 
 1. **Set each collection's LOD type.**
 
