@@ -1,5 +1,5 @@
 """
-Export MSE_v3.blend to an Arma 3 MLOD P3D, without Arma tools or add-ons.
+Export the MSE blend (MSE_v5.blend) to an Arma 3 MLOD P3D, without Arma tools or add-ons.
 
     blender --background MSE_v5.blend --python Arma/export_mse_p3d.py -- [out.p3d]
 
@@ -8,8 +8,11 @@ config.cpp and model.cfg, where the config's model path expects it.
 
 This is a small, self-contained MLOD writer for testing and packing the MSE. It follows the
 public MLOD format (https://community.bistudio.com/wiki/P3D_File_Format_-_MLOD), with the
-same conventions as the Arma 3 Object Builder add-on: Blender (x, y, z) is written as P3D
-(x, z, y), normals are negated, UV v is flipped, selection and path names are lowercase.
+same conventions as the Arma 3 Object Builder add-on (Blender (x, y, z) is written as P3D
+(x, z, y), normals are negated, UV v is flipped, selection and path names are lowercase), plus a
+180-degree turn about the vertical axis: the MSE is modelled facing Blender +Y, and test build v3
+in game showed Arma takes the P3D's -Z as the front (the muzzle, stored at +Z, read back at model
+forward -3.07 and W drove the tail first). So Blender (x, y, z) is written as P3D (-x, z, -y).
 
 LODs written (resolution signature in brackets):
     Resolution 1        (1.0)    every visual part merged, with bone and texture selections,
@@ -154,9 +157,10 @@ class Lod:
         f.write(struct.pack("<II", 28, 256))
         f.write(struct.pack("<IIII", nv, nn, nf, 0))
         for x, y, z in self.verts:
-            f.write(struct.pack("<fffI", x, z, y, 0))
+            f.write(struct.pack("<fffI", -x, z, -y, 0))          # turned 180 deg: nose to Arma's front
         for x, y, z in self.normals:
-            f.write(struct.pack("<fff", -x, -z, -y))
+            f.write(struct.pack("<fff", x, -z, y))              # the same turn, then negated
+
         for vi, ni, uvs, tex, mat in self.faces:
             f.write(struct.pack("<I", len(vi)))
             for k in range(len(vi)):
