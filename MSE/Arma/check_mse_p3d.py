@@ -8,7 +8,8 @@ Defaults: FST_Vehicles_Land_APC_MSE/FST_Vehicles_Land_APC_MSE_Model.p3d and its 
 Checks that the file parses cleanly to its last byte; that every face is a triangle or quad
 with vertex and normal indices in range; that normals are unit length; that the collision,
 fire and shadow LODs are closed (each edge shared by exactly two faces); the Geometry LOD's
-mass and centre of mass; and that every bone, section, animation axis, memory point, hit
+mass and centre of mass; the crew proxies; that every texture the faces or config name is in
+the addon; that every LOD the config asks for exists; and that every bone, section, animation axis, memory point, hit
 point and armor component that model.cfg and config.cpp name exists in the right LOD.
 Exits non-zero with a list of problems if anything fails.
 """
@@ -22,8 +23,19 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 P3D = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "FST_Vehicles_Land_APC_MSE", "FST_Vehicles_Land_APC_MSE_Model.p3d")
 ADDON = sys.argv[2] if len(sys.argv) > 2 else os.path.dirname(P3D)
 
-NAMES = {1.0: "Resolution 1", 1.0e4: "ShadowVolume 0", 1.0e13: "Geometry", 4.0e13: "Geometry PhysX",
+NAMES = {1.0: "Resolution 1", 1.2e3: "View - Cargo", 1.0e4: "ShadowVolume 0", 1.0e13: "Geometry", 4.0e13: "Geometry PhysX",
          1.0e15: "Memory", 5.0e15: "Hit-points", 6.0e15: "View Geometry", 7.0e15: "Fire Geometry"}
+
+
+def addon_file(rel):
+    """Arma paths are case-insensitive: find rel (backslash separated) in ADDON ignoring case."""
+    here = ADDON
+    for part in rel.split("\\"):
+        match = [n for n in os.listdir(here) if n.lower() == part.lower()] if os.path.isdir(here) else []
+        if not match:
+            return False
+        here = os.path.join(here, match[0])
+    return os.path.isfile(here)
 
 
 class Reader:
@@ -150,6 +162,35 @@ def main():
         if "autocenter=0" not in props:
             problems.append("Geometry: autocenter=0 missing")
 
+    # crew proxies: driver, gunner, commander and cargo 1..13, gunner and commander on the turret
+    want = ["\\a3\\data_f\\proxies\\driver_offroad\\driver.001", "\\a3\\data_f\\proxies\\gunner_hunter\\gunner.001",
+            "\\a3\\data_f\\proxies\\gunner_hunter\\commander.001"]
+    want += ["\\a3\\data_f\\proxies\\passenger_low01\\cargo01.%03d" % i for i in range(1, 14)]
+    for name in ("Resolution 1", "View - Cargo"):
+        lod = by_name.get(name)
+        if lod is None:
+            problems.append(f"missing LOD: {name}")
+            continue
+        for w in want:
+            key = "proxy:" + w
+            if key not in lod["taggs"]:
+                problems.append(f"{name}: proxy {w} missing")
+                continue
+            if w.endswith(("gunner.001", "commander.001")):
+                pv = {i for i, b in enumerate(lod["taggs"][key][0][:lod["nv"]]) if b}
+                tv = {i for i, b in enumerate(lod["taggs"].get("turret", [bytes(lod["nv"])])[0][:lod["nv"]]) if b}
+                if not pv <= tv:
+                    problems.append(f"{name}: proxy {w} is not on the turret bone")
+        print(f"  {name}: {sum(1 for t in lod['taggs'] if t.startswith('proxy:'))} crew proxies")
+
+    # textures: every file path a face uses must ship in the addon
+    prefix = "fst\\fst_vehicles\\fst_vehicles_land\\fst_vehicles_land_apc\\fst_vehicles_land_apc_mse\\"
+    used = {tex for lod in lods for *_, tex, _ in lod["faces"] if tex and not tex.startswith("#")}
+    for tex in sorted(used):
+        if not tex.startswith(prefix) or not addon_file(tex[len(prefix):]):
+            problems.append(f"face texture not in the addon: {tex}")
+    print(f"  textures used by faces: {', '.join(sorted(t.split(chr(92))[-1] for t in used)) or 'procedural only'}")
+
     # names the configs rely on
     try:
         import armaclass
@@ -194,6 +235,14 @@ def main():
         refl = re.search(r"class Reflectors(.*?)aggregateReflectors", raw, flags=re.S)
         for m in re.finditer(r'hitpoint\s*=\s*"([^"]+)"', refl.group(1) if refl else ""):
             need(m.group(1), "Hit-points", "config reflector hitpoint")
+        tex = re.search(r'hiddenSelectionsTextures\[\]\s*=\s*\{([^}]*)\}', raw)
+        for t in re.findall(r'"([^"]+)"', tex.group(1) if tex else ""):
+            if not t.startswith("#") and not (t.lower().startswith(prefix) and addon_file(t[len(prefix):])):
+                problems.append(f"config hiddenSelectionsTextures file not in the addon: {t}")
+        have = {round(lod["res"]) for lod in lods if lod["res"] < 1e4}
+        for m in re.finditer(r'\b(LOD\w+)\s*=\s*(-?\d+)\s*;', raw):
+            if int(m.group(2)) >= 0 and int(m.group(2)) not in have:
+                problems.append(f"config {m.group(1)}={m.group(2)}: the model has no such view LOD (has {sorted(have)})")
         sels = re.search(r'hiddenSelections\[\]\s*=\s*\{([^}]*)\}', raw)
         for s in re.findall(r'"([^"]+)"', sels.group(1) if sels else ""):
             need(s, "Resolution 1", "config hiddenSelections")

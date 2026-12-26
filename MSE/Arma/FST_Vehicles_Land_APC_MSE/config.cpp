@@ -637,9 +637,11 @@ class CfgVehicles
 		maxFordingDepth=8;
 		waterResistance=9.9999997e-005;
 		waterDamageEngine=0;
-		LODDriverTurnedin=1100;
-		LODDriverTurnedOut=0;
-		LODDriverOpticsIn=1202;
+		// first-person views use the model's "View - Cargo" LOD (1200): the exterior plus a closed
+		// crew compartment with a windscreen. The driver's optics view uses the exterior LOD (Resolution 1).
+		LODDriverTurnedin=1200;
+		LODDriverTurnedOut=1;
+		LODDriverOpticsIn=1;
 		driverAction="Driver_MBT_03_cannon_F_out";
 		driverInAction="Driver_MBT_03_cannon_F_in";
 		extCameraPosition[]={0,3,-11};
@@ -1013,8 +1015,8 @@ class CfgVehicles
 				maxElev=45;
 				initElev=0;
 				maxHorizontalRotSpeed=0.72;
-				LODTurnedOut=1000;
-				LODTurnedIn=1000;
+				LODTurnedOut=1200;
+				LODTurnedIn=1200;
 				memoryPointsGetInGunner="pos gunner";
 				memoryPointsGetInGunnerDir="pos gunner dir";
 				gunnerGetInAction="GetInLow";
@@ -1144,8 +1146,8 @@ class CfgVehicles
 						minOutElev=-10;
 						maxOutElev=25;
 						initOutElev=0;
-						LODTurnedOut=1000;
-						LODTurnedIn=1000;
+						LODTurnedOut=1200;
+						LODTurnedIn=1200;
 						memoryPointsGetInGunner="pos commander";
 						memoryPointsGetInGunnerDir="pos commander dir";
 						gunnerGetInAction="GetInLow";
@@ -1206,13 +1208,13 @@ class CfgVehicles
 		frontBias=1.35;
 		rearBias=1.35;
 		centreBias=1.4;
-		// Placeholder paint until the MSE texture set exists: plain procedural colours per section.
+		// Baked test paint (MSE_v4_build.py): material colours with ambient occlusion, per section.
 		hiddenSelections[]={"camo1","camo2","camo3"};
 		hiddenSelectionsTextures[]=
 		{
-			"#(argb,8,8,3)color(0.62,0.63,0.64,1.0,co)",
-			"#(argb,8,8,3)color(0.62,0.63,0.64,1.0,co)",
-			"#(argb,8,8,3)color(0.26,0.27,0.28,1.0,co)"
+			"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Data\mse_hull_co.paa",
+			"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Data\mse_turret_co.paa",
+			"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Data\mse_gun_co.paa"
 		};
 		class EventHandlers: DefaultEventHandlers
 		{

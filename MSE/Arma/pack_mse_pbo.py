@@ -11,7 +11,7 @@ release build, pack the same folder with Arma 3 Tools' Addon Builder (binarize o
 team's usual pipeline instead (see MSE_test_guide_v1.md).
 
 Only the files the addon needs are packed: config.cpp, model.cfg, stringtable.xml,
-Functions/*.sqf, Sounds/*.ogg and the .p3d. The PBO prefix is the folder's path in the FST
+Functions/*.sqf, Sounds/*.ogg, Data/*.paa and the .p3d. The PBO prefix is the folder's path in the FST
 source tree, which is what config.cpp's model, sound and function paths start with.
 """
 
@@ -24,7 +24,7 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 PREFIX = r"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE"
 TOP_FILES = ("config.cpp", "model.cfg", "stringtable.xml")
-SUBDIRS = {"Functions": (".sqf",), "Sounds": (".ogg",)}
+SUBDIRS = {"Functions": (".sqf",), "Sounds": (".ogg",), "Data": (".paa", ".rvmat")}
 
 
 def collect(folder):

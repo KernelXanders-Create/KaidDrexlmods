@@ -1,7 +1,7 @@
 """
 Export MSE_v3.blend to an Arma 3 MLOD P3D, without Arma tools or add-ons.
 
-    blender --background MSE_v3.blend --python Arma/export_mse_p3d.py -- [out.p3d]
+    blender --background MSE_v4.blend --python Arma/export_mse_p3d.py -- [out.p3d]
 
 Default output: Arma/FST_Vehicles_Land_APC_MSE/FST_Vehicles_Land_APC_MSE_Model.p3d, next to
 config.cpp and model.cfg, where the config's model path expects it.
@@ -12,7 +12,11 @@ same conventions as the Arma 3 Object Builder add-on: Blender (x, y, z) is writt
 (x, z, y), normals are negated, UV v is flipped, selection and path names are lowercase.
 
 LODs written (resolution signature in brackets):
-    Resolution 1        (1.0)    every visual part merged, with bone and texture selections
+    Resolution 1        (1.0)    every visual part merged, with bone and texture selections,
+                                 and the 16 crew proxies (gunner and commander ride the turret)
+    View - Cargo 0      (1200)   Resolution 1 plus the closed crew-compartment shell; the config
+                                 uses it for every first-person view (driver, gunner, commander,
+                                 passengers), so the crew see a cabin with a windscreen
     ShadowVolume 0      (1e4)    the convex collision parts, all edges sharp
     Geometry            (1e13)   convex components with mass and autocenter=0
     Geometry PhysX      (4e13)   convex components (TankX needs it)
@@ -21,10 +25,9 @@ LODs written (resolution signature in brackets):
     View Geometry       (6e15)   the collision parts, so the vehicle blocks sight
     Fire Geometry       (7e15)   armor components named for config.cpp's armorComponents
 
-Not written yet: crew proxies (crew ride without a visible seat pose), lower resolution LODs
-and interior view LODs. Faces get procedural colour textures per material, so the model has
-colour before a real texture set exists; the camo1..3 sections are overridden by the config's
-hiddenSelectionsTextures anyway.
+Textures: objects that MSE_v4_build.py baked carry an "a3_texture" property (a PAA in the addon's
+Data folder) and use their "atlas" UV layer; everything else (lights, glass, glows, seats) gets
+a procedural colour texture from its material. Not written yet: lower resolution LODs.
 """
 
 import os
@@ -41,8 +44,21 @@ DEFAULT_OUT = os.path.join(ADDON, "FST_Vehicles_Land_APC_MSE_Model.p3d")
 TOTAL_MASS = 80000.0            # kg, matches the Sabre TankX tune the config copies
 MASS_SHARE = {"turret": 0.11, "gun": 0.025}   # the rest goes to the hull parts
 
-RES = {"resolution": 1.0, "shadow": 1.0e4, "geometry": 1.0e13, "physx": 4.0e13, "memory": 1.0e15,
+RES = {"resolution": 1.0, "view_cargo": 1.2e3, "shadow": 1.0e4, "geometry": 1.0e13, "physx": 4.0e13, "memory": 1.0e15,
        "hitpoints": 5.0e15, "view_geometry": 6.0e15, "fire_geometry": 7.0e15}
+
+
+# vanilla Arma 3 crew proxies (paths as the Arma 3 Object Builder add-on lists them)
+PROXY_PATHS = {
+    "driver": r"\a3\data_f\proxies\driver_offroad\driver",
+    "gunner": r"\a3\data_f\proxies\gunner_hunter\gunner",
+    "commander": r"\a3\data_f\proxies\gunner_hunter\commander",
+    "cargo": r"\a3\data_f\proxies\passenger_low01\cargo01",
+}
+TURRET_ROLES = ("gunner", "commander")
+# left out of the first-person view LOD only: the window glass is a closed box 0.16-0.40 m in
+# front of the driver's eye, whose back face would fill the whole windscreen
+VIEW_LOD_SKIP = {"brow_window"}
 
 
 def srgb(c):
@@ -95,7 +111,12 @@ class Lod:
         if not points_only:
             uv = me.uv_layers.active.data if (textured and me.uv_layers.active) else None
             cn = me.corner_normals
-            textures = [texture_for(s.material) if textured else "" for s in ob.material_slots] or [""]
+            if not textured:
+                textures = [""]
+            elif ob.get("a3_texture"):
+                textures = [ob["a3_texture"]] * max(1, len(ob.material_slots))
+            else:
+                textures = [texture_for(s.material) for s in ob.material_slots] or [""]
             for p in me.polygons:
                 if len(p.vertices) > 4:
                     raise ValueError(f"{ob.name}: n-gon with {len(p.vertices)} sides")
@@ -108,6 +129,21 @@ class Lod:
                 tex = textures[p.material_index] if p.material_index < len(textures) else textures[0]
                 self.faces.append((vi, ni, uvs, tex, ""))
         ob.evaluated_get(deps).to_mesh_clear()
+
+    def add_proxy(self, empty):
+        """A crew proxy: the standard right-angled triangle (origin, 2 m up, 1 m forward) placed
+        and turned like the seat marker, in a "proxy:<path>.<index>" selection."""
+        role, index = empty["a3_proxy_role"], int(empty["a3_proxy_index"])
+        m = empty.matrix_world
+        base = len(self.verts)
+        for p in ((0, 0, 0), (0, 0, 2), (0, 1, 0)):
+            self.verts.append(tuple(m @ Vector(p)))
+        name = ("proxy:%s.%03d" % (PROXY_PATHS[role], index)).lower()
+        self.selections[name] = {base, base + 1, base + 2}
+        if role in TURRET_ROLES:
+            self.selections.setdefault("turret", set()).update({base, base + 1, base + 2})
+        n = self.normal(Vector((1, 0, 0)))
+        self.faces.append(([base, base + 1, base + 2], [n, n, n], [(0.0, 0.0)] * 3, "", ""))
 
     # ---------------------------------------------------------------- writing
 
@@ -176,10 +212,24 @@ def objects(collection):
 def build_lods():
     lods = []
 
+    crew = sorted((o for o in bpy.data.collections["Crew_Positions"].all_objects if "a3_proxy_role" in o),
+                  key=lambda o: o.name)
+    visuals = sorted(objects("LOD_Resolution_0"), key=lambda o: o.name)
+
     res = Lod(RES["resolution"])
-    for ob in sorted(objects("LOD_Resolution_0"), key=lambda o: o.name):
+    for ob in visuals:
         res.add_object(ob)
+    for e in crew:
+        res.add_proxy(e)
     lods.append(res)
+
+    view = Lod(RES["view_cargo"])
+    for ob in visuals + objects("LOD_View_Shell"):
+        if ob.name not in VIEW_LOD_SKIP:
+            view.add_object(ob)
+    for e in crew:
+        view.add_proxy(e)
+    lods.append(view)
 
     geo_ob = bpy.data.objects["LOD_Geometry"]
 
@@ -207,9 +257,9 @@ def build_lods():
     hit.add_object(bpy.data.objects["LOD_HitPoints"], points_only=True)
     lods.append(hit)
 
-    view = Lod(RES["view_geometry"])
-    view.add_object(geo_ob, textured=False)
-    lods.append(view)
+    viewgeo = Lod(RES["view_geometry"])
+    viewgeo.add_object(geo_ob, textured=False)
+    lods.append(viewgeo)
 
     fire = Lod(RES["fire_geometry"])
     fire.add_object(bpy.data.objects["LOD_FireGeometry"], textured=False)
