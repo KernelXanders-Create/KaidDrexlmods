@@ -260,6 +260,13 @@ def main():
         for m in re.finditer(r'\b(LOD\w+)\s*=\s*(-?\d+)\s*;', raw):
             if int(m.group(2)) >= 0 and int(m.group(2)) not in have:
                 problems.append(f"config {m.group(1)}={m.group(2)}: the model has no such view LOD (has {sorted(have)})")
+        # Redeclaring another addon's class with a body but no parent strips its inheritance (it
+        # broke the turret's weapons in test builds 1-4). Every class with a body directly under
+        # these sections must name its parent; bodiless "class X;" declarations are harmless.
+        for section in ("CfgWeapons", "CfgAmmo", "CfgMagazines", "CfgVehicles"):
+            m = re.search(r"^class %s\s*\{(.*?)^\};" % section, raw, flags=re.S | re.M)
+            for name in re.findall(r"^\tclass (\w+)\s*(?://[^\n]*)?\n\s*\{", m.group(1) if m else "", flags=re.M):
+                problems.append(f"config {section}/{name}: redeclared with a body but no parent class")
         sels = re.search(r'hiddenSelections\[\]\s*=\s*\{([^}]*)\}', raw)
         for s in re.findall(r'"([^"]+)"', sels.group(1) if sels else ""):
             need(s, "Resolution 1", "config hiddenSelections")
