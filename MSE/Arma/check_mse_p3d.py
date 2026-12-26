@@ -157,6 +157,23 @@ def main():
             tot = sum(m)
             com = [sum(mi * v[a] for mi, v in zip(m, geo["verts"])) / tot for a in range(3)]
             print(f"  mass {tot:.0f} kg, centre of mass (x, up, forward) = ({com[0]:.2f}, {com[1]:.2f}, {com[2]:.2f}) m")
+    # Orientation, as measured in game (test build v3): Arma's model forward is the P3D's -Z and its
+    # right is -X. So the muzzle must sit at negative stored Z and the driver (left seat) at +X.
+    mem = by_name.get("Memory")
+    if mem:
+        def point(name):
+            data = mem["taggs"].get(name, [b""])[0]
+            idx = [i for i in range(mem["nv"]) if i < len(data) and data[i]]
+            return mem["verts"][idx[0]] if idx else None
+        muzzle, breech, eye = point("usti hlavne"), point("konec hlavne"), point("driverview")
+        if muzzle and breech and eye:
+            print(f"  orientation: muzzle forward {-muzzle[2]:+.2f} m, driver's eye right {-eye[0]:+.2f} m (Arma axes)")
+            if not (muzzle[2] < breech[2] < 0.5 and muzzle[2] < -2.0):
+                problems.append("orientation: the gun does not point to Arma's front (P3D -Z)")
+            if not eye[0] > 0:
+                problems.append("orientation: the driver's eye is not on Arma's left (P3D +X)")
+        else:
+            problems.append("orientation: usti hlavne, konec hlavne or driverview missing")
         props = [d[:64].rstrip(b"\0").decode() + "=" + d[64:].rstrip(b"\0").decode() for d in geo["taggs"].get("#Property#", [])]
         print("  Geometry named properties:", ", ".join(props) or "none")
         if "autocenter=0" not in props:
