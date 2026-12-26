@@ -1,7 +1,7 @@
 """
 Export MSE_v3.blend to an Arma 3 MLOD P3D, without Arma tools or add-ons.
 
-    blender --background MSE_v4.blend --python Arma/export_mse_p3d.py -- [out.p3d]
+    blender --background MSE_v5.blend --python Arma/export_mse_p3d.py -- [out.p3d]
 
 Default output: Arma/FST_Vehicles_Land_APC_MSE/FST_Vehicles_Land_APC_MSE_Model.p3d, next to
 config.cpp and model.cfg, where the config's model path expects it.
@@ -58,7 +58,8 @@ PROXY_PATHS = {
 TURRET_ROLES = ("gunner", "commander")
 # left out of the first-person view LOD only: the window glass is a closed box 0.16-0.40 m in
 # front of the driver's eye, whose back face would fill the whole windscreen
-VIEW_LOD_SKIP = {"brow_window"}
+# interior_shell: the exterior's cabin seen through the ramp; the view LOD has its own taller shell
+VIEW_LOD_SKIP = {"brow_window", "interior_shell"}
 
 
 def srgb(c):
