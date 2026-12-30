@@ -1,7 +1,7 @@
 """
-Export the MSE blend (MSE_v5.blend) to an Arma 3 MLOD P3D, without Arma tools or add-ons.
+Export the MSE blend (MSE_v6.blend) to an Arma 3 MLOD P3D, without Arma tools or add-ons.
 
-    blender --background MSE_v5.blend --python Arma/export_mse_p3d.py -- [out.p3d]
+    blender --background MSE_v6.blend --python Arma/export_mse_p3d.py -- [out.p3d]
 
 Default output: Arma/FST_Vehicles_Land_APC_MSE/FST_Vehicles_Land_APC_MSE_Model.p3d, next to
 config.cpp and model.cfg, where the config's model path expects it.
