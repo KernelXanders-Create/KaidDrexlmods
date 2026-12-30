@@ -25,7 +25,7 @@ isNil {
                 params ["_vehicle","_epoch"];
                 while {alive _vehicle && {local _vehicle} && {(_vehicle getVariable ["FST_mseOwnerEpoch",-1])==_epoch}} do {
                     // Finish an update atomically; never yield halfway through.
-                    isNil {[_vehicle,_epoch] call FST_MSE_fnc_updateMSEOwner};
+                    isNil {[_vehicle,_epoch] call FST_Glaive_fnc_updateGlaiveOwner};
                     uiSleep 0.1;
                 };
                 if (!isNull _vehicle && {(_vehicle getVariable ["FST_mseOwnerEpoch",-1])==_epoch}) then {
@@ -33,7 +33,7 @@ isNil {
                 };
             };
             _vehicle setVariable ["FST_mseOwnerScript",_handle];
-            [_vehicle,_epoch] spawn FST_MSE_fnc_waterHover;
+            [_vehicle,_epoch] spawn FST_Glaive_fnc_waterHover;
             _started=true;
         };
     };

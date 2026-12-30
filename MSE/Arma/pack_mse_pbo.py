@@ -3,7 +3,7 @@ Pack the MSE addon folder into a PBO for quick in-game testing, without Arma too
 
     python pack_mse_pbo.py [addon folder] [out.pbo]
 
-Defaults: FST_Vehicles_Land_APC_MSE/ -> FST_Vehicles_Land_APC_MSE.pbo next to this script.
+Defaults: FST_Vehicles_Land_APC_Glaive/ -> FST_Vehicles_Land_APC_Glaive.pbo next to this script.
 
 This is an UNBINARIZED test build: config.cpp goes in as text and the model as the MLOD P3D
 that export_mse_p3d.py writes. Arma loads both, but slower than a binarized build. For a
@@ -22,7 +22,7 @@ import sys
 import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PREFIX = r"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE"
+PREFIX = r"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive"
 TOP_FILES = ("config.cpp", "model.cfg", "stringtable.xml")
 SUBDIRS = {"Functions": (".sqf",), "Sounds": (".ogg",), "Data": (".paa", ".rvmat")}
 
@@ -97,8 +97,8 @@ def verify(out, folder):
 
 
 if __name__ == "__main__":
-    folder = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "FST_Vehicles_Land_APC_MSE")
-    out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "FST_Vehicles_Land_APC_MSE.pbo")
+    folder = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "FST_Vehicles_Land_APC_Glaive")
+    out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "FST_Vehicles_Land_APC_Glaive.pbo")
     files = pack(folder, out)
     props, entries = verify(out, folder)
     print(f"packed {len(entries)} files into {out} ({os.path.getsize(out)} bytes), prefix {props['prefix']}")

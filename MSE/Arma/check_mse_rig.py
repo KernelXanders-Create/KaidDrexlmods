@@ -1,15 +1,15 @@
 """
-Cross-check the MSE Arma configs against the MSE model.
+Cross-check the Glaive (MSE) Arma configs against the model.
 
 Parses config.cpp and model.cfg (with the armaclass parser) and checks that every selection,
 memory point, Fire Geometry component and hit point they name exists in the right LOD of the
-.blend, that model.cfg bones obey Arma's one-bone-per-vertex rule, that every MSE sound file
-config.cpp plays is in the addon's Sounds folder, and that every MSE sound set and sound shader
+.blend, that model.cfg bones obey Arma's one-bone-per-vertex rule, that every sound file
+config.cpp plays is in the addon's Sounds folder, and that every Glaive sound set and sound shader
 the weapons use is defined. Run it after changing
 either side:
 
     pip install armaclass
-    blender --background MSE_v3.blend --python Arma/check_mse_rig.py -- Arma/FST_Vehicles_Land_APC_MSE
+    blender --background Glaive_v7.blend --python Arma/check_mse_rig.py -- Arma/FST_Vehicles_Land_APC_Glaive
 
 Exits non-zero and lists the problems if anything is missing.
 """
@@ -21,7 +21,7 @@ import sys
 import armaclass
 import bpy
 
-ADDON = sys.argv[sys.argv.index("--") + 1] if "--" in sys.argv else "Arma/FST_Vehicles_Land_APC_MSE"
+ADDON = sys.argv[sys.argv.index("--") + 1] if "--" in sys.argv else "Arma/FST_Vehicles_Land_APC_Glaive"
 
 
 def strip_comments(text):
@@ -119,7 +119,7 @@ for o in bpy.data.collections["LOD_Resolution_0"].all_objects:
 # ---- config.cpp
 cfg = parse(os.path.join(ADDON, "config.cpp"))
 veh = cfg["CfgVehicles"]
-mse = {k: v for k, v in veh.items() if "MSE" in k}
+mse = {k: v for k, v in veh.items() if "Glaive" in k}
 MEMORY_KEYS = {"memoryPointsGetInDriver", "memoryPointsGetInDriverDir", "memoryPointsGetInCargo",
                "memoryPointsGetInCargoDir", "memoryPointsGetInGunner", "memoryPointsGetInGunnerDir",
                "gunBeg", "gunEnd", "memoryPointGun", "missileBeg", "missileEnd", "memoryPointGunnerOptics",
@@ -146,14 +146,14 @@ for cname, c in mse.items():
             for x in vals:
                 need(x, visual, where, "hidden selection")
 
-# ---- sounds: every MSE sound file the config plays (vehicle sounds, sound shaders, missile
-# soundFly) is in the addon, and every FST_MSE_ sound set / shader that is used is defined
-# (the scripts too: fn_updateMSEOwner plays the VLS lid sounds with playSound3D)
+# ---- sounds: every Glaive sound file the config plays (vehicle sounds, sound shaders, missile
+# soundFly) is in the addon, and every FST_Glaive_ sound set / shader that is used is defined
+# (the scripts too: fn_updateGlaiveOwner plays the VLS lid sounds with playSound3D)
 fn_dir = os.path.join(ADDON, "Functions")
 sources = ["config.cpp"] + [os.path.join("Functions", f) for f in sorted(os.listdir(fn_dir))]
 for src in sources:
     raw = open(os.path.join(ADDON, src), encoding="utf-8").read()
-    for rel in sorted(set(re.findall(r'FST_Vehicles_Land_APC_MSE\\(Sounds\\[^"]+)"', raw))):
+    for rel in sorted(set(re.findall(r'FST_Vehicles_Land_APC_Glaive\\(Sounds\\[^"]+)"', raw))):
         if not os.path.isfile(os.path.join(ADDON, rel.replace("\\", os.sep))):
             problems.append(f"{src}: sound file '{rel}' missing from the addon")
 sets = cfg.get("CfgSoundSets", {})
@@ -161,7 +161,7 @@ shaders = cfg.get("CfgSoundShaders", {})
 for path, k, v in walk(cfg):
     if k == "soundSetShot":
         for name in v:
-            if name.startswith("FST_MSE_") and name not in sets:
+            if name.startswith("FST_Glaive_") and name not in sets:
                 problems.append(f"config {'/'.join(path)}: sound set '{name}' not defined in CfgSoundSets")
 for name, ss in sets.items():
     for shader in ss.get("soundShaders", []):
@@ -184,4 +184,4 @@ if problems:
     for p in problems:
         print("  -", p)
     sys.exit(1)
-print("MSE rig check passed: every name config.cpp, model.cfg and the scripts use exists in the model.")
+print("Glaive rig check passed: every name config.cpp, model.cfg and the scripts use exists in the model.")

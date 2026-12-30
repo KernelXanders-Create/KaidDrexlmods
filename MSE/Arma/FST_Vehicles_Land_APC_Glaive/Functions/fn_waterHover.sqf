@@ -1,5 +1,5 @@
-// Over water, hold the MSE upright and on the surface (after fn_forceSabreWaterHover).
-// Started by fn_startMSEOwner for the current owner; stops when ownership moves (epoch) so
+// Over water, hold the Glaive upright and on the surface (after fn_forceSabreWaterHover).
+// Started by fn_startGlaiveOwner for the current owner; stops when ownership moves (epoch) so
 // only one machine ever repositions the vehicle.
 params ["_veh","_epoch"];
 if (isNull _veh) exitWith {};

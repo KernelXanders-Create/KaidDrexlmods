@@ -3,7 +3,7 @@ Read back an MLOD P3D and check it against the MSE configs, independently of the
 
     python check_mse_p3d.py [model.p3d] [addon folder]      (needs: pip install armaclass)
 
-Defaults: FST_Vehicles_Land_APC_MSE/FST_Vehicles_Land_APC_MSE_Model.p3d and its folder.
+Defaults: FST_Vehicles_Land_APC_Glaive/FST_Vehicles_Land_APC_Glaive_Model.p3d and its folder.
 
 Checks that the file parses cleanly to its last byte; that every face is a triangle or quad
 with vertex and normal indices in range; that normals are unit length; that the collision,
@@ -20,7 +20,7 @@ import struct
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-P3D = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "FST_Vehicles_Land_APC_MSE", "FST_Vehicles_Land_APC_MSE_Model.p3d")
+P3D = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "FST_Vehicles_Land_APC_Glaive", "FST_Vehicles_Land_APC_Glaive_Model.p3d")
 ADDON = sys.argv[2] if len(sys.argv) > 2 else os.path.dirname(P3D)
 
 NAMES = {1.0: "Resolution 1", 1.2e3: "View - Cargo", 1.0e4: "ShadowVolume 0", 1.0e13: "Geometry", 4.0e13: "Geometry PhysX",
@@ -201,7 +201,7 @@ def main():
         print(f"  {name}: {sum(1 for t in lod['taggs'] if t.startswith('proxy:'))} crew proxies")
 
     # textures: every file path a face uses must ship in the addon
-    prefix = "fst\\fst_vehicles\\fst_vehicles_land\\fst_vehicles_land_apc\\fst_vehicles_land_apc_mse\\"
+    prefix = "fst\\fst_vehicles\\fst_vehicles_land\\fst_vehicles_land_apc\\fst_vehicles_land_apc_glaive\\"
     used = {tex for lod in lods for *_, tex, _ in lod["faces"] if tex and not tex.startswith("#")}
     for tex in sorted(used):
         if not tex.startswith(prefix) or not addon_file(tex[len(prefix):]):

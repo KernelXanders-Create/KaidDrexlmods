@@ -1,11 +1,12 @@
 // ============================================================
-// TX-145 Glaive (working name) - FST hover IFV, developed as "MSE"
-// FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\config.cpp
+// TX-145 Glaive (working name) - FST hover IFV
+// FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\config.cpp
 //
 // Laid out after the FST Sabre APC. Same TankX hover drive (hidden wheels), TFAR intercom and the
-// Sabre's shared armor status display, with its own engine, repulsor and weapon sounds. Model: MSE v6.
-// In-game name: TX-145 Glaive (STR_FST_MSE_NAME). The FST_*MSE* class, function, file and folder names
-// still carry the development name "MSE", so missions that already place the vehicle keep working.
+// Sabre's shared armor status display, with its own engine, repulsor and weapon sounds. Model: MSE v6 (the
+// Glaive was developed as "MSE"; the model, build scripts and repo folder keep that name).
+// In-game name: TX-145 Glaive (STR_FST_Glaive_NAME). Class, function, file and folder names use "Glaive"
+// from test build v7; earlier test builds used "MSE", so missions saved with them need the vehicle re-placed.
 // Horns are deliberately left off for now.
 // ============================================================
 
@@ -13,7 +14,7 @@
 // FST_SabreArmorStatus, fn_showVehicleArmorStatus.sqf) and the FST_VW_ weapon bases.
 class CfgPatches
 {
-	class FST_Vehicles_Land_APC_MSE
+	class FST_Vehicles_Land_APC_Glaive
 	{
 		requiredAddons[]=
 		{
@@ -27,13 +28,13 @@ class CfgPatches
 		requiredVersion=0.1;
 		units[]=
 		{
-			"FST_Vehicle_Land_MSE"
+			"FST_Vehicle_Land_Glaive"
 		};
 		weapons[]=
 		{
-			"FST_VW_MSE_50mm_Cannon",
-			"FST_VW_MSE_50mm_AP_Cannon",
-			"FST_VW_MSE_VLS_Launcher"
+			"FST_VW_Glaive_50mm_Cannon",
+			"FST_VW_Glaive_50mm_AP_Cannon",
+			"FST_VW_Glaive_VLS_Launcher"
 		};
 	};
 };
@@ -109,7 +110,7 @@ class Optics_Gunner_MBT_01: Optics_Armored
 // Persistent in-vehicle armor display; populated by fn_showSabreArmorStatus.sqf.
 
 // ------------------------------------------------------------
-// Weapon sounds (MSE sound set v2, made by MSE/Arma/make_mse_sounds_v2.py: a real 50 mm
+// Weapon sounds (sound set v2, made by MSE/Arma/make_mse_sounds_v2.py: a real 50 mm
 // autocannon and missiles, heavier and less sci-fi than v1).
 // The 50 mm cannon plays a shot (near) and a tail (echo rolling off terrain) together; the VLS
 // plays a launch. Shot variations are picked at random. Curves, 3D processing and distance
@@ -117,35 +118,35 @@ class Optics_Gunner_MBT_01: Optics_Armored
 // ------------------------------------------------------------
 class CfgSoundShaders
 {
-	class FST_MSE_Cannon50_Shot_SoundShader
+	class FST_Glaive_Cannon50_Shot_SoundShader
 	{
 		samples[]=
 		{
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Shot_01_v2.ogg",1},
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Shot_02_v2.ogg",1},
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Shot_03_v2.ogg",1}
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_Cannon50_Shot_01_v2.ogg",1},
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_Cannon50_Shot_02_v2.ogg",1},
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_Cannon50_Shot_03_v2.ogg",1}
 		};
 		volume=2.6;		// v2 files keep peaks under -2 dB; the extra punch is added here, where Arma mixes without clipping
 		range=1800;
 		rangeCurve[]={{0,1},{600,0.7},{1800,0}};
 	};
-	class FST_MSE_Cannon50_Tail_SoundShader
+	class FST_Glaive_Cannon50_Tail_SoundShader
 	{
 		samples[]=
 		{
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Tail_01_v2.ogg",1},
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_Cannon50_Tail_02_v2.ogg",1}
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_Cannon50_Tail_01_v2.ogg",1},
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_Cannon50_Tail_02_v2.ogg",1}
 		};
 		volume=1.6;
 		range=3500;
 		rangeCurve[]={{0,0.5},{300,1},{3500,0}};
 	};
-	class FST_MSE_VLS_Launch_SoundShader
+	class FST_Glaive_VLS_Launch_SoundShader
 	{
 		samples[]=
 		{
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_Launch_01_v2.ogg",1},
-			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_Launch_02_v2.ogg",1}
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_VLS_Launch_01_v2.ogg",1},
+			{"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_VLS_Launch_02_v2.ogg",1}
 		};
 		volume=2;
 		range=2500;
@@ -155,9 +156,9 @@ class CfgSoundShaders
 
 class CfgSoundSets
 {
-	class FST_MSE_Cannon50_Shot_SoundSet
+	class FST_Glaive_Cannon50_Shot_SoundSet
 	{
-		soundShaders[]={"FST_MSE_Cannon50_Shot_SoundShader"};
+		soundShaders[]={"FST_Glaive_Cannon50_Shot_SoundShader"};
 		volumeFactor=1;
 		volumeCurve="InverseSquare2Curve";
 		sound3DProcessingType="WeaponMediumShot3DProcessingType";
@@ -167,9 +168,9 @@ class CfgSoundSets
 		doppler=0;
 		loop=0;
 	};
-	class FST_MSE_Cannon50_Tail_SoundSet
+	class FST_Glaive_Cannon50_Tail_SoundSet
 	{
-		soundShaders[]={"FST_MSE_Cannon50_Tail_SoundShader"};
+		soundShaders[]={"FST_Glaive_Cannon50_Tail_SoundShader"};
 		volumeFactor=1;
 		volumeCurve="InverseSquare2Curve";
 		sound3DProcessingType="WeaponMediumShotTail3DProcessingType";
@@ -179,9 +180,9 @@ class CfgSoundSets
 		doppler=0;
 		loop=0;
 	};
-	class FST_MSE_VLS_Launch_SoundSet
+	class FST_Glaive_VLS_Launch_SoundSet
 	{
-		soundShaders[]={"FST_MSE_VLS_Launch_SoundShader"};
+		soundShaders[]={"FST_Glaive_VLS_Launch_SoundShader"};
 		volumeFactor=1;
 		volumeCurve="InverseSquare2Curve";
 		sound3DProcessingType="WeaponMediumShot3DProcessingType";
@@ -203,7 +204,7 @@ class CfgAmmo
 	class FST_VW_Bolt_30mm_AP;
 	class FST_VW_SabreAPC_LG_Missile;
 
-	class FST_VW_MSE_Bolt_50mm_HE: FST_VW_Bolt_30mm_HE
+	class FST_VW_Glaive_Bolt_50mm_HE: FST_VW_Bolt_30mm_HE
 	{
 		effectFly = "FST_VW_FX_Emissive_Bolt_40mm";
 		hit = 130;
@@ -218,7 +219,7 @@ class CfgAmmo
 		ace_frag_metal = 420;
 		ace_frag_charge = 120;
 	};
-	class FST_VW_MSE_Bolt_50mm_AP: FST_VW_Bolt_30mm_AP
+	class FST_VW_Glaive_Bolt_50mm_AP: FST_VW_Bolt_30mm_AP
 	{
 		effectFly = "FST_VW_FX_Emissive_Bolt_40mm";
 		hit = 420;
@@ -231,7 +232,7 @@ class CfgAmmo
 	};
 	// Launched straight up out of the turret's VLS pod, then turns onto the locked target
 	// (Titan-style top attack). Needs a lock: IR, or the commander's laser.
-	class FST_VW_MSE_VLS_Missile: FST_VW_SabreAPC_LG_Missile
+	class FST_VW_Glaive_VLS_Missile: FST_VW_SabreAPC_LG_Missile
 	{
 		hit = 900;
 		indirectHit = 70;
@@ -240,7 +241,7 @@ class CfgAmmo
 		missileLockCone = 180;
 		missileKeepLockedCone = 180;
 		initTime = 0.15;
-		soundFly[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_MissileFly_v2.ogg",1.4,1,900};	// MSE motor loop in flight
+		soundFly[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_VLS_MissileFly_v2.ogg",1.4,1,900};	// MSE motor loop in flight
 	};
 };
 
@@ -250,24 +251,24 @@ class CfgMagazines
 	class FST_VW_120Rnd_30mm_AP_Bolts;
 	class FST_VW_4Rnd_SabreAPC_LG_Missiles;
 
-	class FST_VW_MSE_60Rnd_50mm_HE_Bolts: FST_VW_120Rnd_30mm_HE_Bolts
+	class FST_VW_Glaive_60Rnd_50mm_HE_Bolts: FST_VW_120Rnd_30mm_HE_Bolts
 	{
-		displayName = "$STR_FST_MSE_MAG_50MM_HE";
-		ammo = "FST_VW_MSE_Bolt_50mm_HE";
+		displayName = "$STR_FST_Glaive_MAG_50MM_HE";
+		ammo = "FST_VW_Glaive_Bolt_50mm_HE";
 		count = 60;
 		initSpeed = 1000;
 	};
-	class FST_VW_MSE_40Rnd_50mm_AP_Bolts: FST_VW_120Rnd_30mm_AP_Bolts
+	class FST_VW_Glaive_40Rnd_50mm_AP_Bolts: FST_VW_120Rnd_30mm_AP_Bolts
 	{
-		displayName = "$STR_FST_MSE_MAG_50MM_AP";
-		ammo = "FST_VW_MSE_Bolt_50mm_AP";
+		displayName = "$STR_FST_Glaive_MAG_50MM_AP";
+		ammo = "FST_VW_Glaive_Bolt_50mm_AP";
 		count = 40;
 		initSpeed = 1100;
 	};
-	class FST_VW_MSE_8Rnd_VLS_Missiles: FST_VW_4Rnd_SabreAPC_LG_Missiles
+	class FST_VW_Glaive_8Rnd_VLS_Missiles: FST_VW_4Rnd_SabreAPC_LG_Missiles
 	{
-		displayName = "$STR_FST_MSE_MAG_VLS";
-		ammo = "FST_VW_MSE_VLS_Missile";
+		displayName = "$STR_FST_Glaive_MAG_VLS";
+		ammo = "FST_VW_Glaive_VLS_Missile";
 		count = 8;
 	};
 };
@@ -276,7 +277,7 @@ class CfgWeapons
 {
 	// Redeclared WITH their real parents (FST_Vehicles_Weapons): a body without the parent strips
 	// the class's inheritance, which left these weapons (and the Sabre's own) unusable in test
-	// builds 1-4, so the MSE turret came up with no weapons.
+	// builds 1-4, so the turret came up with no weapons.
 	class FST_VW_BoltCannon_30mm;
 	class missiles_titan;
 	class FST_VW_Sabre_30mm_Cannon: FST_VW_BoltCannon_30mm
@@ -295,34 +296,34 @@ class CfgWeapons
 	class Laserdesignator_mounted;
 
 	// Slower, heavier than the Sabre's 30 mm.
-	class FST_VW_MSE_50mm_Cannon: FST_VW_Sabre_30mm_Cannon
+	class FST_VW_Glaive_50mm_Cannon: FST_VW_Sabre_30mm_Cannon
 	{
-		displayName = "$STR_FST_MSE_WPN_50MM";
-		magazines[] = {"FST_VW_MSE_60Rnd_50mm_HE_Bolts"};
+		displayName = "$STR_FST_Glaive_WPN_50MM";
+		magazines[] = {"FST_VW_Glaive_60Rnd_50mm_HE_Bolts"};
 		discreteDistanceCameraPoint = "gunnerview";
-		class manual: manual {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_MSE_Cannon50_Shot_SoundSet","FST_MSE_Cannon50_Tail_SoundSet"};};};
-		class close: close {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_MSE_Cannon50_Shot_SoundSet","FST_MSE_Cannon50_Tail_SoundSet"};};};
-		class short: short {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_MSE_Cannon50_Shot_SoundSet","FST_MSE_Cannon50_Tail_SoundSet"};};};
-		class medium: medium {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_MSE_Cannon50_Shot_SoundSet","FST_MSE_Cannon50_Tail_SoundSet"};};};
-		class far: far {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_MSE_Cannon50_Shot_SoundSet","FST_MSE_Cannon50_Tail_SoundSet"};};};
+		class manual: manual {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_Glaive_Cannon50_Shot_SoundSet","FST_Glaive_Cannon50_Tail_SoundSet"};};};
+		class close: close {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_Glaive_Cannon50_Shot_SoundSet","FST_Glaive_Cannon50_Tail_SoundSet"};};};
+		class short: short {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_Glaive_Cannon50_Shot_SoundSet","FST_Glaive_Cannon50_Tail_SoundSet"};};};
+		class medium: medium {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_Glaive_Cannon50_Shot_SoundSet","FST_Glaive_Cannon50_Tail_SoundSet"};};};
+		class far: far {reloadTime = 0.75; class StandardSound {soundSetShot[] = {"FST_Glaive_Cannon50_Shot_SoundSet","FST_Glaive_Cannon50_Tail_SoundSet"};};};
 	};
-	class FST_VW_MSE_50mm_AP_Cannon: FST_VW_MSE_50mm_Cannon
+	class FST_VW_Glaive_50mm_AP_Cannon: FST_VW_Glaive_50mm_Cannon
 	{
-		displayName = "$STR_FST_MSE_WPN_50MM_AP";
-		magazines[] = {"FST_VW_MSE_40Rnd_50mm_AP_Bolts"};
+		displayName = "$STR_FST_Glaive_WPN_50MM_AP";
+		magazines[] = {"FST_VW_Glaive_40Rnd_50mm_AP_Bolts"};
 	};
-	class FST_VW_MSE_VLS_Launcher: FST_VW_Sabre_LG_MissileLauncher
+	class FST_VW_Glaive_VLS_Launcher: FST_VW_Sabre_LG_MissileLauncher
 	{
-		displayName = "$STR_FST_MSE_WPN_VLS";
-		magazines[] = {"FST_VW_MSE_8Rnd_VLS_Missiles"};
+		displayName = "$STR_FST_Glaive_WPN_VLS";
+		magazines[] = {"FST_VW_Glaive_8Rnd_VLS_Missiles"};
 		magazineReloadTime = 30;
 		class Player: Player
 		{
-			class StandardSound {soundSetShot[] = {"FST_MSE_VLS_Launch_SoundSet"};};
+			class StandardSound {soundSetShot[] = {"FST_Glaive_VLS_Launch_SoundSet"};};
 		};
 		class TopDown: TopDown
 		{
-			class StandardSound {soundSetShot[] = {"FST_MSE_VLS_Launch_SoundSet"};};
+			class StandardSound {soundSetShot[] = {"FST_Glaive_VLS_Launch_SoundSet"};};
 		};
 	};
 };
@@ -372,7 +373,7 @@ class CfgVehicles
 			class Movement;
 		};
 	};
-	class FST_Vehicle_Land_MSE_Base: Tank_F
+	class FST_Vehicle_Land_Glaive_Base: Tank_F
 	{
 		// Third-party airlift integration (same as the Sabre).
 		tas_canBlift = 1;
@@ -492,7 +493,7 @@ class CfgVehicles
 		accelAidForceCoef=0.35;
 		accelAidForceYOffset=0;
 		accelAidForceSpd=0.9;
-		// MSE sound set v2 (Sounds\, made by MSE/Arma/make_mse_sounds_v2.py). Three layers:
+		// Sound set v2 (Sounds\, made by MSE/Arma/make_mse_sounds_v2.py). Three layers:
 		//   engine  - the drum's gas turbine and drivetrain rumble; pitch and level follow rpm
 		//   hum     - the repulsor lift fans' blade thrum and turbulence, on whenever the engine runs;
 		//             pitch lifts a little with speed
@@ -503,61 +504,61 @@ class CfgVehicles
 		{
 			class EngineOnExt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStart_v2.ogg",2,1,600};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_EngineStart_v2.ogg",2,1,600};
 				frequency = "1";
 				volume = "engineOn*camPos*((rpm / 2640) factor[(0 / 2640),(300 / 2640)])*((rpm / 2640) factor[(850 / 2640),(650 / 2640)])";
 			};
 			class EngineOnInt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStart_v2.ogg",1.2,1};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_EngineStart_v2.ogg",1.2,1};
 				frequency = "1";
 				volume = "0.6*engineOn*(1-camPos)*((rpm / 2640) factor[(0 / 2640),(300 / 2640)])*((rpm / 2640) factor[(850 / 2640),(650 / 2640)])";
 			};
 			class EngineOffExt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStop_v2.ogg",2,1,600};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_EngineStop_v2.ogg",2,1,600};
 				frequency = "1";
 				volume = "(1-engineOn)*camPos*((rpm / 2640) factor[(0 / 2640),(700 / 2640)])";
 			};
 			class EngineOffInt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineStop_v2.ogg",1.2,1};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_EngineStop_v2.ogg",1.2,1};
 				frequency = "1";
 				volume = "0.6*(1-engineOn)*(1-camPos)*((rpm / 2640) factor[(0 / 2640),(700 / 2640)])";
 			};
 			class EngineExt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineLoop_Ext_v2.ogg",2.2,1,600};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_EngineLoop_Ext_v2.ogg",2.2,1,600};
 				frequency = "0.92 + 0.33*((rpm / 2640) factor[(850 / 2640),(2640 / 2640)])";
 				volume = "engineOn*camPos*((rpm / 2640) factor[(500 / 2640),(850 / 2640)])*(0.55 + 0.45*((rpm / 2640) factor[(850 / 2640),(2640 / 2640)]))";
 			};
 			class EngineInt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_EngineLoop_Int_v2.ogg",1.6,1};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_EngineLoop_Int_v2.ogg",1.6,1};
 				frequency = "0.92 + 0.33*((rpm / 2640) factor[(850 / 2640),(2640 / 2640)])";
 				volume = "engineOn*(1-camPos)*((rpm / 2640) factor[(500 / 2640),(850 / 2640)])*(0.55 + 0.45*((rpm / 2640) factor[(850 / 2640),(2640 / 2640)]))";
 			};
 			class RepulsorHumExt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorHum_Ext_v2.ogg",2,1,400};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_RepulsorHum_Ext_v2.ogg",2,1,400};
 				frequency = "0.97 + 0.08*(speed factor[0,20])";
 				volume = "engineOn*camPos*((rpm / 2640) factor[(300 / 2640),(850 / 2640)])";
 			};
 			class RepulsorHumInt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorHum_Int_v2.ogg",1.4,1};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_RepulsorHum_Int_v2.ogg",1.4,1};
 				frequency = "0.97 + 0.08*(speed factor[0,20])";
 				volume = "engineOn*(1-camPos)*((rpm / 2640) factor[(300 / 2640),(850 / 2640)])";
 			};
 			class RepulsorThrustExt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorThrust_Ext_v2.ogg",2.4,1,500};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_RepulsorThrust_Ext_v2.ogg",2.4,1,500};
 				frequency = "0.85 + 0.40*(thrust factor[0.05,1])";
 				volume = "engineOn*camPos*(0.25 + 0.75*(thrust factor[0.05,1]))*((thrust factor[0.02,0.25]) max (speed factor[1,12]))";
 			};
 			class RepulsorThrustInt
 			{
-				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_RepulsorThrust_Int_v2.ogg",1.4,1};
+				sound[] = {"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_RepulsorThrust_Int_v2.ogg",1.4,1};
 				frequency = "0.85 + 0.40*(thrust factor[0.05,1])";
 				volume = "engineOn*(1-camPos)*(0.25 + 0.75*(thrust factor[0.05,1]))*((thrust factor[0.02,0.25]) max (speed factor[1,12]))";
 			};
@@ -606,7 +607,7 @@ class CfgVehicles
 		editorcategory="FST_Catagory_Vehicles_Land";
 		editorSubcategory="FST_Catagory_Vehicles_Land_APC";
 		scope=0;
-		displayName="$STR_FST_MSE_NAME";
+		displayName="$STR_FST_Glaive_NAME";
 
 		// ---- crew: driver, gunner, commander (turret), 13 passengers inside (no firing seats)
 		hasCommander=1;
@@ -700,8 +701,8 @@ class CfgVehicles
 		engineShiftY=0.8;
 		wheelCircumference=1.8849556;	// 2 * pi * 0.30 m hidden wheel radius
 		tracksSpeed=1.4;
-		model="FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\FST_Vehicles_Land_APC_MSE_Model.p3d";
-		picture="\A3\armor_f_gamma\MBT_01\Data\UI\Slammer_M2A1_Base_ca.paa";	// placeholder until MSE has its own
+		model="FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\FST_Vehicles_Land_APC_Glaive_Model.p3d";
+		picture="\A3\armor_f_gamma\MBT_01\Data\UI\Slammer_M2A1_Base_ca.paa";	// placeholder until the Glaive has its own
 		Icon="iconTank";	// placeholder
 		hideWeaponsDriver=1;
 		hideWeaponsCargo=1;
@@ -709,7 +710,7 @@ class CfgVehicles
 		magazines[]={};
 
 		// Hull hit points. armorComponent = Fire Geometry component, name = HitPoints LOD selection;
-		// both exist in the MSE v3 model. Visual damage swaps the hull/turret/gun texture sections.
+		// both exist in the model (MSE v3 onward). Visual damage swaps the hull/turret/gun texture sections.
 		class HitPoints: HitPoints
 		{
 			class HitHull: HitHull
@@ -729,7 +730,7 @@ class CfgVehicles
 				armor=2.5;
 				armorComponent="FrontArmor";
 				name="hit_front_armor";
-				displayName="$STR_FST_MSE_HIT_FRONT_ARMOR";
+				displayName="$STR_FST_Glaive_HIT_FRONT_ARMOR";
 				visual="-";
 				passThrough=0.2;
 				minimalHit=0.08;
@@ -741,7 +742,7 @@ class CfgVehicles
 				armor=2;
 				armorComponent="LSideArmor";
 				name="hit_lside_armor";
-				displayName="$STR_FST_MSE_HIT_LEFT_ARMOR";
+				displayName="$STR_FST_Glaive_HIT_LEFT_ARMOR";
 				visual="-";
 				passThrough=0.35;
 				minimalHit=0.08;
@@ -752,14 +753,14 @@ class CfgVehicles
 			{
 				armorComponent="RSideArmor";
 				name="hit_rside_armor";
-				displayName="$STR_FST_MSE_HIT_RIGHT_ARMOR";
+				displayName="$STR_FST_Glaive_HIT_RIGHT_ARMOR";
 			};
 			class HitRearArmor: HitHull
 			{
 				armor=1.25;
 				armorComponent="RearArmor";
 				name="hit_rear_armor";
-				displayName="$STR_FST_MSE_HIT_REAR_ARMOR";
+				displayName="$STR_FST_Glaive_HIT_REAR_ARMOR";
 				visual="-";
 				passThrough=0.55;
 				minimalHit=0.08;
@@ -771,7 +772,7 @@ class CfgVehicles
 				armor=1.125;
 				armorComponent="BottomArmor";
 				name="hit_bottom_armor";
-				displayName="$STR_FST_MSE_HIT_BOTTOM_ARMOR";
+				displayName="$STR_FST_Glaive_HIT_BOTTOM_ARMOR";
 				visual="-";
 				passThrough=0.8;
 				minimalHit=0.08;
@@ -784,7 +785,7 @@ class CfgVehicles
 				material=-1;
 				armorComponent="hit_engine";
 				name="hit_engine_point";
-				displayName="$STR_FST_MSE_HIT_ENGINE";
+				displayName="$STR_FST_Glaive_HIT_ENGINE";
 				visual="-";
 				passThrough=0.2;
 				minimalHit=0.2;
@@ -797,7 +798,7 @@ class CfgVehicles
 				material=-1;
 				armorComponent="hit_fuel";
 				name="hit_fuel_point";
-				displayName="$STR_FST_MSE_HIT_FUEL";
+				displayName="$STR_FST_Glaive_HIT_FUEL";
 				visual="-";
 				passThrough=0.1;
 				minimalHit=0.1;
@@ -809,7 +810,7 @@ class CfgVehicles
 				armor=1.2;
 				armorComponent="RearDoorArmor";
 				name="hit_rear_door";
-				displayName="$STR_FST_MSE_HIT_REAR_DOOR";
+				displayName="$STR_FST_Glaive_HIT_REAR_DOOR";
 				visual="-";
 				passThrough=0.4;
 				minimalHit=0.08;
@@ -823,7 +824,7 @@ class CfgVehicles
 				material=-1;
 				armorComponent="LeftTrackArmor";
 				name="hit_trackl_point";
-				displayName="$STR_FST_MSE_HIT_LEFT_REPULSOR";
+				displayName="$STR_FST_Glaive_HIT_LEFT_REPULSOR";
 				visual="-";
 				passThrough=0.2;
 				minimalHit=0.08;
@@ -836,7 +837,7 @@ class CfgVehicles
 				material=-1;
 				armorComponent="RightTrackArmor";
 				name="hit_trackr_point";
-				displayName="$STR_FST_MSE_HIT_RIGHT_REPULSOR";
+				displayName="$STR_FST_Glaive_HIT_RIGHT_REPULSOR";
 				visual="-";
 				passThrough=0.2;
 				minimalHit=0.08;
@@ -955,7 +956,7 @@ class CfgVehicles
 			// Gunner: 50 mm cannon (HE and AP) and the 8-cell VLS in the turret's left pod.
 			class MainTurret: MainTurret
 			{
-				gunnerName="$STR_FST_MSE_GUNNER";
+				gunnerName="$STR_FST_Glaive_GUNNER";
 				proxyType="CPGunner";
 				proxyIndex=1;
 				startEngine=0;
@@ -972,19 +973,19 @@ class CfgVehicles
 				// The VLS launches straight up from the pod's centre: missileEnd -> missileBeg points up.
 				missileBeg="vls_launch_dir";
 				missileEnd="vls_launch";
-				weapons[]={"FST_VW_MSE_50mm_Cannon","FST_VW_MSE_50mm_AP_Cannon","FST_VW_MSE_VLS_Launcher"};
+				weapons[]={"FST_VW_Glaive_50mm_Cannon","FST_VW_Glaive_50mm_AP_Cannon","FST_VW_Glaive_VLS_Launcher"};
 				magazines[]=
 				{
-					"FST_VW_MSE_60Rnd_50mm_HE_Bolts","FST_VW_MSE_60Rnd_50mm_HE_Bolts","FST_VW_MSE_60Rnd_50mm_HE_Bolts",
-					"FST_VW_MSE_60Rnd_50mm_HE_Bolts","FST_VW_MSE_60Rnd_50mm_HE_Bolts",
-					"FST_VW_MSE_40Rnd_50mm_AP_Bolts","FST_VW_MSE_40Rnd_50mm_AP_Bolts","FST_VW_MSE_40Rnd_50mm_AP_Bolts",
-					"FST_VW_MSE_8Rnd_VLS_Missiles"
+					"FST_VW_Glaive_60Rnd_50mm_HE_Bolts","FST_VW_Glaive_60Rnd_50mm_HE_Bolts","FST_VW_Glaive_60Rnd_50mm_HE_Bolts",
+					"FST_VW_Glaive_60Rnd_50mm_HE_Bolts","FST_VW_Glaive_60Rnd_50mm_HE_Bolts",
+					"FST_VW_Glaive_40Rnd_50mm_AP_Bolts","FST_VW_Glaive_40Rnd_50mm_AP_Bolts","FST_VW_Glaive_40Rnd_50mm_AP_Bolts",
+					"FST_VW_Glaive_8Rnd_VLS_Missiles"
 				};
 				turretInfoType="RscWeaponRangeZeroing";
 				discreteDistance[]={100,200,300,400,500,600,700,800,900,1000,1100,1200,1300,1400,1500,1600,1700,1800,1900,2000};
 				discreteDistanceInitIndex=2;
-				soundServo[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_TurretServo_v2.ogg",0.6,1,60};		// MSE sound set v2: turret drive
-				soundServoVertical[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_GunServo_v2.ogg",0.45,1,40};	// gun elevation
+				soundServo[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_TurretServo_v2.ogg",0.6,1,60};		// MSE sound set v2: turret drive
+				soundServoVertical[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_GunServo_v2.ogg",0.45,1,40};	// gun elevation
 				memoryPointGunnerOptics="gunnerview";
 				gunnerOpticsEffect[]={};
 				gunnerForceOptics=1;
@@ -1092,7 +1093,7 @@ class CfgVehicles
 					// commander can lase targets for the VLS. Turns out through the roof hatch.
 					class CommanderOptics: CommanderOptics
 					{
-						gunnerName="$STR_FST_MSE_COMMANDER";
+						gunnerName="$STR_FST_Glaive_COMMANDER";
 						proxyType="CPCommander";
 						proxyIndex=1;
 						primaryObserver=1;
@@ -1113,8 +1114,8 @@ class CfgVehicles
 						turretInfoType="RscOptics_crows";
 						stabilizedInAxes=3;
 						showCrewAim=2;
-						soundServo[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_GunServo_v2.ogg",0.3,1.15,25};		// commander sight: lighter, higher
-						soundServoVertical[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_GunServo_v2.ogg",0.25,1.25,25};
+						soundServo[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_GunServo_v2.ogg",0.3,1.15,25};		// commander sight: lighter, higher
+						soundServoVertical[]={"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_GunServo_v2.ogg",0.25,1.25,25};
 						gunnerOpticsModel="\A3\weapons_f\reticle\Optics_Commander_02_F";
 						gunnerOutOpticsModel="";
 						gunnerForceOptics=0;
@@ -1168,7 +1169,7 @@ class CfgVehicles
 			};
 		};
 
-		// No damage materials yet: the MSE textures and .rvmat files do not exist. When they do,
+		// No damage materials yet: the Glaive's damage textures and .rvmat files do not exist. When they do,
 		// list them here in Sabre style (normal, damaged, destroyed per material).
 		class Damage
 		{
@@ -1186,24 +1187,24 @@ class CfgVehicles
 		};
 		class Library
 		{
-			libTextDesc="$STR_FST_MSE_LIBRARY";
+			libTextDesc="$STR_FST_Glaive_LIBRARY";
 		};
 		class TransportMagazines {};
 		class TransportWeapons {};
 		class TransportItems {};
 	};
-	class FST_Vehicle_Land_MSE_base_F: FST_Vehicle_Land_MSE_Base
+	class FST_Vehicle_Land_Glaive_base_F: FST_Vehicle_Land_Glaive_Base
 	{
 		crew="B_crew_F";
 		typicalCargo[]={"B_Soldier_F"};
 		side=1;
 		faction="BLU_F";
 	};
-	class FST_Vehicle_Land_MSE: FST_Vehicle_Land_MSE_base_F
+	class FST_Vehicle_Land_Glaive: FST_Vehicle_Land_Glaive_base_F
 	{
 		scope=2;
 		scopeCurator=2;
-		displayName="$STR_FST_MSE_NAME";
+		displayName="$STR_FST_Glaive_NAME";
 		crewExplosionProtection=1;
 		LockDetectionSystem="1 + 2 + 4 + 8";
 		incomingMissileDetectionSystem=16;
@@ -1218,20 +1219,20 @@ class CfgVehicles
 		hiddenSelections[]={"camo1","camo2","camo3"};
 		hiddenSelectionsTextures[]=
 		{
-			"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Data\mse_hull_co.paa",
-			"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Data\mse_turret_co.paa",
-			"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Data\mse_gun_co.paa"
+			"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Data\glaive_hull_co.paa",
+			"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Data\glaive_turret_co.paa",
+			"FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Data\glaive_gun_co.paa"
 		};
 		class EventHandlers: DefaultEventHandlers
 		{
 			fired="_this call (uiNamespace getVariable 'BIS_fnc_effectFired');";
-			init="_this call FST_MSE_fnc_initMSE;";
+			init="_this call FST_Glaive_fnc_initGlaive;";
 		};
 		class UserActions
 		{
 			class OpenRamp
 			{
-				displayName="$STR_FST_MSE_ACTION_OPEN_RAMP";
+				displayName="$STR_FST_Glaive_ACTION_OPEN_RAMP";
 				position="pos cargo";
 				radius=5;
 				priority=10;
@@ -1241,13 +1242,13 @@ class CfgVehicles
 			};
 			class CloseRamp: OpenRamp
 			{
-				displayName="$STR_FST_MSE_ACTION_CLOSE_RAMP";
+				displayName="$STR_FST_Glaive_ACTION_CLOSE_RAMP";
 				condition="(alive this) && (this animationSourcePhase 'ramp_rotate' >= 0.5)";
 				statement="this animateSource ['ramp_rotate',0,false]";
 			};
 			class OpenDriverHatch: OpenRamp
 			{
-				displayName="$STR_FST_MSE_ACTION_OPEN_DRIVER_HATCH";
+				displayName="$STR_FST_Glaive_ACTION_OPEN_DRIVER_HATCH";
 				position="driverview";
 				radius=3;
 				condition="(alive this) && (player == driver this) && (this animationSourcePhase 'hatch_driver_rotate' < 0.5)";
@@ -1255,7 +1256,7 @@ class CfgVehicles
 			};
 			class CloseDriverHatch: OpenDriverHatch
 			{
-				displayName="$STR_FST_MSE_ACTION_CLOSE_DRIVER_HATCH";
+				displayName="$STR_FST_Glaive_ACTION_CLOSE_DRIVER_HATCH";
 				condition="(alive this) && (player == driver this) && (this animationSourcePhase 'hatch_driver_rotate' >= 0.5)";
 				statement="this animateSource ['hatch_driver_rotate',0,false]";
 			};
@@ -1265,7 +1266,7 @@ class CfgVehicles
 			class ramp_rotate {source="user"; animPeriod=3; initPhase=0;};
 			class hatch_driver_rotate {source="user"; animPeriod=1.5; initPhase=0;};
 			class hatch_commander_rotate {source="user"; animPeriod=1.5; initPhase=0;};
-			// Driven by fn_updateMSEOwner: lids open while the VLS is selected; rockets hide as fired.
+			// Driven by fn_updateGlaiveOwner: lids open while the VLS is selected; rockets hide as fired.
 			class vls_hatches {source="user"; animPeriod=0.6; initPhase=0;};
 			class vls_rocket_1 {source="user"; animPeriod=0.01; initPhase=0;};
 			class vls_rocket_2: vls_rocket_1 {};
@@ -1281,15 +1282,15 @@ class CfgVehicles
 
 class CfgFunctions
 {
-	class FST_MSE
+	class FST_Glaive
 	{
-		tag="FST_MSE";
+		tag="FST_Glaive";
 		class Runtime
 		{
-			file="FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Functions";
-			class initMSE {};
-			class startMSEOwner {};
-			class updateMSEOwner {};
+			file="FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Functions";
+			class initGlaive {};
+			class startGlaiveOwner {};
+			class updateGlaiveOwner {};
 			class waterHover {};
 		};
 	};

@@ -1,4 +1,4 @@
-// MSE init (config EventHandlers init). Same shape as FST_Raider_fnc_initSabre:
+// Glaive init (config EventHandlers init). Same shape as FST_Raider_fnc_initSabre:
 // one owner-local controller, restarted through the Local event when ownership moves,
 // and per-client cosmetics (rear marker lights, armor status display) started once.
 params ["_vehicle"];
@@ -7,7 +7,7 @@ private _first=false;
 isNil {
     if !(_vehicle getVariable ["FST_mseInitLocal",false]) then {
         _vehicle setVariable ["FST_mseInitLocal",true];
-        _vehicle addEventHandler ["Local",{_this call FST_MSE_fnc_startMSEOwner}];
+        _vehicle addEventHandler ["Local",{_this call FST_Glaive_fnc_startGlaiveOwner}];
         _first=true;
     };
 };
@@ -15,7 +15,7 @@ if (_first && {local _vehicle} && {alive _vehicle}) then {
     _vehicle setVehicleAmmo 1;
     _vehicle forceSpeed -1;
 };
-if (local _vehicle) then {[_vehicle] call FST_MSE_fnc_startMSEOwner};
+if (local _vehicle) then {[_vehicle] call FST_Glaive_fnc_startGlaiveOwner};
 if (!_first || {!hasInterface} || {!alive _vehicle}) exitWith {};
 // Cosmetic sources remain local: red marker lights at the tail lights.
 [_vehicle] spawn {
@@ -32,7 +32,7 @@ if (!_first || {!hasInterface} || {!alive _vehicle}) exitWith {};
     waitUntil {uiSleep 1;!alive _v};
     {deleteVehicle _x} forEach _lights;
 };
-// Armor status display: the Sabre APC's shared display, fed an MSE profile.
+// Armor status display: the Sabre APC's shared display, fed a Glaive profile.
 // The repulsor strips are TankX "tracks", so mobility reads HitLTrack / HitRTrack.
 private _mseProfile = [
     "FST_SabreArmorStatus",

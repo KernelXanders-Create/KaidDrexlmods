@@ -1,9 +1,9 @@
-// Only the current owner sends global animation/damage changes (10 Hz, from fn_startMSEOwner).
+// Only the current owner sends global animation/damage changes (10 Hz, from fn_startGlaiveOwner).
 params ["_vehicle","_epoch"];
 if (isNull _vehicle || {!alive _vehicle} || {!local _vehicle} || {(_vehicle getVariable ["FST_mseOwnerEpoch",-1])!=_epoch}) exitWith {};
 
 private _gunner=gunner _vehicle;
-private _vls="FST_VW_MSE_VLS_Launcher";
+private _vls="FST_VW_Glaive_VLS_Launcher";
 
 // VLS lids: open while the launcher is the gunner's selected weapon (as the Sabre's missile pods).
 private _weapon=if (isNull _gunner) then {""} else {currentWeapon _gunner};
@@ -16,8 +16,8 @@ private _lastLids=_vehicle getVariable ["FST_mseVlsLidTarget",round (_vehicle an
 if (_lids!=_lastLids) then {
     _vehicle setVariable ["FST_mseVlsLidTarget",_lids];
     private _file=[
-        "FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_LidsClose_v2.ogg",
-        "FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\Sounds\MSE_VLS_LidsOpen_v2.ogg"
+        "FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_VLS_LidsClose_v2.ogg",
+        "FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_Glaive\Sounds\Glaive_VLS_LidsOpen_v2.ogg"
     ] select _lids;
     playSound3D [_file,_vehicle,false,getPosASL _vehicle,2,1,150];
 };

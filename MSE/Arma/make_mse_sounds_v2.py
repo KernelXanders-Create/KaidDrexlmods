@@ -7,7 +7,7 @@ autocannon, real missiles, hydraulic turret drives and thick armored lids. Every
 more sub-bass and is loudness-limited for density ("oomph"), with peaks held under -2 dBFS
 because Vorbis overshoots transients.
 
-    python make_mse_sounds_v2.py [--out FST_Vehicles_Land_APC_MSE/Sounds] [--demo ../previews]
+    python make_mse_sounds_v2.py [--out FST_Vehicles_Land_APC_Glaive/Sounds] [--demo ../previews]
 
 Writes 20 Ogg Vorbis files (44.1 kHz; exterior and weapon sounds mono for 3D, interior sounds
 stereo) with the same roles as v1, named *_v2.ogg, plus one demo that plays a short sortie.
@@ -367,27 +367,27 @@ def build(out_dir, demo_dir=None):
     fans = balance(fans, (30, 50, 17, 3))
     air = balance(air, (22, 45, 27, 6))
     s = {
-        "MSE_EngineStart_v2.ogg": level(balance(engine_start(eng, fans), (30, 45, 22, 3)), -14),
-        "MSE_EngineStop_v2.ogg": level(balance(engine_stop(eng, fans), (35, 45, 18, 2)), -15),
-        "MSE_EngineLoop_Ext_v2.ogg": level(eng, -15, loop=True),
-        "MSE_EngineLoop_Int_v2.ogg": level(balance(interior(eng, 450, (31, 32)), (40, 50, 9, 1)), -15),
-        "MSE_RepulsorHum_Ext_v2.ogg": level(fans, -15, loop=True),
-        "MSE_RepulsorHum_Int_v2.ogg": level(balance(interior(fans, 380, (21, 22)), (40, 52, 7, 1)), -15),
-        "MSE_RepulsorThrust_Ext_v2.ogg": level(air, -15, loop=True),
-        "MSE_RepulsorThrust_Int_v2.ogg": level(balance(interior(air, 600, (41, 42)), (35, 55, 9, 1)), -16),
-        "MSE_VLS_MissileFly_v2.ogg": level(balance(missile_fly(), (18, 38, 32, 12)), -14, loop=True),
-        "MSE_TurretServo_v2.ogg": level(balance(drive(95, 22, 401, hydraulic=0.12), (8, 62, 27, 3)), -16, loop=True),
-        "MSE_GunServo_v2.ogg": level(balance(drive(150, 34, 402, hydraulic=0.25), (5, 50, 40, 5)), -18, loop=True),
-        "MSE_VLS_LidsOpen_v2.ogg": level(balance(lids(True, 501), (6, 64, 27, 3)), -14),
-        "MSE_VLS_LidsClose_v2.ogg": level(balance(lids(False, 502), (6, 64, 27, 3)), -14),
+        "Glaive_EngineStart_v2.ogg": level(balance(engine_start(eng, fans), (30, 45, 22, 3)), -14),
+        "Glaive_EngineStop_v2.ogg": level(balance(engine_stop(eng, fans), (35, 45, 18, 2)), -15),
+        "Glaive_EngineLoop_Ext_v2.ogg": level(eng, -15, loop=True),
+        "Glaive_EngineLoop_Int_v2.ogg": level(balance(interior(eng, 450, (31, 32)), (40, 50, 9, 1)), -15),
+        "Glaive_RepulsorHum_Ext_v2.ogg": level(fans, -15, loop=True),
+        "Glaive_RepulsorHum_Int_v2.ogg": level(balance(interior(fans, 380, (21, 22)), (40, 52, 7, 1)), -15),
+        "Glaive_RepulsorThrust_Ext_v2.ogg": level(air, -15, loop=True),
+        "Glaive_RepulsorThrust_Int_v2.ogg": level(balance(interior(air, 600, (41, 42)), (35, 55, 9, 1)), -16),
+        "Glaive_VLS_MissileFly_v2.ogg": level(balance(missile_fly(), (18, 38, 32, 12)), -14, loop=True),
+        "Glaive_TurretServo_v2.ogg": level(balance(drive(95, 22, 401, hydraulic=0.12), (8, 62, 27, 3)), -16, loop=True),
+        "Glaive_GunServo_v2.ogg": level(balance(drive(150, 34, 402, hydraulic=0.25), (5, 50, 40, 5)), -18, loop=True),
+        "Glaive_VLS_LidsOpen_v2.ogg": level(balance(lids(True, 501), (6, 64, 27, 3)), -14),
+        "Glaive_VLS_LidsClose_v2.ogg": level(balance(lids(False, 502), (6, 64, 27, 3)), -14),
     }
     for k, seed in enumerate((101, 102, 103), 1):
         # moderate loudness: pushing a shot harder only makes the limiter eat the crack (the mids)
-        s[f"MSE_Cannon50_Shot_0{k}_v2.ogg"] = level(balance(cannon_shot(seed), (35, 38, 22, 5)), -13)
+        s[f"Glaive_Cannon50_Shot_0{k}_v2.ogg"] = level(balance(cannon_shot(seed), (35, 38, 22, 5)), -13)
     for k, seed in enumerate((201, 202), 1):
-        s[f"MSE_Cannon50_Tail_0{k}_v2.ogg"] = level(balance(cannon_tail(seed), (50, 38, 11, 1)), -15)
+        s[f"Glaive_Cannon50_Tail_0{k}_v2.ogg"] = level(balance(cannon_tail(seed), (50, 38, 11, 1)), -15)
     for k, seed in enumerate((301, 302), 1):
-        s[f"MSE_VLS_Launch_0{k}_v2.ogg"] = level(balance(vls_launch(seed), (25, 40, 28, 7)), -11)
+        s[f"Glaive_VLS_Launch_0{k}_v2.ogg"] = level(balance(vls_launch(seed), (25, 40, 28, 7)), -11)
     for name, x in s.items():
         write_ogg(os.path.join(out_dir, name), x)
         print("wrote", name)
@@ -414,29 +414,29 @@ def demo(s):
         tt = t_of(len(y))
         return y * np.clip(tt / fade, 0, 1) * np.clip((seconds - tt) / fade, 0, 1)
 
-    start, stop = s["MSE_EngineStart_v2.ogg"], s["MSE_EngineStop_v2.ogg"]
+    start, stop = s["Glaive_EngineStart_v2.ogg"], s["Glaive_EngineStop_v2.ogg"]
     add(start, 0.0)
     run0, run1 = 4.2, 36.0
     seconds = run1 - run0
     tt = t_of(int(SR * seconds))
     drive_amt = np.interp(tt, [0, 22, 25, 30, 33, seconds], [0, 0, 1, 1, 0, 0])
-    eng = play_rate(s["MSE_EngineLoop_Ext_v2.ogg"], 0.95 + 0.3 * drive_amt)
-    fans = play_rate(s["MSE_RepulsorHum_Ext_v2.ogg"], 0.97 + 0.08 * drive_amt)
-    air = play_rate(s["MSE_RepulsorThrust_Ext_v2.ogg"], 0.85 + 0.4 * drive_amt)
+    eng = play_rate(s["Glaive_EngineLoop_Ext_v2.ogg"], 0.95 + 0.3 * drive_amt)
+    fans = play_rate(s["Glaive_RepulsorHum_Ext_v2.ogg"], 0.97 + 0.08 * drive_amt)
+    air = play_rate(s["Glaive_RepulsorThrust_Ext_v2.ogg"], 0.85 + 0.4 * drive_amt)
     bed = (0.5 + 0.4 * drive_amt) * eng + 0.55 * fans + 0.9 * drive_amt * air
     bed *= np.clip(tt / 0.4, 0, 1) * np.clip((seconds - tt) / 0.4, 0, 1)
     add(bed, run0, 0.8)
-    add(loop_for(s["MSE_TurretServo_v2.ogg"], 2.2), 6.0, 0.8)
-    add(loop_for(s["MSE_GunServo_v2.ogg"], 1.0), 8.4, 0.7)
+    add(loop_for(s["Glaive_TurretServo_v2.ogg"], 2.2), 6.0, 0.8)
+    add(loop_for(s["Glaive_GunServo_v2.ogg"], 1.0), 8.4, 0.7)
     for b, at in enumerate((10.0, 12.2)):
         for k in range(3):
-            add(s[f"MSE_Cannon50_Shot_0{(b + k) % 3 + 1}_v2.ogg"], at + k * 0.75, 1.0)
-            add(s[f"MSE_Cannon50_Tail_0{(b + k) % 2 + 1}_v2.ogg"], at + k * 0.75 + 0.02, 0.45)
-    add(s["MSE_VLS_LidsOpen_v2.ogg"], 16.0, 0.9)
-    add(s["MSE_VLS_Launch_01_v2.ogg"], 17.6, 1.0)
-    fly = loop_for(s["MSE_VLS_MissileFly_v2.ogg"], 4.0, 0.3) * np.exp(-t_of(int(SR * 4.0)) / 1.3)
+            add(s[f"Glaive_Cannon50_Shot_0{(b + k) % 3 + 1}_v2.ogg"], at + k * 0.75, 1.0)
+            add(s[f"Glaive_Cannon50_Tail_0{(b + k) % 2 + 1}_v2.ogg"], at + k * 0.75 + 0.02, 0.45)
+    add(s["Glaive_VLS_LidsOpen_v2.ogg"], 16.0, 0.9)
+    add(s["Glaive_VLS_Launch_01_v2.ogg"], 17.6, 1.0)
+    fly = loop_for(s["Glaive_VLS_MissileFly_v2.ogg"], 4.0, 0.3) * np.exp(-t_of(int(SR * 4.0)) / 1.3)
     add(fly, 18.9, 0.5)
-    add(s["MSE_VLS_LidsClose_v2.ogg"], 22.0, 0.9)
+    add(s["Glaive_VLS_LidsClose_v2.ogg"], 22.0, 0.9)
     add(stop, run1 - 0.4)
     return level(out, -15)
 
@@ -444,7 +444,7 @@ def demo(s):
 if __name__ == "__main__":
     here = os.path.dirname(os.path.abspath(__file__))
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default=os.path.join(here, "FST_Vehicles_Land_APC_MSE", "Sounds"))
+    ap.add_argument("--out", default=os.path.join(here, "FST_Vehicles_Land_APC_Glaive", "Sounds"))
     ap.add_argument("--demo", default=os.path.join(here, "..", "previews"))
     a = ap.parse_args()
     build(a.out, a.demo)

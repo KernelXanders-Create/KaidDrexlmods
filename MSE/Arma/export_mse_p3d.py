@@ -1,9 +1,9 @@
 """
-Export the MSE blend (MSE_v6.blend) to an Arma 3 MLOD P3D, without Arma tools or add-ons.
+Export the Glaive blend (Glaive_v7.blend, the MSE renamed) to an Arma 3 MLOD P3D, without Arma tools or add-ons.
 
-    blender --background MSE_v6.blend --python Arma/export_mse_p3d.py -- [out.p3d]
+    blender --background Glaive_v7.blend --python Arma/export_mse_p3d.py -- [out.p3d]
 
-Default output: Arma/FST_Vehicles_Land_APC_MSE/FST_Vehicles_Land_APC_MSE_Model.p3d, next to
+Default output: Arma/FST_Vehicles_Land_APC_Glaive/FST_Vehicles_Land_APC_Glaive_Model.p3d, next to
 config.cpp and model.cfg, where the config's model path expects it.
 
 This is a small, self-contained MLOD writer for testing and packing the MSE. It follows the
@@ -41,8 +41,8 @@ import bpy
 import bmesh
 from mathutils import Vector
 
-ADDON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "FST_Vehicles_Land_APC_MSE")
-DEFAULT_OUT = os.path.join(ADDON, "FST_Vehicles_Land_APC_MSE_Model.p3d")
+ADDON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "FST_Vehicles_Land_APC_Glaive")
+DEFAULT_OUT = os.path.join(ADDON, "FST_Vehicles_Land_APC_Glaive_Model.p3d")
 
 TOTAL_MASS = 80000.0            # kg, matches the Sabre TankX tune the config copies
 MASS_SHARE = {"turret": 0.11, "gun": 0.025}   # the rest goes to the hull parts

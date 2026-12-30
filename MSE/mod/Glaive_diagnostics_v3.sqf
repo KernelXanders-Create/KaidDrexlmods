@@ -1,4 +1,4 @@
-// MSE diagnostics v2: checks the nose now leads when you press W, then tests the turret three
+// Glaive diagnostics v3: checks the nose now leads when you press W, then tests the turret three
 // ways, and copies a short report to the clipboard so you can paste it into the chat.
 //
 // In Eden press Play, press Esc for the debug console, paste all of this and press Local Exec.
@@ -9,12 +9,12 @@
 // The turret test watches the gun's muzzle point: if it moves, the turret animation works.
 
 [] spawn {
-	private _v = "FST_Vehicle_Land_MSE" createVehicle (player modelToWorld [0, 20, 0]);
+	private _v = "FST_Vehicle_Land_Glaive" createVehicle (player modelToWorld [0, 20, 0]);
 	_v setDir getDir player;
 	createVehicleCrew _v;
 	sleep 1;
 	_v engineOn true;
-	private _r = ["MSE diagnostics v2"];
+	private _r = ["Glaive diagnostics v3"];
 	private _muzzle = {_v selectionPosition ["usti hlavne", "Memory"]};
 	private _fmt = {(_this apply {_x toFixed 2}) joinString ", "};
 	private _start = call _muzzle;
@@ -25,7 +25,7 @@
 		_v weaponsTurret [0], _v currentWeaponTurret [0], !isNull gunner _v, typeOf gunner _v];
 
 	// 1a. AI gunner told to watch a point 60 m right of the nose
-	hint "MSE diagnostics v2 (1/3): hands off, testing the turret (10 s)";
+	hint "Glaive diagnostics v3 (1/3): hands off, testing the turret (10 s)";
 	private _g = gunner _v;
 	_g doWatch (_v modelToWorld [60, 0, 1]);
 	sleep 5;
@@ -47,7 +47,7 @@
 	sleep 0.5;
 	player moveInGunner _v;
 	sleep 1;
-	hint "MSE diagnostics v2 (2/3): you are the gunner, swing the mouse left and right (8 s)";
+	hint "Glaive diagnostics v3 (2/3): you are the gunner, swing the mouse left and right (8 s)";
 	private _far = 0;
 	private _src = [];
 	for "_i" from 1 to 40 do {
@@ -64,7 +64,7 @@
 	sleep 0.5;
 	player moveInDriver _v;
 	sleep 1;
-	hint "MSE diagnostics v2 (3/3): hold W (8 s) and watch which end of the MSE leads";
+	hint "Glaive diagnostics v3 (3/3): hold W (8 s) and watch which end of the Glaive leads";
 	private _best = [0, 0, 0];
 	for "_i" from 1 to 40 do {
 		sleep 0.2;
