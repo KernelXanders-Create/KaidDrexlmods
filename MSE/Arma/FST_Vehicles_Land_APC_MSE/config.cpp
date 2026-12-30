@@ -273,7 +273,12 @@ class CfgMagazines
 
 class CfgWeapons
 {
-	class FST_VW_Sabre_30mm_Cannon
+	// Redeclared WITH their real parents (FST_Vehicles_Weapons): a body without the parent strips
+	// the class's inheritance, which left these weapons (and the Sabre's own) unusable in test
+	// builds 1-4, so the MSE turret came up with no weapons.
+	class FST_VW_BoltCannon_30mm;
+	class missiles_titan;
+	class FST_VW_Sabre_30mm_Cannon: FST_VW_BoltCannon_30mm
 	{
 		class manual;
 		class close;
@@ -281,7 +286,7 @@ class CfgWeapons
 		class medium;
 		class far;
 	};
-	class FST_VW_Sabre_LG_MissileLauncher
+	class FST_VW_Sabre_LG_MissileLauncher: missiles_titan
 	{
 		class Player;
 		class TopDown;
