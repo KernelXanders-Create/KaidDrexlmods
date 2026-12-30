@@ -1,10 +1,11 @@
 // ============================================================
-// MSE (placeholder name) - FST hover IFV
+// TX-145 Glaive (working name) - FST hover IFV, developed as "MSE"
 // FST\FST_Vehicles\FST_Vehicles_Land\FST_Vehicles_Land_APC\FST_Vehicles_Land_APC_MSE\config.cpp
 //
 // Laid out after the FST Sabre APC. Same TankX hover drive (hidden wheels), TFAR intercom and the
-// Sabre's shared armor status display, with MSE's own engine and repulsor sounds. Model: MSE v3.
-// "MSE" and every FST_*MSE* class name are placeholders until the vehicle is named.
+// Sabre's shared armor status display, with its own engine, repulsor and weapon sounds. Model: MSE v6.
+// In-game name: TX-145 Glaive (STR_FST_MSE_NAME). The FST_*MSE* class, function, file and folder names
+// still carry the development name "MSE", so missions that already place the vehicle keep working.
 // Horns are deliberately left off for now.
 // ============================================================
 

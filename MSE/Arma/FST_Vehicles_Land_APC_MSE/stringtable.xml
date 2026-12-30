@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- MSE (placeholder name). Rename STR_FST_MSE_NAME once the vehicle has a name. -->
+<!-- TX-145 Glaive (working name; developed as "MSE", which the class and file names still use). -->
 <Project name="FST_Vehicles_Land_APC_MSE">
 	<Package name="MSE">
 		<Container name="Vehicle">
-			<Key ID="STR_FST_MSE_NAME"><English>MSE Hover IFV (Placeholder)</English></Key>
+			<Key ID="STR_FST_MSE_NAME"><English>TX-145 Glaive</English></Key>
 			<Key ID="STR_FST_MSE_LIBRARY"><English>Repulsorlift infantry fighting vehicle. 3 crew and 13 passengers, 50 mm bolt cannon and an 8-cell vertical launch system.</English></Key>
 			<Key ID="STR_FST_MSE_GUNNER"><English>Gunner</English></Key>
 			<Key ID="STR_FST_MSE_COMMANDER"><English>Commander</English></Key>
